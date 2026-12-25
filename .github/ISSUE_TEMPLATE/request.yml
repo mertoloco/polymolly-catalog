@@ -1,0 +1,19 @@
+name: Request a model or report a wrong entry
+description: Ask for a model or a pack, or tell us about a dead link or a mistake in this list.
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      options:
+        - A model or a pack I would like to see
+        - A dead link or a wrong entry in this list
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For a request, say what the model is for (your game, its style, the engine). For a wrong entry, paste its page link.
+    validations:
+      required: true

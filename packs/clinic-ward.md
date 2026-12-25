@@ -1,0 +1,54 @@
+# Clinic Ward Pack
+
+[![Clinic Ward Pack](../covers/clinic-ward.jpg)](https://polymolly.dev/pack/clinic-ward?ref=github-catalog)
+
+A calm toy clinic shown as a cutaway: a ward of adjustable beds with screens, drip stands and monitors, an examination room, and a waiting area with reception, seats and a water cooler.
+
+**[Open the Clinic Ward Pack page](https://polymolly.dev/pack/clinic-ward?ref=github-catalog)** · 18 parts · 7 characters · [Back to the catalog](../README.md)
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/hospital-bed?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/hospital-bed.d480.webp?v=0.4.0" width="190" alt="Hospital Bed"></a><br><a href="https://polymolly.dev/model/hospital-bed?ref=github-catalog"><b>Hospital Bed</b></a><br><sub>1,024 triangles</sub><br><sub>An adjustable ward bed on castors with a steel frame, painted head and foot boards, a mattress, pillow and blanket.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/curtain-screen?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/curtain-screen.d480.webp?v=0.4.0" width="190" alt="Privacy Screen"></a><br><a href="https://polymolly.dev/model/curtain-screen?ref=github-catalog"><b>Privacy Screen</b></a><br><sub>900 triangles</sub><br><sub>A mobile privacy screen on castors for a clinic ward. Comes as Folding Screen · Privacy Curtain.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/iv-stand?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/iv-stand.d480.webp?v=0.3.0" width="190" alt="Drip Stand"></a><br><a href="https://polymolly.dev/model/iv-stand?ref=github-catalog"><b>Drip Stand</b></a><br><sub>500 triangles</sub><br><sub>A mobile drip stand for a clinic ward.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/patient-monitor?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/patient-monitor.d480.webp?v=0.2.0" width="190" alt="Patient Monitor"></a><br><a href="https://polymolly.dev/model/patient-monitor?ref=github-catalog"><b>Patient Monitor</b></a><br><sub>600 triangles</sub><br><sub>A bedside patient monitor: a boxy screen housing with a carry handle on a rolling stand with a wire basket, or on a small shelved trolley.</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/bedside-cabinet?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/bedside-cabinet.d480.webp?v=0.6.0" width="190" alt="Bedside Cabinet"></a><br><a href="https://polymolly.dev/model/bedside-cabinet?ref=github-catalog"><b>Bedside Cabinet</b></a><br><sub>694 triangles</sub><br><sub>A bedside locker for a ward bed.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/overbed-table?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/overbed-table.d480.webp?v=0.3.0" width="190" alt="Overbed Table"></a><br><a href="https://polymolly.dev/model/overbed-table?ref=github-catalog"><b>Overbed Table</b></a><br><sub>468 triangles</sub><br><sub>A wheeled overbed table whose tray top reaches over a hospital bed from one telescopic post.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/exam-table?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/exam-table.d480.webp?v=0.4.0" width="190" alt="Examination Table"></a><br><a href="https://polymolly.dev/model/exam-table?ref=github-catalog"><b>Examination Table</b></a><br><sub>896 triangles</sub><br><sub>A padded examination couch for a clinic room.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/reception-desk?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/reception-desk.d480.webp?v=0.5.0" width="190" alt="Reception Desk"></a><br><a href="https://polymolly.dev/model/reception-desk?ref=github-catalog"><b>Reception Desk</b></a><br><sub>1,194 triangles</sub><br><sub>A clinic reception counter: a wooden ledge over a painted front with a blank sign panel.</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/waiting-seats?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/waiting-seats.d480.webp?v=0.2.0" width="190" alt="Waiting Seats"></a><br><a href="https://polymolly.dev/model/waiting-seats?ref=github-catalog"><b>Waiting Seats</b></a><br><sub>504 triangles</sub><br><sub>A row of waiting-room seats on a steel beam with T-shaped legs.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/wheelchair?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/wheelchair.d480.webp?v=0.4.0" width="190" alt="Wheelchair"></a><br><a href="https://polymolly.dev/model/wheelchair?ref=github-catalog"><b>Wheelchair</b></a><br><sub>1,080 triangles</sub><br><sub>A manual wheelchair with big spoked rear wheels and small front castors.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/medicine-cabinet?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/medicine-cabinet.d480.webp?v=0.5.0" width="190" alt="Medicine Cabinet"></a><br><a href="https://polymolly.dev/model/medicine-cabinet?ref=github-catalog"><b>Medicine Cabinet</b></a><br><sub>556 triangles</sub><br><sub>A painted cabinet with two light glass doors for a clinic's medicines.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/medical-cart?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/medical-cart.d480.webp?v=0.4.0" width="190" alt="Medical Cart"></a><br><a href="https://polymolly.dev/model/medical-cart?ref=github-catalog"><b>Medical Cart</b></a><br><sub>892 triangles</sub><br><sub>A rolling clinic supply cart on castors.</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/hand-sink?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/hand-sink.d480.webp?v=0.5.0" width="190" alt="Hand Wash Sink"></a><br><a href="https://polymolly.dev/model/hand-sink?ref=github-catalog"><b>Hand Wash Sink</b></a><br><sub>442 triangles</sub><br><sub>A clinical hand-wash station that stands against a wall.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/bedhead-panel?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/bedhead-panel.d480.webp?v=0.2.0" width="190" alt="Bedhead Panel"></a><br><a href="https://polymolly.dev/model/bedhead-panel?ref=github-catalog"><b>Bedhead Panel</b></a><br><sub>372 triangles</sub><br><sub>A wall trunking unit that hangs above a ward bed.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/lightbox-viewer?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/lightbox-viewer.d480.webp?v=0.2.0" width="190" alt="Lightbox Viewer"></a><br><a href="https://polymolly.dev/model/lightbox-viewer?ref=github-catalog"><b>Lightbox Viewer</b></a><br><sub>256 triangles</sub><br><sub>A wall film viewer: light panels side by side in a soft off-white frame.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/weighing-scale?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/weighing-scale.d480.webp?v=0.3.0" width="190" alt="Weighing Scale"></a><br><a href="https://polymolly.dev/model/weighing-scale?ref=github-catalog"><b>Weighing Scale</b></a><br><sub>188 triangles</sub><br><sub>A clinic weighing scale. Comes as Column Scale · Floor Scale · Baby Scale.</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/water-cooler?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/water-cooler.d480.webp?v=0.3.0" width="190" alt="Water Cooler"></a><br><a href="https://polymolly.dev/model/water-cooler?ref=github-catalog"><b>Water Cooler</b></a><br><sub>504 triangles</sub><br><sub>A floor water cooler with an upturned water bottle on top.</sub></td>
+<td width="25%" valign="top"><a href="https://polymolly.dev/model/medical-supplies?ref=github-catalog"><img src="https://polymolly.dev/thumbs/000000000000/medical-supplies.d480.webp?v=0.2.0" width="190" alt="Medical Supplies"></a><br><a href="https://polymolly.dev/model/medical-supplies?ref=github-catalog"><b>Medical Supplies</b></a><br><sub>240 triangles</sub><br><sub>A small clinic supply that stands on a cabinet or cart: pill bottles, pill boxes, a glove box, a clipboard, a kidney dish, a water jug with a cup, flowers in a vase or a bandage roll. Comes as Pill Bottles · Pill Boxes · Glove Box · Clipboard · Kidney Dish · Water Jug · Flower Vase · Bandage Roll.</sub></td>
+</tr>
+</table>
+
+## Characters
+
+<table>
+<tr>
+<td width="16%" valign="top"><a href="https://polymolly.dev/characters/doctor?ref=github-catalog"><img src="https://polymolly.dev/char-thumbs/doctor.webp" width="120" alt="Doctor"></a><br><a href="https://polymolly.dev/characters/doctor?ref=github-catalog"><b>Doctor</b></a></td>
+<td width="16%" valign="top"><a href="https://polymolly.dev/characters/doctor-f?ref=github-catalog"><img src="https://polymolly.dev/char-thumbs/doctor-f.webp" width="120" alt="Doctor (woman)"></a><br><a href="https://polymolly.dev/characters/doctor-f?ref=github-catalog"><b>Doctor (woman)</b></a></td>
+<td width="16%" valign="top"><a href="https://polymolly.dev/characters/nurse?ref=github-catalog"><img src="https://polymolly.dev/char-thumbs/nurse.webp" width="120" alt="Nurse"></a><br><a href="https://polymolly.dev/characters/nurse?ref=github-catalog"><b>Nurse</b></a></td>
+<td width="16%" valign="top"><a href="https://polymolly.dev/characters/nurse-f?ref=github-catalog"><img src="https://polymolly.dev/char-thumbs/nurse-f.webp" width="120" alt="Nurse (woman)"></a><br><a href="https://polymolly.dev/characters/nurse-f?ref=github-catalog"><b>Nurse (woman)</b></a></td>
+<td width="16%" valign="top"><a href="https://polymolly.dev/characters/patient?ref=github-catalog"><img src="https://polymolly.dev/char-thumbs/patient.webp" width="120" alt="Patient"></a><br><a href="https://polymolly.dev/characters/patient?ref=github-catalog"><b>Patient</b></a></td>
+<td width="16%" valign="top"><a href="https://polymolly.dev/characters/patient-f?ref=github-catalog"><img src="https://polymolly.dev/char-thumbs/patient-f.webp" width="120" alt="Patient (woman)"></a><br><a href="https://polymolly.dev/characters/patient-f?ref=github-catalog"><b>Patient (woman)</b></a></td>
+</tr>
+<tr>
+<td width="16%" valign="top"><a href="https://polymolly.dev/characters/receptionist?ref=github-catalog"><img src="https://polymolly.dev/char-thumbs/receptionist.webp" width="120" alt="Receptionist"></a><br><a href="https://polymolly.dev/characters/receptionist?ref=github-catalog"><b>Receptionist</b></a></td>
+</tr>
+</table>

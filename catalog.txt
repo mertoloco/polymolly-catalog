@@ -1,0 +1,3129 @@
+Poly Molly catalog, short list. Last update: 2026-12-25
+3,387 free low-poly 3D models on 2,428 pages, 57 packs, 518 rigged characters. Commercial use included, no credit required.
+License: https://polymolly.dev/license
+
+One heading per pack: ## <pack id> | name, then what the pack holds
+One line per model: <id> | name (the objects it comes as, separated by ;) | triangles
+One line per character: character <id> | name
+Model page: https://polymolly.dev/model/<id>?ref=github-catalog
+Pack page: https://polymolly.dev/pack/<pack id>?ref=github-catalog
+Character page: https://polymolly.dev/characters/<id>?ref=github-catalog
+
+## internet-cafe-2000s | 2000s Internet Cafe Pack
+A 2000s internet cafe and LAN party seen as a toy: silver and black PCs, early LCDs and flat CRTs, booths, a LAN room with gaming chairs, a console lounge, a cashier desk and snack bar, and a street front with a bus stop and period cars.
+gaming-tower | Gaming Tower (Silver; Black; Beige) | 2184
+tower-pc | Tower PC (Silver; Black; Late Beige) | 1192
+lcd-monitor | Early LCD Monitor | 952
+flat-crt-monitor | Flat-Face CRT Monitor | 1100
+multimedia-keyboard | Multimedia Keyboard (Multimedia; Gaming; Compact) | 1184
+optical-mouse | Optical Mouse (Wired Optical Mouse; Wireless Mouse with Cradle; Gaming Mouse) | 420
+pc-headset | PC Headset (Gaming Headset; Light Headset; Neckband Headset; Headset On Hook) | 592
+satellite-speakers | Satellite Speakers (Desk 2.1; Flat Panel; Tower) | 1112
+webcam | Webcam (Orb Webcam; Clip Webcam; Eyeball Webcam) | 544
+adsl-router | ADSL Router (Wireless Router; Router on Stand; Broadband Modem; Port Switch) | 568
+usb-gadgets | USB Gadgets | 436
+silver-laptop | Silver Laptop (Silver; Black) | 1144
+all-in-one-printer | All-in-One Printer | 884
+game-controllers | Game Controllers | 1152
+data-projector | Data Projector | 1064
+flip-phone | Flip Phone (On Desk; In Charger) | 588
+slider-phone | Slider Phone | 502
+mp3-player | MP3 Player (Hard-Drive MP3 Player; Flash-Stick MP3 Player; Portable CD Player) | 528
+home-console | Home Console (Slab Console; Cube Console; Big Box Console; Handheld) | 1100
+flat-tv | First Flat TV (Plasma TV on Stand; Wall-Mounted Plasma TV; LCD TV on Stand; Wall-Mounted LCD TV) | 1192
+rear-projection-tv | Rear-Projection TV | 1116
+dvd-player | DVD Player | 568
+glass-tv-stand | Glass TV Stand | 1328
+lan-table | LAN Party Table | 1764
+pc-booth | Internet Cafe Booth | 2964
+gaming-chair | Gaming Chair (Racing Chair; Mesh Task Chair; Cube Stool) | 1192
+cashier-desk | Cashier Desk (Straight; L-Shaped) | 2980
+snack-bar-counter | Snack Bar Counter | 2476
+lan-stage | LAN Stage | 1744
+spinner-rack | Spinner Rack | 2392
+phone-display-stand | Phone Display Stand | 1784
+photo-print-kiosk | Photo Print Kiosk | 1980
+wall-network-cabinet | Wall Network Cabinet (8 Port; 24 Port) | 992
+trophy-shelf | Trophy Shelf | 1190
+overhead-cable-tray | Overhead Cable Tray (Wall Cable Tray; Hung Cable Tray) | 760
+banner-truss | Banner Truss | 1612
+wall-poster | Wall Poster (Snap Frame Poster; Pinned Poster; Banner Poster) | 564
+tournament-board | Tournament Board | 1180
+cable-kit | LAN Cable Kit (Cable Reel; Six-Way Power Strip; Floor Cable Protector) | 1200
+lan-snacks | LAN Snacks | 564
+lan-luggage | LAN Luggage | 564
+bean-to-cup-machine | Bean-to-Cup Machine | 1190
+drinks-chiller | Drinks Chiller | 2498
+internet-kiosk | Internet Kiosk (Internet Kiosk; Seated Internet Kiosk) | 1200
+dado-trunking | Dado Trunking | 768
+pos-terminal | POS Terminal | 592
+digital-camera | Digital Camera (Compact Camera; Camcorder; Bridge Camera; Camera In Dock) | 578
+touch-jukebox | Touch Jukebox | 1168
+repair-bench | Repair Bench (Repair Bench; Worn Repair Bench) | 1796
+netcafe-storefront | Internet Cafe Storefront (Storefront, Middle Door; Storefront, Side Door; Storefront, Glazed Only) | 1992
+bus-stop | Bus Stop | 1658
+cash-machine | Cash Machine (Through-Wall Cash Machine; Freestanding Cash Machine) | 2132
+pavement-sign | Pavement Sign (A-Board; Swing Sign; Feather Flag) | 780
+satellite-dish | Satellite Dish (Satellite Dish; TV Aerial) | 922
+pay-and-display | Pay and Display Machine (Pay and Display Machine; Pay and Display Machine, Plain Hood) | 2228
+recycling-bank | Recycling Bank (Igloo Bottle Bank; Paper Bank) | 1832
+city-hatchback | City Hatchback (Five-Door; Three-Door) | 3500
+tuner-hatch | Tuner Hatch | 3476
+compact-mpv | Compact MPV (Sliding; Hinged) | 3466
+compact-van | Compact Van | 3404
+sport-scooter | Sport Scooter | 2412
+character backpacker | Backpacker
+character cafe-attendant | Internet cafe attendant
+character cafe-attendant-f | Internet cafe attendant (woman)
+character lan-gamer | LAN gamer
+character lan-gamer-f | LAN gamer (woman)
+character lan-organiser | LAN party organizer
+character tech-courier | Tech courier
+character y2k-teen | Y2K teen
+character y2k-teen-f | Y2K teen (girl)
+
+## disco-club-70s | 70s Disco Club Pack
+A 1970s disco club seen as a toy: a lit dance floor under a truss of par cans and mirror balls, a DJ booth with turntables, a stage, velvet booths and a bar, a coat check, restrooms and a street entrance with a canopy, a velvet rope queue and period cars.
+club-wall | Club Wall (Shag Pile Wall; Mirror Tile Wall; Wood Slat Wall; Padded Vinyl Wall; Painted Brick Wall) | 876
+club-floor | Club Floor (Swirl Carpet; Herringbone Parquet; Vinyl Checker; Terrazzo) | 584
+dance-floor | Lit Dance Floor | 1440
+club-entrance | Club Entrance | 1944
+mirror-column | Mirror Column | 1456
+glass-block-partition | Glass Block Partition | 1688
+room-divider | Room Divider | 1560
+entrance-canopy | Entrance Canopy (Barrel Entrance Canopy; Flat Entrance Canopy) | 1730
+rope-stanchions | Rope Stanchions (Brass; Chrome) | 2412
+roof-marquee | Roof Marquee | 2440
+host-podium | Host Podium (Host Stand; Valet Cabinet) | 1168
+club-pavement-sign | Club Pavement Sign (A-Frame; Lightbox) | 1156
+dance-floor-truss | Dance Floor Truss | 2910
+mirror-ball | Mirror Ball | 1186
+light-tree | Light Tree | 2478
+dj-booth | DJ Booth (Lit Panel DJ Booth; Studded Vinyl DJ Booth; Mirror Tile DJ Booth) | 1794
+turntable-deck | Turntable Deck (Walnut Turntable; Silver Turntable) | 1170
+dj-mixer | DJ Mixer | 600
+record-crates | Record Crates | 1184
+reel-to-reel | Reel-to-Reel Deck (Deck; Console) | 1174
+speaker-stack | Speaker Stack (Bin and Horn Stack; Column Stack; Walnut Cabinet) | 2012
+amp-rack | Amp Rack | 1200
+fog-machine | Fog Machine | 590
+light-pillar | Light Pillar | 2492
+dance-podium | Dance Podium (Round Dance Podium; Square Dance Podium; Tiered Dance Podium; Mirror Dance Podium) | 1656
+go-go-cage | Go-Go Cage (Round Go-Go Cage; Square Go-Go Cage) | 1776
+follow-spot | Follow Spot | 2452
+light-console | Light Console | 1198
+oil-wheel-projector | Oil Wheel Projector | 1160
+club-stage | Club Stage (Chase Bulb Club Stage; Lit Panel Club Stage; Velvet Skirt Club Stage) | 1744
+tinsel-curtain | Tinsel Curtain | 1579
+mic-stand | Microphone Stand | 1000
+velvet-booth | Velvet Booth (Half-Moon Booth; Straight Booth; Corner Booth) | 2526
+velvet-sofa | Velvet Sofa | 1544
+tub-chair | Tub Chair | 987
+lounge-table | Lounge Table | 970
+lounge-lamp | Lounge Lamp | 496
+velvet-pouf | Velvet Pouf (Round Velvet Pouf; Cube Velvet Pouf; Mushroom Velvet Pouf) | 508
+conversation-pit | Conversation Pit | 2990
+wall-light-panel | Wall Light Panel (Circles; Waves; Sunburst; Grid) | 880
+globe-sconce | Globe Sconce (Cluster Sconce; Single Globe Sconce; Sunburst Sconce) | 548
+disco-bar | Disco Bar Counter (Quilted Disco Bar Counter; Glass Block Disco Bar Counter; Mirror Tile Disco Bar Counter) | 2700
+back-bar | Back Bar | 2988
+disco-bar-stool | Disco Bar Stool | 988
+bar-glassware | Bar Glassware (Cocktail Tray; Champagne Bucket; Bottle Row; Ice Bucket) | 600
+cash-register | Cash Register | 600
+cigarette-machine | Cigarette Machine | 2412
+underbar-station | Underbar Station | 1772
+coat-check-counter | Coat Check Counter | 1800
+garment-rail | Garment Rail | 1708
+stereo-console | Stereo Console (Stereo Console (Tapered Legs); Stereo Console (Plinth)) | 1796
+tulip-planter | Tulip Planter | 634
+toilet-cubicles | Toilet Cubicles | 1774
+vanity-mirror-counter | Vanity Mirror Counter | 1784
+hand-dryer | Hand Dryer | 528
+muscle-car | Muscle Car (Hardtop; Fastback; Convertible) | 3494
+land-yacht-sedan | Land Yacht Sedan (Plain Hardtop; Vinyl Roof; Land Yacht Taxi) | 4478
+station-wagon | Station Wagon | 4424
+stretch-limousine | Stretch Limousine | 4440
+chopper-motorcycle | Chopper Motorcycle | 2460
+roadie-box-van | Roadie Box Van | 4500
+character bartender-70s | Bartender (70s)
+character bartender-70s-f | Bartender (70s, woman)
+character chauffeur | Chauffeur
+character clubgoer | Clubgoer
+character clubgoer-f | Clubgoer (woman)
+character coat-check-f | Coat check attendant
+character disco-dancer | Disco dancer
+character disco-dancer-f | Disco dancer (woman)
+character disco-singer-f | Disco singer
+character dj-70s | DJ (70s)
+character dj-70s-f | DJ (70s, woman)
+character doorman | Doorman
+character drummer-70s | Drummer (70s)
+character go-go-dancer-f | Go-go dancer
+character roadie | Roadie
+character valet | Valet
+character valet-f | Valet (woman)
+
+## nineties-office | 90s Office Pack
+A 1990s office floor seen as a toy: beige PCs and CRT monitors, printers, fax and photocopier, fabric cubicles, swivel chairs, a reception lobby, meeting and server rooms under a drop ceiling, and a little street front with an entrance, a courier van and a company car.
+retro-pc-tower | Retro PC Tower | 3168
+desktop-pc | Desktop PC | 1154
+crt-monitor | CRT Monitor | 904
+computer-keyboard | Computer Keyboard (Full Keyboard; Ergonomic Keyboard; Compact Keyboard) | 999
+computer-mouse | Mouse and Pad (Two Button; Three Button; Trackball) | 384
+desk-speakers | Desk Speakers | 698
+dot-matrix-printer | Dot Matrix Printer | 1184
+inkjet-printer | Inkjet Printer | 900
+laser-printer | Laser Printer | 972
+flatbed-scanner | Flatbed Scanner | 700
+dialup-modem | Dial-up Modem (External Modem; Modem with Phone; Network Hub) | 496
+fax-machine | Fax Machine | 880
+sorter-photocopier | Sorter Photocopier | 1972
+multiline-phone | Multi-line Desk Phone (Desk; Conference) | 796
+cordless-phone | Cordless Phone (Cordless Phone; Answering Machine Phone) | 492
+desk-gadgets | Desk Gadgets (Pocket Organizer; Pager in Holder; Brick Phone in Charger; Adding Machine; Dictaphone; Desk Calculator) | 412
+disc-storage | Disc Storage | 628
+retro-laptop | Retro Laptop | 994
+ups-unit | UPS Unit (UPS Tower; Floor UPS Cabinet; UPS Slab) | 752
+server-shelf | Server Shelf | 1800
+overhead-projector | Overhead Projector | 952
+projection-screen | Projection Screen | 1000
+av-trolley | AV Trolley | 992
+electric-typewriter | Electric Typewriter | 992
+desk-fan | Office Fan (Desk Fan; Pedestal Fan; Box Fan) | 888
+microwave-oven | Microwave Oven (Dials; Keypad) | 758
+drip-coffee-maker | Drip Coffee Maker (Drip Coffee Maker; Office Twin Coffee Maker) | 700
+paper-shredder | Paper Shredder (Floor Paper Shredder; Basket-top Paper Shredder) | 800
+executive-desk | Executive Desk (Wood Executive Desk; Laminate Executive Desk) | 1700
+workstation-desk | Computer Workstation | 1800
+cubicle-desk | Cubicle Worksurface (Corner; Straight) | 1536
+reception-counter | Reception Counter (Curved Reception Counter; Straight Reception Counter; L-Shaped Reception Counter) | 2270
+swivel-chair | Swivel Chair | 1000
+guest-chair | Guest Chair | 544
+cubicle-panel | Cubicle Panel | 800
+cubicle-overhead | Cubicle Overhead Bin | 876
+binder-shelving | Binder Shelving | 1780
+tambour-cabinet | Tambour Cabinet (Low Tambour Cabinet; Tall Tambour Cabinet) | 1188
+office-safe | Office Safe | 886
+mail-cart | Mail Cart (Mail Cart; Wall Mail Sorter) | 1192
+archive-boxes | Archive Boxes | 736
+desk-lamp | Desk Lamp (Banker Lamp; Halogen Lamp; Anglepoise Lamp) | 682
+torchiere-lamp | Torchiere Floor Lamp (Torchiere Lamp; Fluted Torchiere; Tree Lamp) | 1000
+desk-organiser | Desk Organizer (Rotary Card File; Stacked Letter Trays; Pen Cup with Scissors; Stapler, Tape and Punch Set; Desk Blotter with Pen Stand; Business Card Holder) | 588
+wall-planner | Wall Planner (Year Planner; Flip Calendar; In-Out Board; Dry-Wipe Month) | 580
+fire-extinguisher | Fire Extinguisher | 492
+floor-planter | Office Floor Plant (Yucca; Braided Ficus; Rubber Plant; Dracaena) | 732
+office-aquarium | Office Aquarium | 1580
+water-jug-rack | Water Jug Rack | 980
+office-wall | Office Wall | 772
+office-flooring | Office Flooring (Carpet Tiles; Speckle Carpet; Lino Checker; Terrazzo) | 288
+drop-ceiling | Drop Ceiling | 844
+office-column | Office Column | 716
+lift-doors | Lift Doors (Lift Doors; Lift Doors Open) | 1158
+directory-board | Directory Board | 600
+office-entrance | Office Entrance | 1436
+office-facade | Office Block | 3500
+flag-poles | Flag Poles | 2000
+newspaper-box | Newspaper Box (Coin Box; Free Paper; Double) | 880
+ash-urn | Ash Urn | 534
+phone-kiosk | Phone Kiosk (Pedestal Pay Phone; Half Booth; Twin Pay Phone) | 1280
+parcel-van | Parcel Van | 4440
+company-car | Company Car (Saloon; Estate; Hatchback) | 3470
+water-delivery-truck | Water Delivery Truck | 4496
+character courier-90s | Courier (90s)
+character courier-90s-f | Courier (90s, woman)
+character it-tech | IT technician
+character it-tech-f | IT technician (woman)
+character mail-clerk | Mail clerk
+character office-clerk | Office clerk
+character office-clerk-f | Office clerk (woman)
+character office-manager | Office manager
+character power-suit-f | Power-suit executive (woman)
+character receptionist-90s | Receptionist (90s)
+character water-man | Water delivery man
+
+## airport | Airport Pack
+A toy regional airport, packed: a cutaway terminal of arrivals, departures, security, an airside shopping and food hall with a mezzanine lounge and two gate piers; a jet bridge on each pier, a fleet of seventeen aircraft (narrow-body, wide-body, jumbo, double-deck, supersonic, trijet, regional jet, turboprop, twin commuter, vintage airliner, freighter, business jet, light aircraft, floatplane, biplane, utility helicopter, private jet), a control tower, a cargo terminal, a crash tender, and the tugs, loaders, trucks and buses that turn the aircraft round.
+airliner | Narrow-body Airliner | 4776
+turboprop | Regional Turboprop | 2894
+jet-bridge | Jet Bridge | 2274
+control-tower | Control Tower | 2726
+terminal-hall | Terminal Hall | 2696
+gate-pier | Gate Pier (Gate Pier with Escalators; Gate Pier with Stair) | 2984
+gate-desk | Gate Desk | 996
+check-in-desk | Check-in Desk | 1600
+baggage-carousel | Baggage Carousel | 1598
+departure-board | Departure Board | 692
+passport-booth | Passport Control Booth | 1680
+luggage-trolley | Luggage Trolley | 584
+baggage-tug | Baggage Tug | 1698
+baggage-cart | Baggage Cart | 2500
+uld-dolly | ULD Dolly | 1200
+uld-container | ULD Container (LD3 Container; Netted Pallet) | 484
+belt-loader | Belt Loader | 2584
+catering-truck | Catering Truck | 3288
+fuel-truck | Fuel Truck (Fuel Bowser; Hydrant Dispenser) | 2862
+pushback-tug | Pushback Tug (Pushback Tug; Pushback Tug with Tow Bar) | 1774
+stairs-truck | Airport Stairs Truck | 2748
+deicing-truck | De-icing Truck | 3474
+apron-bus | Apron Bus | 2640
+follow-me-car | Follow-me Car (Follow-me Estate; Follow-me Pickup) | 1800
+ground-power-unit | Ground Power Unit | 2072
+wheel-chocks | Wheel Chocks (Rubber Chocks; Timber Chocks) | 188
+wind-sock | Wind Sock | 678
+floodlight-mast | Apron Floodlight Mast | 1290
+widebody-airliner | Wide-body Airliner | 6196
+regional-jet | Regional Jet | 2700
+cargo-freighter | Cargo Freighter | 3545
+business-jet | Business Jet | 2144
+light-aircraft | Light Aircraft | 1350
+cargo-loader | ULD Cargo Loader | 4492
+towbarless-tug | Towbarless Tug | 2172
+service-truck | Aircraft Service Truck (Lavatory Truck; Water Truck) | 3032
+arff-truck | Airport Crash Tender | 3378
+cargo-terminal | Cargo Terminal | 4232
+kerb-canopy | Drop-off Canopy | 1470
+airside-shop | Airside Shop Unit (Duty-Free Shop; Fashion Boutique; Newsstand; Terminal Cafe; Fast-Food Counter) | 2590
+security-lane | Security Screening Lane (Body Scanner Lane; Arch Lane; Plain Lane) | 1892
+checkin-kiosk | Self Check-in Kiosk | 1092
+bag-drop | Self Bag Drop | 1100
+beam-seating | Airport Beam Seating (Charging Column; End Table) | 744
+restroom-front | Restroom Entrance | 900
+moving-walkway | Moving Walkway | 1584
+escalator | Escalator | 1504
+mezzanine | Mezzanine Deck | 1784
+customs-exit | Customs Exit | 1224
+blast-fence | Jet Blast Fence | 1160
+taxiway-sign | Taxiway Sign (Location Sign; Direction Sign; Mandatory Sign) | 292
+taxiway-light | Taxiway Light (Edge Light; Center Light; Guard Light) | 108
+uld-rack | ULD Storage Rack | 1196
+jumbo-jet | Jumbo Jet | 4375
+double-deck-airliner | Double-deck Airliner | 5080
+supersonic-airliner | Supersonic Airliner | 5988
+trijet | Trijet Airliner | 4996
+vintage-airliner | Vintage Airliner | 3200
+utility-helicopter | Utility Helicopter | 2432
+twin-commuter | Twin Commuter | 2052
+floatplane | Floatplane | 1690
+biplane | Biplane | 1626
+private-jet | Private Jet | 2288
+character cabin-crew | Cabin crew
+character cabin-crew-f | Cabin crew (woman)
+character marshaller | Marshaller
+character pilot | Pilot
+character pilot-f | Pilot (woman)
+character ramp-agent | Ramp agent
+character security-screener | Security screener
+character traveller | Traveler
+character traveller-f | Traveler (woman)
+
+## ancient-egypt | Ancient Egypt Pack
+A toy Nile town of the pharaohs: a temple with pylon, columned hall and sanctuary, pyramids built and half built, a sphinx, obelisks, a palace and a villa, mudbrick houses, workshops and walls, fields with a shaduf, quarry sledges, chariots and river boats.
+pylon-gateway | Temple Pylon | 6490
+hypostyle-hall | Hypostyle Hall | 6496
+inner-sanctuary | Temple Sanctuary | 5000
+barque-kiosk | Barque Kiosk | 2860
+lotus-pool | Lotus Pool | 2356
+granite-obelisk | Obelisk | 3340
+guardian-sphinx | Sphinx | 7934
+sphinx-avenue | Sphinx Avenue (Ram Sphinx; Lion Sphinx; Human-Headed Sphinx) | 2880
+seated-colossus | Seated Colossus | 3962
+egyptian-deity | Deity Statue (Falcon-headed God; Ibis-headed God; Jackal-headed God; Cat-headed Goddess; Ram-headed God; Cow-horned Goddess) | 2468
+sacred-barque | Sacred Barque | 3978
+stone-naos | Stone Shrine (Pyramid-Topped Shrine; Flat-Topped Shrine) | 2282
+offering-table | Offering Table | 1191
+lotus-brazier | Bronze Brazier | 1178
+papyrus-column | Papyrus Column | 1614
+stone-pyramid | Pyramid | 3046
+step-pyramid | Step Pyramid | 4384
+pyramid-construction | Pyramid Under Construction | 4440
+mastaba | Mastaba Tomb (Limestone Mastaba; Mudbrick Mastaba) | 4064
+rock-tomb | Rock-cut Tomb | 2984
+couchant-lion | Guardian Lion (Guardian Lion, Paws Forward; Guardian Lion, Paws Crossed; Granite Guardian Lion) | 2496
+pharaoh-palace | Palace Hall | 6428
+pharaoh-throne | Royal Throne Dais | 2960
+nile-villa | Noble Villa | 4842
+mudbrick-townhouse | Town House (Two-Storey Town House; One-Storey Town House; Three-Storey Town House; Cutaway Town House) | 3494
+workers-row-house | Workers’ House | 2916
+reed-hut | Reed Hut | 1982
+beehive-granary | Domed Granary | 2907
+egyptian-bakery | Bakery | 3434
+beer-brewery | Brewery | 3496
+nile-potters-wheel | Potter’s Wheel (Jar; Bowl; Beaker) | 976
+ground-loom | Ground Loom | 1778
+reed-market-stall | Reed Market Stall | 2492
+mudbrick-wall | Mudbrick Wall | 1388
+mudbrick-gate | Town Gate | 3000
+mudbrick-tower | Mudbrick Tower | 2783
+mudbrick-yard | Brickmakers’ Yard | 2110
+nile-threshing-floor | Threshing Floor | 2976
+reed-fence | Reed Fence | 1132
+shaduf | Shaduf | 1768
+saqiya-wheel | Ox Water Wheel | 2988
+irrigation-canal | Irrigation Canal | 1752
+papyrus-reeds | Papyrus Reeds | 800
+nile-quay | Stone Quay | 1796
+limestone-quarry | Limestone Quarry | 2764
+limestone-blocks | Stone Blocks | 1432
+mudbrick-ramp | Construction Ramp | 2656
+egyptian-chariot | Chariot (War Chariot; Royal Chariot; Hunting Chariot) | 2352
+egyptian-ox-cart | Egyptian Ox Cart | 3464
+stone-sledge | Stone Sledge (Quarry Block; Statue; Obelisk Piece; Column Drums) | 2928
+papyrus-skiff | Papyrus Skiff | 2252
+nile-sailboat | Nile Sailing Boat | 3626
+royal-barge | Royal Barge | 5860
+nile-cargo-barge | Cargo Barge (Obelisk Cargo; Block Cargo; Grain Cargo; Jar Cargo; Cattle Cargo) | 3696
+pharaoh-litter | Carrying Chair | 2472
+lion-leg-chair | Egyptian Chair (Lion-Leg Chair; Lattice Stool; Folding Duck-Head Stool) | 992
+lion-bed | Lion Bed | 1788
+gabled-chest | Gabled Chest | 988
+senet-board | Senet Game | 593
+arched-harp | Arched Harp | 1136
+jar-stand | Jar Stand | 1160
+pipe-beehives | Pipe Beehives | 1188
+reed-awning | Reed Shade | 2108
+crocodile | Nile Crocodile (Basking Crocodile; Crocodile, Jaws Open; Swimming Crocodile) | 2112
+character egyptian-boatman | Egyptian boatman
+character egyptian-kid | Egyptian boy
+character egyptian-farmer-f | Egyptian farm woman
+character egyptian-farmer | Egyptian farmer
+character egyptian-kid-f | Egyptian girl
+character egyptian-labourer | Egyptian labourer
+character egyptian-musician-f | Egyptian musician
+character egyptian-noble | Egyptian noble
+character egyptian-noble-f | Egyptian noblewoman
+character egyptian-priest | Egyptian priest
+character egyptian-priestess-f | Egyptian priestess
+character egyptian-queen-f | Egyptian queen
+character egyptian-scribe | Egyptian scribe
+character egyptian-servant-f | Egyptian servant
+character egyptian-soldier | Egyptian soldier
+character egyptian-pharaoh | Pharaoh
+
+## ancient-rome | Ancient Rome Pack
+A toy Roman harbor town: a walled town with an aqueduct, a forum with temples, a basilica and a triumphal arch, houses, shops and baths, a circus and an amphitheatre, galleys and merchant ships, chariots, wagons, siege engines, a legion camp and a country villa.
+podium-temple | Podium Temple | 6484
+round-temple | Round Temple | 4954
+basilica-hall | Basilica Hall | 6447
+domus | Domus Town House | 6492
+insula | Insula Apartment Block | 4858
+taberna-shop | Taberna Shop (Thermopolium; Wine Shop; Bakery Shop; Cloth Shop) | 3168
+pistrinum | Pistrinum Bakery | 3500
+thermae | Thermae Bath House | 6417
+horreum | Horreum Granary | 5000
+villa-rustica | Villa Rustica | 6484
+water-castellum | Water Castellum | 3458
+amphitheatre | Amphitheatre | 6493
+forum-colonnade | Forum Colonnade | 1792
+aqueduct-arcade | Aqueduct Arcade | 2988
+roman-wall | Roman Town Wall | 1588
+roman-wall-tower | Roman Wall Tower | 2978
+roman-gate | Roman Town Gate | 4492
+roman-wall-stair | Roman Wall Stair | 2960
+triumphal-arch | Triumphal Arch | 2980
+speakers-platform | Speakers' Platform | 2914
+nymphaeum | Nymphaeum Fountain | 2996
+circus-gates | Circus Starting Gates | 4484
+circus-spina | Circus Spina | 4456
+circus-stand | Circus Stand | 2964
+harbour-mole | Harbor Mole | 1624
+harbour-lighthouse | Harbor Lighthouse | 4483
+basalt-road | Basalt Road | 1948
+mosaic-floor | Mosaic Floor | 2332
+camp-watchtower | Camp Watchtower | 3000
+circus-chariot | Circus Chariot (Racing Chariot; Parade Chariot) | 2320
+plaustrum-wagon | Plaustrum Ox Wagon (Amphorae; Sacks; Olive Baskets; Hay; Empty) | 3480
+carpentum-carriage | Carpentum Carriage | 3490
+raeda-wagon | Raeda Travel Wagon (Luggage; Empty Rack) | 3500
+cisium-gig | Cisium Gig | 2500
+lectica-litter | Lectica Litter | 2476
+trireme-galley | Trireme Galley | 5152
+corbita-ship | Corbita Merchant Ship | 3888
+tow-barge | River Barge | 3896
+harbour-skiff | Harbor Skiff | 2404
+ballista | Ballista | 1702
+onager | Onager | 2500
+siege-tower | Siege Tower | 3968
+battering-ram | Battering Ram | 3986
+legion-tent | Legion Tent | 2500
+legion-arms-rack | Legion Arms Rack | 2486
+garland-altar | Garland Altar | 1132
+lararium-shrine | Lararium Shrine | 1194
+cult-statue | Cult Statue | 5222
+milestone | Milestone | 1356
+inscribed-tombstone | Inscribed Tombstone | 1638
+equestrian-statue | Equestrian Statue | 7972
+street-fountain | Street Fountain | 2340
+forum-stall | Forum Stall | 2428
+amphora-rack | Amphora Rack | 2460
+dolia-store | Dolia Store | 2350
+olive-press | Olive Press | 3984
+donkey-mill | Donkey Mill | 2428
+tripod-brazier | Tripod Brazier | 1134
+candelabrum | Candelabrum | 1146
+triclinium-couches | Triclinium Couches | 2971
+arca-strongbox | Arca Strongbox | 992
+stone-exedra | Stone Exedra | 2892
+puteal-well | Puteal Well | 1188
+labrum-basin | Labrum Basin | 1506
+fullery-vats | Fullery Vats | 2386
+stone-pine | Stone Pine | 2410
+olive-tree | Olive Tree | 1580
+character roman-charioteer | Charioteer
+character roman-gladiator | Gladiator
+character roman-baker | Roman baker
+character roman-kid | Roman boy
+character roman-centurion | Roman centurion
+character roman-craftsman | Roman craftsman
+character roman-farmer | Roman farmer
+character roman-fisherman | Roman fisherman
+character roman-kid-f | Roman girl
+character roman-labourer | Roman labourer
+character roman-legionary | Roman legionary
+character roman-matron-f | Roman matron
+character roman-merchant | Roman merchant
+character roman-merchant-f | Roman merchant (woman)
+character roman-priest | Roman priest
+character roman-senator | Roman senator
+character roman-vestal-f | Vestal priestess
+
+## cafe-bakery | Cafe Bakery Pack
+A busy toy café-bakery shown as a cutaway with its own walls, floor and shopfront: a glass pastry case and a service counter with an espresso machine and brew gear, a bakehouse with deck and rack ovens, a dough mixer, a proofer, tray racks, a work table and ingredient stores, bread shelves, banquettes, bistro tables, bar stools at the window, a pastry cart, a street terrace and a three-wheel coffee truck, for cozy, shop and life-sim games.
+display-case | Display Case | 1500
+cafe-counter | Service Counter | 1198
+espresso-machine | Espresso Machine | 892
+bakery-oven | Deck Oven | 1400
+bread-shelf | Bread Shelf | 1132
+tray-rack | Tray Rack | 888
+baking-table | Baker's Table | 880
+bistro-table | Bistro Table | 416
+bistro-chair | Bistro Chair | 440
+menu-board | Menu Board | 240
+bakery-goods | Bakery Goods (Cake Dome; Cupcake Tier; Croissant Basket; Bread Basket; Cookie Jar; Tart Tray) | 328
+cafe-tableware | Cafe Tableware (Cup and Saucer; Latte Glass; Cake Slice; Croissant Plate; Teapot Set; Cup Stack; Milk Jug) | 262
+cafe-wall | Cafe Wall | 780
+cafe-shopfront | Cafe Shopfront | 1432
+cafe-floor | Cafe Floor | 3184
+dough-mixer | Dough Mixer | 956
+proofing-cabinet | Proofing Cabinet | 1038
+rack-oven | Rack Oven | 1358
+wash-station | Wash Station (Double Sink; Pass-through Dishwasher) | 740
+bakery-stores | Bakery Stores (Flour Sacks; Ingredient Bin; Egg Trays; Sugar Tub; Dough Tubs; Bakery Scale) | 480
+bakery-fridge | Bakery Fridge | 282
+brew-gear | Brew Gear (Coffee Grinder; Pour-over Stand; Cold Brew Tower; Bean Jars; Syrup Rack; Water Boiler) | 500
+condiment-station | Condiment Station | 880
+cafe-banquette | Cafe Banquette | 832
+bar-stool | Bar Stool | 248
+pastry-cart | Pastry Cart | 912
+coffee-truck | Coffee Truck | 1592
+character baker | Baker
+character barista | Barista
+
+## castle-siege | Castle & Siege Pack
+A stone castle under siege: a round donjon, barbican, machicolated towers, a moat with a drawbridge and a broken wall, and the army outside with trebuchet, mangonel, belfry, ram, mantlets, earthworks, wagons and its camp.
+counterweight-trebuchet | Counterweight Trebuchet | 3976
+round-donjon | Round Donjon | 6484
+siege-belfry | Siege Belfry | 3988
+barbican | Barbican | 3374
+machicolated-tower | Machicolated Tower | 3478
+stair-turret | Stair Turret | 3184
+postern-wall | Postern Wall | 1774
+wall-hoarding | Wall Hoarding | 1792
+wall-breach | Breached Wall | 2948
+breached-tower | Ruined Tower | 3418
+tower-hoist | Wall Hoist | 1792
+moat-straight | Moat | 1152
+moat-corner | Moat Bend | 1524
+moat-drawbridge | Moat Drawbridge | 2980
+earthwork-bank | Siege Earthwork | 1772
+stake-barrier | Stake Barrier | 1518
+gabion-row | Gabion Row | 1760
+siege-mine-entrance | Siege Mine | 1792
+chapel | Castle Chapel | 3500
+castle-barracks | Castle Barracks | 3500
+armoury | Armoury | 3500
+castle-kitchen | Castle Kitchen | 3500
+well-house | Well House | 1702
+bailey-storehouse | Bailey Storehouse | 3490
+siege-workshop | Siege Workshop | 3500
+mangonel | Mangonel | 2652
+springald | Springald | 2438
+bombard | Bombard | 2488
+siege-ram | Siege Ram | 3902
+sapper-shed | Sapper Shed | 2936
+siege-mantlet | Siege Mantlet | 2368
+siege-ladder | Scaling Ladder | 1752
+assault-bridge | Assault Bridge | 3900
+war-wagon | War Wagon | 3492
+forge-wagon | Forge Wagon | 3500
+water-cart | Water Cart | 2484
+timber-wagon | Timber Wagon | 3500
+ladder-cart | Ladder Cart | 3500
+siege-capstan | Siege Capstan | 2398
+lords-pavilion | Lord's Pavilion | 3500
+soldier-tent | Soldier Tent | 1974
+sentry-hut | Sentry Hut | 2000
+camp-cookfire | Camp Cookfire | 2496
+horse-picket | Horse Picket Line | 1800
+fletcher-bench | Fletcher's Bench | 1772
+shot-mason-bench | Shot Mason's Banker | 1790
+siege-ammo | Siege Ammunition | 940
+fascine-stack | Fascine Stack | 1712
+timber-stack | Timber Stack | 2032
+baggage-pile | Baggage Pile | 2438
+pavise | Pavise | 956
+pitch-cauldron | Pitch Cauldron | 1168
+war-drum | War Drum | 598
+lance-rack | Lance Rack | 2028
+high-table | High Table | 2956
+barracks-bunk | Barracks Bunk | 1780
+chapel-altar | Chapel Altar | 1792
+campaign-table | Campaign Table | 1744
+spinning-wheel | Spinning Wheel | 998
+sheerlegs | Sheerlegs | 2742
+character castle-archer | Castle archer
+character castle-archer-f | Castle archer (woman)
+character castle-cook | Castle cook
+character castle-maid | Castle maid
+character chaplain | Chaplain
+character crossbowman | Crossbowman
+character herald-drummer | Herald drummer
+character man-at-arms | Man-at-arms
+character sapper | Sapper
+character sapper-f | Sapper (woman)
+character siege-engineer | Siege engineer
+character siege-lady | Siege lady
+character siege-lord | Siege lord
+character siege-soldier | Siege soldier
+character siege-soldier-f | Siege soldier (woman)
+character trebuchet-crew | Trebuchet crew
+
+## christmas-market | Christmas Market Pack
+A snowy European Christmas market in a town square as a toy set: timber stalls, a giant decorated tree with a toy train, a walk-in pyramid, a grotto, light figures, an ice garden, gabled houses, sleighs, carriages and festive vans.
+giant-christmas-tree | Giant Christmas Tree | 4476
+christmas-pyramid | Christmas Pyramid | 6404
+town-hall | Town Hall | 6494
+gabled-townhouse | Gabled Townhouse | 3500
+santas-grotto | Santa's Grotto | 3468
+choir-stage | Choir Stage | 2972
+market-entrance-arch | Market Entrance Arch | 2944
+candle-arch | Candle Arch | 2984
+skate-rental-hut | Skate Rental Hut | 2000
+gingerbread-house | Gingerbread House | 3478
+sentry-box | Toy Sentry Box | 1736
+market-chalet-stall | Market Chalet Stall | 1992
+corner-chalet-stall | Corner Chalet Stall | 3488
+mulled-wine-hut | Mulled Wine Hut | 3464
+grill-stall | Grill Stall | 3484
+sweets-stall | Sweets Stall | 1992
+gingerbread-stall | Gingerbread Stall | 1972
+bakery-stall | Bakery Stall | 1998
+ornament-stall | Ornament Stall | 1994
+chestnut-roaster-cart | Chestnut Roaster Cart | 2452
+toy-train-loop | Toy Train Loop | 2984
+snow-globe | Giant Snow Globe | 1794
+giant-nutcracker | Giant Nutcracker | 2496
+ice-sculpture | Ice Sculpture | 2162
+ice-bar | Ice Bar | 1772
+reindeer-light-figure | Reindeer Light Figure | 2376
+light-sculpture | Light Sculpture | 2492
+santa-sleigh | Santa's Sleigh | 2460
+reindeer-statue | Reindeer Statue | 2416
+santa-throne | Santa Throne | 1780
+wish-postbox | Wish Postbox | 886
+elf-workbench | Elf Workbench | 1800
+gift-pile | Gift Pile | 1200
+candy-cane-post | Candy Cane Lamp Post | 2398
+skating-aid | Skating Aid | 1028
+light-tunnel | Light Tunnel | 1772
+winter-dome | Winter Dome | 1994
+star-lantern | Star Lantern | 1176
+market-lantern | Market Lantern Post | 2496
+light-strand-span | Light Strand Span | 3104
+garland-swag | Garland Swag | 2268
+wreath | Wreath | 2496
+icicle-lights | Icicle Light Curtain | 2044
+decorated-fir | Decorated Fir | 1980
+tree-sale-stand | Christmas Tree Sale | 2432
+patio-heater | Patio Heater | 1192
+fire-basket | Fire Basket | 1182
+stand-up-table | Stand-up Table | 1682
+beer-tent-set | Beer Tent Set | 1436
+fur-bench | Fur Bench | 1252
+market-fence | Market Fence | 1084
+vintage-delivery-van | Vintage Delivery Van | 3496
+mulled-wine-van | Mulled Wine Van | 3496
+festive-food-truck | Festive Food Truck | 4500
+tree-delivery-truck | Tree Delivery Truck | 4499
+snow-plough-truck | Snow Plow Truck | 4492
+vintage-bus | Vintage Excursion Bus | 4474
+sidewalk-snow-plough | Sidewalk Snow Plow | 2490
+ice-resurfacer | Ice Resurfacer | 3496
+cargo-trike | Hot Drinks Cargo Trike | 2496
+horse-sleigh | Horse Sleigh | 2489
+horse-carriage | Horse Carriage | 3448
+character choir-singer | Choir singer
+character choir-singer-f | Choir singer (woman)
+character stallholder-xmas | Christmas stallholder
+character stallholder-xmas-f | Christmas stallholder (woman)
+character coachman | Coachman
+character elf | Elf
+character elf-f | Elf (girl)
+character ice-rink-attendant | Ice rink attendant
+character ice-rink-attendant-f | Ice rink attendant (woman)
+character skater | Ice skater
+character skater-f | Ice skater (woman)
+character market-kid | Market kid
+character market-kid-f | Market kid (girl)
+character market-visitor | Market visitor
+character market-visitor-f | Market visitor (woman)
+character santa-f | Mrs Claus
+character mulled-wine-server | Mulled wine server
+character mulled-wine-server-f | Mulled wine server (woman)
+character nutcracker-guard | Nutcracker guard
+character santa | Santa
+
+## city-prison | City Prison Pack
+A toy city prison of today: a walled and fenced perimeter with watchtowers and sally ports, a cutaway cellhouse with tiers and galleries, stackable and segregation cells, visiting, mess, laundry, workshop, health, education and staff rooms, an industries hall, yards, a service yard and gatehouse, and the transport and service fleet.
+perimeter-wall | Perimeter Wall | 376
+security-fence | Security Fence | 1184
+wall-pier | Wall Pier | 260
+prison-watchtower | Prison Watchtower | 1552
+sally-port | Sally Port | 3410
+entrance-building | Entrance Building | 2872
+rotor-turnstile | Full-Height Turnstile | 1196
+road-blocker | Road Blocker | 712
+searchlight-mast | Searchlight Mast | 994
+cctv-camera | CCTV Camera | 140
+intercom-pillar | Intercom Pillar | 364
+body-scanner | Body Scanner | 740
+wall-door | Perimeter Security Door | 716
+sensor-post | Sensor Post | 316
+inspection-mirror | Inspection Mirror | 464
+cell-block | Cell Block | 5532
+prison-cell | Prison Cell | 1500
+cell-gallery | Cell Gallery | 780
+cellhouse-stair | Cellhouse Stair | 680
+grille-gate | Grille Gate | 884
+steel-bunk | Steel Bunk | 534
+cell-toilet | Cell Toilet | 374
+cell-desk | Cell Desk | 430
+fixed-table | Fixed Table | 460
+control-booth | Control Booth | 1662
+monitor-wall | Monitor Wall | 1046
+visiting-booth | Visiting Booth | 1940
+holding-bench | Holding Bench | 488
+property-cage | Property Cage | 1488
+commissary-window | Commissary Window | 1520
+visitor-lockers | Visitor Lockers | 668
+key-safe | Key Safe | 372
+officer-podium | Officer Podium | 596
+riot-gear-rack | Riot Gear Rack | 1016
+footlocker | Footlocker | 228
+tv-cage | TV Cage | 492
+serving-line | Serving Line | 1496
+meal-cart | Meal Cart | 896
+tilting-kettle | Tilting Kettle | 828
+dish-machine | Dish Machine | 964
+laundry-press | Laundry Ironer | 976
+folding-table | Folding Table | 448
+sewing-bench | Sewing Bench | 428
+barber-chair | Barber Chair | 500
+fitness-frame | Outdoor Fitness Frame | 1056
+yard-bleachers | Yard Bleachers | 864
+yard-shelter | Yard Shelter | 1744
+inmate-phones | Inmate Phones | 748
+exercise-cage | Exercise Cage | 1094
+handball-wall | Handball Wall | 388
+raised-bed | Raised Bed | 588
+greenhouse | Greenhouse | 1308
+dog-kennel | Dog Kennel | 1552
+boiler-house | Boiler House | 2036
+elevated-tank | Elevated Water Tank | 1858
+prison-bus | Prison Bus | 2912
+cellular-truck | Cellular Truck | 3696
+secure-minibus | Secure Minibus | 2732
+armored-escort | Armored Escort | 2796
+patrol-cart | Patrol Cart | 1784
+campus-tug | Campus Tug | 1796
+supply-trailer | Supply Trailer | 2428
+segregation-cell | Segregation Cell | 1210
+padded-cell | Padded Cell | 1488
+medication-hatch | Medication Hatch | 980
+dental-chair | Dental Chair | 1092
+shower-block | Shower Block | 1392
+changing-bench | Changing Bench | 444
+multi-gym | Multi-Station Gym | 2024
+computer-row | Computer Row | 920
+video-court-booth | Video Court Booth | 872
+interlock-vestibule | Interlock Vestibule | 1284
+walk-in-cooler | Walk-in Cooler | 1540
+kitchen-range | Kitchen Range | 940
+tumble-dryer-bank | Industrial Dryer Bank | 1124
+washer-extractor | Washer Extractor | 838
+press-brake | Press Brake | 1340
+woodshop-machine | Woodshop Machine | 716
+lumber-rack | Lumber Rack | 1000
+mail-sorting-rack | Mail Sorting Rack | 1772
+play-corner | Visiting Play Corner | 1504
+industries-hall | Industries Hall | 3656
+prison-gatehouse | Prison Gatehouse | 2660
+mantrap-gate | Man-Trap Gate | 2036
+delivery-dock | Delivery Dock | 1564
+bin-enclosure | Bin Enclosure | 1152
+standby-generator | Standby Generator | 2000
+parking-canopy | Car Park Canopy | 852
+transfer-canopy | Transfer Canopy | 2090
+queue-shelter | Visitor Queue Shelter | 1616
+under-vehicle-scanner | Under-Vehicle Scanner | 1336
+patrol-road | Patrol Road | 300
+running-track | Running Track | 300
+bench-press-station | Bench Press Station | 476
+calisthenics-rig | Calisthenics Rig | 1484
+shade-sail | Shade Sail | 560
+yard-guard-post | Yard Guard Post | 1796
+compost-bays | Compost Bays | 736
+k9-agility-set | K9 Agility Set | 888
+response-truck | Response Truck | 3892
+reefer-truck | Reefer Truck | 3588
+staff-shuttle | Staff Shuttle | 2512
+k9-truck | K9 Unit Truck | 2972
+grounds-mower | Grounds Mower | 1696
+character control-room-officer | Control room officer
+character control-room-officer-f | Control room officer (woman)
+character corrections-officer | Corrections officer
+character corrections-officer-f | Corrections officer (woman)
+character corrections-sergeant | Corrections sergeant
+character inmate | Inmate
+character inmate-f | Inmate (woman)
+character inmate-worker | Inmate worker
+character inmate-worker-f | Inmate worker (woman)
+character k9-handler | K9 handler
+character k9-handler-f | K9 handler (woman)
+character prison-cook | Prison cook
+character prison-nurse | Prison nurse
+character prison-nurse-f | Prison nurse (woman)
+
+## city-street | City Street Pack
+A toy city block of today: modular shopfront, corner and apartment buildings that join on a 3 m grid, traffic lights, a bus stop, kiosks and street furniture, a city bus, a van, a taxi, a courier scooter and bicycles.
+shopfront-building | Shopfront Building | 1886
+corner-building | Corner Building | 3968
+apartment-building | Apartment Building | 2560
+traffic-light | Traffic Light | 964
+crossing-signal | Crossing Signal (Pelican Signal; Crossing Beacon) | 316
+street-lamp | Street Lamp | 594
+bus-shelter | Bus Shelter | 1400
+street-sign | Street Sign (Bus Stop Sign; Taxi Rank Sign; Parking Sign; Direction Post; Disc Sign) | 192
+parking-meter | Parking Meter | 170
+post-box | Post Box | 344
+street-kiosk | Street Kiosk | 1776
+info-pillar | Info Pillar | 560
+street-bench | Street Bench | 384
+planter-box | Planter Box | 572
+street-tree | Street Tree | 744
+lane-separator | Lane Separator (Lane Posts; Lane Curb; Lane Planters) | 552
+scooter-dock | Scooter Dock | 1002
+utility-box | Utility Box | 264
+billboard | Billboard | 696
+pedestrian-railing | Pedestrian Railing | 544
+vendor-cart | Vendor Cart | 974
+ev-charger | EV Charger | 516
+cafe-parasol | Cafe Parasol | 400
+city-bus | City Bus | 2236
+delivery-van | Delivery Van | 2410
+taxi-cab | Taxi Cab | 2496
+courier-scooter | Courier Scooter (Delivery Scooter; Delivery Motorcycle) | 1594
+bicycle | Bicycle (Bicycle; Cargo Bike) | 822
+character bus-driver | Bus driver
+character commuter | Commuter (man)
+character commuter-f | Commuter (woman)
+character courier | Courier (man)
+character courier-f | Courier (woman)
+character cyclist | Cyclist (man)
+character cyclist-f | Cyclist (woman)
+character street-vendor | Street vendor
+
+## clinic-ward | Clinic Ward Pack
+A calm toy clinic shown as a cutaway: a ward of adjustable beds with screens, drip stands and monitors, an examination room, and a waiting area with reception, seats and a water cooler.
+hospital-bed | Hospital Bed | 1024
+curtain-screen | Privacy Screen (Folding Screen; Privacy Curtain) | 900
+iv-stand | Drip Stand | 500
+patient-monitor | Patient Monitor | 600
+bedside-cabinet | Bedside Cabinet | 694
+overbed-table | Overbed Table | 468
+exam-table | Examination Table | 896
+reception-desk | Reception Desk | 1194
+waiting-seats | Waiting Seats | 504
+wheelchair | Wheelchair | 1080
+medicine-cabinet | Medicine Cabinet | 556
+medical-cart | Medical Cart | 892
+hand-sink | Hand Wash Sink | 442
+bedhead-panel | Bedhead Panel | 372
+lightbox-viewer | Lightbox Viewer | 256
+weighing-scale | Weighing Scale (Column Scale; Floor Scale; Baby Scale) | 188
+water-cooler | Water Cooler | 504
+medical-supplies | Medical Supplies (Pill Bottles; Pill Boxes; Glove Box; Clipboard; Kidney Dish; Water Jug; Flower Vase; Bandage Roll) | 240
+character doctor | Doctor
+character doctor-f | Doctor (woman)
+character nurse | Nurse
+character nurse-f | Nurse (woman)
+character patient | Patient
+character patient-f | Patient (woman)
+character receptionist | Receptionist
+
+## construction-site | Construction Site Pack
+A busy toy building site: a crawler and a mini excavator, a bulldozer, dump and mixer trucks, a telehandler, a roller, a skid steer, a dumper and a tower crane around a half-built concrete frame with scaffolding, cabins, fences, barriers and stacks of materials.
+crawler-excavator | Crawler Excavator | 2898
+mini-excavator | Mini Excavator | 1990
+bulldozer | Bulldozer | 2722
+dump-truck | Dump Truck | 4416
+mixer-truck | Concrete Mixer Truck | 3876
+telehandler | Telehandler | 3900
+road-roller | Road Roller | 3124
+skid-steer | Skid Steer Loader | 2414
+site-dumper | Site Dumper | 2598
+tower-crane | Tower Crane | 3334
+building-frame | Building Frame | 2742
+scaffold | Scaffold | 1560
+formwork | Formwork (Wall Form; Column Box; Prop Stillage) | 1162
+site-cabin | Site Cabin | 1578
+toilet-cabin | Portable Toilet | 312
+site-fence | Site Fence | 836
+road-barrier | Road Barrier (Water-Filled Barrier; Concrete Barrier; Trestle Barrier; Mesh Panels) | 736
+traffic-cones | Traffic Cones (Traffic Cone; Traffic Drum; Delineator Post) | 558
+material-stack | Material Stack (Brick Pack; Concrete Blocks; Cement Bags; Sawn Timber; Concrete Pipes; Plastic Ducts; Rebar Bundles; Steel Beams; Empty Pallets) | 900
+sand-heap | Sand & Gravel Heap | 328
+cable-drum | Cable Drum | 676
+site-generator | Site Generator | 1185
+skip-container | Skip (Skip; Roll-Off Container) | 1108
+light-tower | Light Tower | 1466
+site-board | Site Board | 476
+cement-mixer | Cement Mixer | 990
+site-tools | Site Tools (Plate Compactor; Mortar Tub; Bucket of Tools; Hard Hats) | 508
+debris-chute | Debris Chute | 488
+character construction-worker | Construction worker
+character construction-worker-f | Construction worker (woman)
+character site-foreman | Site foreman
+character site-foreman-f | Site foreman (woman)
+
+## conveyor-works | Conveyor Works Pack
+A toy factory floor for automation games: conveyor belts by length, curve and slope that snap on a 1 m grid, junctions, machines with in and out ports, a robot arm, catwalks, racks and the goods that ride the belts.
+belt-straight | Belt Straight | 1000
+belt-curve | Belt Curve | 308
+belt-slope | Belt Slope | 900
+belt-junction | Belt Junction | 788
+belt-end | Belt End | 500
+ore-hopper | Ore Hopper | 1136
+ore-furnace | Ore Furnace | 1492
+press-machine | Press Machine | 1378
+assembler | Assembler | 1736
+sorter-gate | Sorter Gate | 776
+packer | Packer | 1244
+output-bin | Output Bin (Steel Skip; Mesh Cage; Timber Crate) | 1028
+robot-arm | Robot Arm | 834
+catwalk | Catwalk | 608
+belt-item | Belt Item (Carton; Ore Lump; Coal Lump; Iron Bars; Gear; Canister; Wire Coil; Steel Plates) | 192
+pallet-rack | Pallet Rack | 1586
+character factory-worker | Factory worker
+character factory-worker-f | Factory worker (woman)
+
+## corner-shop | Corner Shop Pack
+A small neighborhood grocery as a toy: shop shells and shopfronts that join on a 3 m grid, shelves and a cooler with ready place sockets, a checkout, trolleys, baskets and a family of unbranded goods.
+shop-front | Shopfront | 1148
+shop-shell | Shop Shell | 1200
+shelf-unit | Shelf Unit | 988
+fridge-cooler | Open Cooler | 1184
+checkout-counter | Checkout Counter | 900
+shopping-trolley | Shopping Trolley | 896
+shopping-basket | Shopping Basket | 484
+product-bottle | Bottles & Cans (Bottle; Jar; Can; Tub) | 294
+product-box | Boxes & Cartons (Cereal Box; Drinks Carton; Flat Box; Cube Box) | 224
+product-bag | Bags & Pouches (Stand-Up Pouch; Paper Bag; Small Sack) | 132
+produce-stand | Produce Stand | 932
+delivery-pallet | Delivery Pallet | 796
+character shopkeeper | Shopkeeper
+
+## cozy-home | Cozy Home Pack
+A warm toy home that grows into a modular two-storey house: walls, windows, doors, floors and stairs on a 2 m grid, and furniture room by room: a fitted kitchen with opening doors and drawers, living, bedroom, kids room, bath and garden.
+sofa | Sofa | 748
+armchair | Armchair | 664
+coffee-table | Coffee Table | 224
+tv-unit | TV Unit | 704
+floor-lamp | Floor Lamp | 270
+wood-stove | Wood Stove | 698
+picture-frame | Picture Frame | 504
+window-curtains | Window Curtains | 484
+home-decor | Home Decor (Fruit Bowl; Flower Vase; Teapot; Mugs; Plate Stack; Towels; Jars; Photo Frame; Pet Bowl) | 220
+kitchen-counter | Kitchen Counter | 1168
+fridge | Fridge | 870
+dining-table | Dining Table | 448
+dining-chair | Dining Chair | 484
+double-bed | Bed | 500
+nightstand | Nightstand | 481
+bedside-lamp | Bedside Lamp | 258
+wardrobe | Wardrobe | 890
+dresser | Dresser | 578
+bathtub | Bathtub | 800
+toilet | Toilet | 562
+bathroom-vanity | Bathroom Vanity | 686
+home-foundation | House Foundation | 734
+home-floor | Upper Floor | 796
+home-floor-half | Half House Floor | 700
+home-stair-floor | Stair Opening Floor | 780
+home-wall | House Wall | 760
+home-wall-short | Short House Wall | 700
+home-wall-window | House Window Wall | 1172
+home-wall-window-wide | Wide Window Wall | 988
+home-wall-window-arched | House Arched Window | 1376
+home-wall-door | House Door Wall | 1320
+home-wall-door-arched | Arched Door Wall | 1590
+home-wall-garden-door | Garden Door Wall | 1594
+home-wall-half | House Half Wall | 504
+home-wall-cutaway | House Cutaway Wall | 728
+home-wall-gable | House Gable | 1168
+home-wall-corner | House Corner | 696
+home-partition | Interior Wall | 776
+home-partition-door | Interior Door Wall | 1176
+home-partition-arch | Interior Archway | 984
+home-partition-half | Half Interior Wall | 392
+home-stairs | House Stairs | 1758
+home-balustrade | Landing Balustrade | 1156
+home-porch-canopy | Porch Canopy | 1780
+home-wall-light | Wall Light (Wall Lantern; Shade Sconce; Globe Light) | 568
+window-blind | Window Blind | 544
+base-cabinet | Base Cabinet | 1296
+drawer-cabinet | Drawer Cabinet | 948
+sink-cabinet | Sink Cabinet | 1276
+range-cooker | Range Cooker | 1746
+hob-cabinet | Hob Cabinet | 876
+dishwasher | Dishwasher | 930
+corner-base-cabinet | Corner Base Cabinet | 1328
+end-shelf-cabinet | Open End Shelf | 872
+fridge-housing | Fridge Housing | 1771
+pantry-cabinet | Pantry Cabinet | 1732
+oven-housing | Oven Housing | 1556
+wall-cabinet | Wall Cabinet | 828
+corner-wall-cabinet | Corner Wall Cabinet | 1330
+open-wall-shelf | Open Wall Shelf | 1172
+cooker-hood | Cooker Hood | 736
+kitchen-island | Kitchen Island | 1800
+counter-stool | Counter Stool | 444
+kitchen-appliances | Kitchen Appliances | 460
+cookware | Cookware | 592
+pantry-goods | Pantry Goods | 564
+kitchen-trolley | Kitchen Trolley | 1184
+pendant-lamp | Pendant Lamp | 654
+ceiling-fan | Ceiling Fan | 1188
+hanging-planter | Hanging Planter | 793
+sectional-sofa | Corner Sofa | 1472
+recliner | Recliner | 1200
+display-cabinet | Display Cabinet | 1742
+side-table | Side Table | 586
+ottoman | Ottoman | 780
+floating-shelf | Floating Shelf | 680
+sideboard | Sideboard | 1752
+dining-bench | Dining Bench | 1092
+high-chair | High Chair | 964
+dressing-table | Dressing Table | 1778
+blanket-chest | Blanket Chest | 1196
+cheval-mirror | Cheval Mirror | 1216
+tallboy | Tallboy | 1252
+kids-bed | Kids Bed | 1628
+crib | Baby Cot | 1776
+changing-table | Changing Table | 1400
+toy-chest | Toy Chest | 964
+kids-table | Kids Table | 984
+kids-chair | Kids Chair | 728
+toys | Toys (Teddy Bear; Wooden Train; Block Tower; Toy Truck; Striped Ball; Stacking Rings) | 584
+rocking-horse | Rocking Horse | 1196
+play-tent | Play Tent | 1338
+shower | Shower | 1370
+pedestal-basin | Pedestal Basin | 992
+towel-rail | Towel Rail | 896
+mirror-cabinet | Mirror Cabinet | 552
+bath-accessories | Bath Accessories | 580
+bathroom-cabinet | Bathroom Cabinet | 1787
+writing-desk | Writing Desk | 1794
+craft-table | Sewing Table | 1720
+washing-machine | Washing Machine | 960
+ironing-board | Ironing Board | 1004
+clothes-airer | Clothes Airer | 964
+laundry-basket | Laundry Basket | 496
+cleaning-tools | Cleaning Tools | 584
+utility-shelf | Utility Shelf | 1584
+home-boiler | Wall Boiler | 966
+clothesline | Washing Line | 1964
+potting-bench | Potting Bench | 1198
+rose-arch | Garden Arch | 1624
+stepping-stones | Stepping Stones | 1000
+garden-tools | Garden Tools | 464
+water-butt | Water Butt | 1168
+garden-light | Garden Light | 388
+hall-bench | Hall Bench | 1706
+console-table | Console Table | 1126
+coat-hooks | Coat Hooks | 990
+entry-items | Entry Things | 184
+wall-mirror | Wall Mirror | 792
+pet-bed | Pet Bed | 592
+cat-tree | Cat Tree | 984
+character grandma | Grandma
+character grandpa | Grandpa
+
+## dungeon | Dungeon Pack
+A storybook fantasy dungeon as a toy cutaway: modular stone walls, floors and passages, doors, a portcullis, cells, traps, a treasure room and a great boss gate, lit by torches and braziers, for RPG and dungeon-crawler games.
+dungeon-wall | Dungeon Wall | 1048
+wall-corner | Wall Corner | 716
+dungeon-floor | Dungeon Floor | 136
+floor-opening | Floor Opening (Spike Pit; Trapdoor; Stairwell; Sewer Grate) | 808
+dungeon-stairs | Dungeon Stairs (Straight Stairs; Spiral Stairs) | 1588
+dungeon-door | Dungeon Door | 1168
+portcullis | Portcullis | 1512
+cell-bars | Cell Bars | 742
+secret-bookcase | Secret Bookcase | 1734
+boss-gate | Boss Gate | 2422
+stone-pillar | Stone Pillar | 612
+stone-arch | Stone Arch | 644
+floor-light | Brazier and Candelabra (Brazier; Candelabra; Torch Stand) | 250
+treasure-chest | Treasure Chest | 834
+spike-trap | Spike Trap | 464
+pressure-plate | Pressure Plate | 74
+swinging-axe | Swinging Axe Trap | 664
+dart-wall | Dart Wall | 300
+hanging-cage | Hanging Cage | 1152
+shackles | Wall Shackles | 500
+stone-pedestal | Stone Pedestal | 212
+dungeon-lever | Dungeon Lever (Lever; Chain Winch) | 308
+treasure-pile | Treasure Pile | 784
+weapon-rack | Weapon Rack | 920
+armor-stand | Armor Stand (Plate Armor; Mail Armor; Leather Armor) | 692
+dungeon-banner | Dungeon Banner | 288
+dungeon-well | Dungeon Well | 1446
+rubble-heap | Rubble Heap (Rubble Heap; Bone Pile) | 1168
+cave-mushrooms | Cave Mushrooms (Tall Mushrooms; Mushroom Cluster; Shelf Fungi) | 497
+wall-growth | Wall Growth (Cobweb; Hanging Roots; Wall Moss) | 360
+character dungeon-guard | Dungeon guard
+character prisoner-medieval | Dungeon prisoner
+character jailer | Jailer
+character knight | Knight
+character rogue | Rogue
+character scholar | Scholar
+character wizard | Wizard
+
+## fairground | Fairground Pack
+A bright fairground and amusement park as a toy set: a ferris wheel, a carousel, a roller coaster in modular track pieces with its train, a drop tower, swing ride, teacups, bumper cars and a pirate ship, a ghost train, game and food stalls, an entrance arch and strings of lights.
+ferris-wheel | Ferris Wheel | 3504
+carousel | Carousel | 2920
+drop-tower | Drop Tower | 2202
+swing-ride | Swing Ride | 2586
+teacups | Teacups Ride | 2401
+bumper-arena | Bumper Car Arena | 2268
+bumper-car | Bumper Car | 1032
+pirate-ship | Pirate Ship Ride | 3150
+ghost-train | Ghost Train | 3088
+helter-skelter | Helter Skelter | 1706
+coaster-station | Coaster Station | 2298
+coaster-straight | Coaster Track Straight | 668
+coaster-curve | Coaster Track Curve | 1252
+coaster-slope | Coaster Lift and Drop | 1844
+coaster-train | Coaster Train | 2082
+entrance-arch | Entrance Arch | 2592
+fair-fence | Fair Fence | 620
+ticket-booth | Ticket Booth | 1130
+game-stall | Game Stall | 2092
+high-striker | High Striker | 856
+food-stand | Food Stand | 1866
+popcorn-cart | Popcorn Cart | 1112
+balloon-bunch | Balloon Bunch | 538
+prize-plush | Prize Plush | 388
+festoon-lights | Festoon Lights | 772
+souvenir-kiosk | Souvenir Kiosk | 1484
+bounce-castle | Bounce Castle | 1118
+fair-organ | Fair Organ | 1903
+showman-caravan | Showman Caravan | 2188
+kiddie-ride | Kiddie Ride | 2008
+character balloon-seller | Balloon seller
+character candyfloss-seller-f | Candy floss seller
+character entertainer | Entertainer
+character fair-kid | Fair kid
+character fair-kid-f | Fair kid (girl)
+character fair-visitor-f | Fair visitor
+character ride-operator | Ride operator
+character ride-operator-f | Ride operator (woman)
+character stallholder | Stallholder
+
+## fantasy-tavern | Fantasy Tavern Pack
+A busy toy inn of a storybook middle age shown as a cutaway: a bar with barrels and a back shelf, long tables with benches, a stone hearth, stairs, a cellar hatch and candle chandeliers on a beam, for RPG and cozy games.
+tavern-wall | Tavern Wall | 988
+bar-counter | Bar Counter | 1092
+back-shelf | Back-bar Shelf | 996
+barrel-rack | Barrel Rack | 1128
+tavern-hearth | Tavern Hearth | 1598
+tavern-stairs | Tavern Stairs | 1198
+cellar-hatch | Cellar Hatch | 500
+support-post | Support Post | 400
+tavern-chandelier | Candle Chandelier | 694
+wall-sconce | Wall Sconce (Candle Sconce; Wall Torch; Wall Lantern) | 284
+candle-holder | Candle Holder (Candle Dish; Candlestick; Lantern) | 264
+tavern-table | Tavern Table | 676
+tavern-bench | Tavern Bench | 396
+tavern-stool | Tavern Stool | 204
+tavern-tableware | Tavern Tableware (Tankards; Jug; Roast Platter; Bread and Cheese; Stew Bowls) | 328
+hide-rug | Hearth Rug | 156
+character barkeep | Barkeep
+character tavern-maid | Tavern maid
+
+## farmstead | Farmstead Pack
+A busy mixed farm as a toy: a big barn, a hay barn, silos, a granary, a stable, a chicken coop, polytunnels, crop fields with growth stages, an orchard and beehives, a windpump over a water trough, hay bales, a combine harvester, tractors that hitch a hay trailer, a plow, a harrow, a seed drill, a roller, a hay rake, a baler, a tanker or sprayer and a livestock trailer, a quad bike, and hens, cows, sheep, horses, ducks and geese.
+barn | Barn | 2414
+granary | Granary | 1396
+chicken-coop | Chicken Coop | 1092
+crop-field | Crop Field (Corn Field; Wheat Field; Cabbage Patch; Pumpkin Patch) | 1330
+hay-bale | Hay Bale (Round Bale; Square Bale) | 276
+water-trough | Water Trough | 1164
+windpump | Windpump | 1452
+tractor | Tractor | 2636
+farm-trailer | Farm Trailer | 1498
+wheelbarrow | Wheelbarrow | 684
+chicken | Chicken (Hen; Rooster) | 344
+cow | Cow | 822
+combine-harvester | Combine Harvester | 3046
+field-implement | Field Implement (Plow; Disc Harrow; Seed Drill; Field Roller; Hay Rake) | 1106
+baler | Hay Baler | 1294
+farm-tanker | Farm Tanker (Farm Tanker; Crop Sprayer) | 1200
+livestock-trailer | Livestock Trailer | 3492
+quad-bike | Quad Bike | 1372
+silo | Farm Silo (Tower Silo; Grain Bin) | 1116
+stable-block | Stable Block (Stable; Field Shelter) | 2084
+polytunnel | Polytunnel (Polytunnel; Glasshouse) | 1420
+hay-barn | Hay Barn | 2054
+beehive | Beehive (Bee Hive; Straw Skep) | 450
+scarecrow | Scarecrow | 662
+farm-goods | Farm Goods (Milk churns; Churn stand; Feed bin; Pails and stool; Hay feeder) | 600
+orchard-tree | Orchard Tree (Orchard Tree; Espalier Tree) | 608
+sheep | Sheep | 592
+horse | Horse | 3500
+waterfowl | Waterfowl (Duck; Goose) | 332
+character farmer | Farmer
+character farmer-f | Farmer (woman)
+
+## fire-station | Fire Station Pack
+A toy fire station: a brick engine bay with roll-up doors that a fire engine drives into, a two-storey crew quarters block, a fleet (pumper, ladder truck, aerial ladder and tower platform, heavy rescue, water tender, ambulance, chief's SUV, brush truck, a rescue boat and an equipment trailer), a training tower and a smoke house in the drill yard, a crew loft with a sliding pole, turnout gear lockers and racks, a gear washer, a breathing air fill station, bunk beds, hose reels and racks, hydrants and rescue gear.
+fire-engine | Fire Engine (Pumper; Ladder Truck) | 2780
+engine-bay | Engine Bay | 1800
+training-tower | Training Tower | 2740
+sliding-pole | Pole Loft | 1584
+gear-locker | Turnout Gear Locker | 1399
+hose-reel | Hose Reel | 700
+fire-hydrant | Fire Hydrant | 454
+extension-ladder | Extension Ladder | 2000
+rescue-gear | Rescue Gear (Rolled Hose; Breathing Sets; Fire Helmet; Bunker Set; Hose Nozzle; First-Aid Bag; Rescue Spreader; Cribbing Blocks; Basket Stretcher) | 432
+aerial-ladder | Aerial Ladder Truck (Aerial Ladder Truck; Tower Platform Truck) | 4186
+rescue-truck | Heavy Rescue Truck | 3588
+water-tender | Water Tender | 3522
+ambulance | Ambulance (Box Ambulance; Van Ambulance) | 2692
+chief-suv | Fire Chief SUV | 2400
+brush-truck | Brush Truck | 3498
+boat-trailer | Rescue Boat Trailer (Rescue Boat Trailer; Flood Boat Trailer) | 1728
+utility-trailer | Equipment Trailer (Equipment Trailer; Foam Tank Trailer) | 1398
+crew-quarters | Crew Quarters | 2770
+smoke-house | Smoke House (Training Containers; Training House) | 2456
+alarm-siren | Station Siren (Siren Mast; Alarm Bell) | 314
+hose-rack | Hose Rack (Hose Drying Rack; Hose Storage Rack) | 556
+air-fill-station | Air Fill Station (BA Fill Station; Air Cylinder Cascade) | 1000
+gear-washer | Gear Washer (Gear Washer; Gear Dryer Cabinet) | 622
+gear-rack | Turnout Rack (Rolling Turnout Rack; Wall Turnout Rack) | 1078
+bunk-bed | Bunk Bed | 812
+drill-props | Drill Props (Forcible Entry Prop; Crawl Tunnel; Bail-out Wall; Sandbag Wall) | 516
+equipment-cart | Equipment Cart (Tool Cart; BA Cylinder Trolley; Extinguisher Stand) | 612
+character firefighter | Firefighter
+character firefighter-f | Firefighter (woman)
+
+## freight-yard | Freight Yard Pack
+A steam-era goods yard and engine depot for the Railway Station track and the Steam Train wagons: goods shed, loading ramp, cranes, a turntable, an engine shed, coaling and watering, and the yard furniture around them.
+goods-shed | Goods Shed | 2088
+engine-shed | Engine Shed | 2476
+rail-turntable | Turntable | 1600
+gantry-crane | Gantry Crane | 1504
+jib-crane | Yard Crane | 994
+coaling-stage | Coaling Stage | 1794
+water-crane | Water Crane | 820
+rail-crossing | Level Crossing | 1712
+loading-gauge | Loading Gauge | 488
+loading-ramp | Goods Ramp | 1468
+goods-stack | Goods Stack (Barrel Stack; Sack Stack; Crate Stack) | 756
+weighbridge | Weighbridge | 894
+goods-office | Goods Office | 1228
+cattle-dock | Cattle Dock | 1766
+sack-truck | Sack Truck | 476
+yard-fence | Yard Fence | 700
+character yard-worker | Yard worker
+character yard-worker-f | Yard worker (woman)
+
+## gas-station-diner | Gas Station & Diner Pack
+A toy roadside gas station with a retro-modern diner: a lit canopy over pump islands, a glass-fronted shop, a car wash, a price pylon, a cutaway diner with counter, booths and grill, and the cars, trucks and fuel tanker that call in.
+fuel-canopy | Fuel Canopy | 2388
+fuel-pump | Fuel Pump | 1488
+pump-island | Pump Island | 696
+convenience-store | Convenience Store | 2596
+car-wash | Car Wash | 2672
+price-pylon | Price Pylon | 2474
+air-water-machine | Air & Water Machine | 952
+ice-chest | Ice Chest | 800
+propane-cage | Propane Cage | 1018
+tank-fill-point | Tank Fill Point | 700
+oil-display-rack | Oil Display Rack | 894
+trash-station | Trash Station (Service Bin; Recycling Bins; Dumpster) | 452
+vacuum-station | Vacuum Station | 1116
+safety-bollard | Safety Bollard | 358
+diner-building | Diner | 3244
+diner-counter | Diner Counter | 953
+diner-stool | Diner Stool | 444
+diner-booth | Diner Booth | 888
+grill-line | Grill Line | 1740
+pie-case | Pie Case | 888
+music-box | Music Box | 1108
+diner-appliance | Diner Counter Kit (Shake Mixer; Coffee Brewer; Soda Fountain; Cash Register; Napkin Set; Toaster; Milkshakes) | 260
+neon-frame | Neon Frame | 732
+picnic-table | Picnic Table | 396
+passenger-car | Passenger Car (Sedan; Hatchback; Station Wagon; Coupe) | 2690
+suv | SUV | 2696
+pickup-truck | Pickup Truck | 2784
+motorhome | Motorhome | 3100
+semi-tractor | Semi Tractor (Conventional Semi; Cab-Over Semi) | 3892
+tanker-trailer | Fuel Tanker Trailer | 3444
+character diner-cook | Diner cook
+character diner-waiter | Diner waiter
+character diner-waitress-f | Diner waitress
+character gas-attendant | Gas attendant
+character gas-attendant-f | Gas attendant (woman)
+character trucker | Trucker
+
+## grand-library | Grand Library Pack
+A packed toy grand library: a two-storey reading hall with walls of bookcases under and on a gallery, spiral and grand stairs, rolling ladders, long reading tables with green lamps, a circulation desk, card catalogs, rare-book cases and an archive vault.
+library-wall | Library Wall | 1224
+bookcase-run | Bookcase Run | 2995
+gallery-deck | Gallery Deck | 2012
+spiral-stair | Spiral Staircase | 1258
+grand-staircase | Grand Staircase | 2100
+library-ladder | Rolling Library Ladder | 488
+library-steps | Library Steps (Step Stool; Mobile Library Steps; Kick Stool; Folding Steps; Metamorphic Library Chair) | 592
+reading-table | Reading Table (Long Reading Table; Round Library Table; Map Table) | 1592
+reading-chair | Reading Chair (Spindle Chair; Captain's Chair; Upholstered Library Chair; Swivel Desk Chair) | 448
+chesterfield | Chesterfield Seating (Chesterfield Armchair; Leather Wingback; Chesterfield Sofa, 2 Seats; Chesterfield Sofa, 3 Seats; Tufted Ottoman) | 830
+study-carrel | Study Carrel | 1220
+card-catalogue | Card Catalog (Card Catalog; Tall Card Catalog; Plan Chest) | 1436
+circulation-desk | Circulation Desk | 1840
+book-trolley | Book Trolley (Book Trolley; Three-Tier Trolley; Returns Bin; Library Book Truck) | 916
+library-books | Library Books (Hardback Book; Book Row; Small Book Stack; Tall Book Stack; Leather Tome; Folio Atlas; Open Book; Book Face Down; Boxed Set; Encyclopedia Set; Paperback Pile; Ledger; Sheet Music Folio; Scroll; Scroll Bundle; Folded Newspaper; Magazine Fan; Index Card Box; Book Cradle) | 192
+reading-lamp | Reading Lamp (Banker's Lamp; Double Banker's Lamp; Student Lamp; Pleated Table Lamp; Candlestick Lamp; Standard Lamp; Reading Floor Lamp) | 76
+library-chandelier | Library Chandelier (Tiered Chandelier; Ring Chandelier; Hall Lantern; Globe Pendant; Gasolier) | 976
+ceiling-beam | Ceiling Beam | 300
+bust-plinth | Bust on Plinth (Classical Bust; Bearded Bust; Lady's Bust; Marble Urn) | 744
+study-curio | Study Curio (Armillary Sphere; Orrery; Brass Telescope; Hourglass; Reading Magnifier; Brass Microscope; Inkstand) | 572
+lectern | Lectern (Reading Lectern; Double Lectern; Atlas Stand; Dictionary Stand; Standing Desk) | 476
+display-vitrine | Display Vitrine (Table Vitrine; Sloped Vitrine; Pedestal Case; Tall Vitrine) | 1048
+vault-door | Rare-Book Vault Door | 1620
+archive-shelving | Compact Archive Shelving | 1724
+scroll-rack | Scroll and Map Rack (Scroll Pigeonholes; Map Hanger; Map Barrel; Map Tube Rack) | 760
+periodicals-rack | Periodicals Rack (Newspaper Rack; Magazine Shelves; Reading Slope) | 740
+window-seat | Window Seat | 1080
+parlour-plant | Parlor Plant (Kentia Palm; Fan Palm; Boston Fern; Aspidistra; Bay Tree) | 608
+kids-reading | Children's Corner (Picture Book Browser; Book Bus; Storyteller Chair; Reading Den) | 668
+library-terminal | Catalog Terminal (Microfilm Reader; Catalog Kiosk; Self-Check Station; Desk Terminal) | 760
+character archivist-f | Archivist (woman)
+character bookworm-elder | Bookworm (older woman)
+character child-reader | Child reader
+character child-reader-f | Child reader (girl)
+character librarian | Librarian
+character librarian-f | Librarian (woman)
+character professor | Professor
+character student-m | Student (Grand library)
+character student-f | Student (woman)
+
+## ground-cover | Ground Cover Pack
+Flat ground pieces that cover a scene: paving, cobbles, grass, gravel and road tiles that meet edge to edge on a 1 m grid, curbs that run along them, and painted markings, stains and drain covers on top.
+paving-tile | Paving Tile | 190
+ground-tile | Ground Tile | 12
+road-tile | Road Tile (Straight Road; Road End; Road Corner; T-Junction; Crossroads) | 328
+kerb | Curb | 100
+kerb-corner | Curb Corner | 192
+ground-marking | Ground Marking (Crosswalk; Solid Line; Hatched Box; Parking Bay; Arrow) | 36
+ground-patch | Ground Patch | 120
+drain-cover | Drain Cover (Manhole Cover; Gully Grate; Access Hatch) | 190
+
+## guitar-shop | Guitar Shop Pack
+A packed toy guitar shop: walls of electric, hollow, acoustic and bass guitars, ukuleles, mandolins and banjos true to real proportions, amps and stacks, pedal walls, racks, a glass counter, a repair bench, a drum and keys corner and a demo booth.
+electric-guitar | Electric Guitar (Single-Cut Carved Top; Single-Cut Slab; Contoured Double-Cut; Horned Double-Cut; Offset Body; Superstrat; Angular V; Angular Wedge; Headless; Double-Neck; Baritone) | 1158
+hollow-guitar | Hollow-Body Guitar (Semi-Hollow Double-Cut; Thinline Single-Cut; Jazz Archtop; Acoustic Archtop; Gypsy Jazz) | 1344
+acoustic-guitar | Acoustic Guitar (Dreadnought; Dreadnought Cutaway; Round-Shoulder; Jumbo; Grand Auditorium; Concert; Parlor; Travel Guitar; Twelve-String; Resonator; Classical; Classical Cutaway; Flamenco) | 1196
+bass-guitar | Bass Guitar (Split-Coil Bass; Twin-Single Bass; Five-String Bass; Six-String Bass; Fretless Bass; Short-Scale Bass; Headless Bass; Semi-Hollow Bass; Acoustic Bass) | 1180
+folk-strings | Folk String Instrument (Concert Ukulele; Soprano Ukulele; Tenor Ukulele; Baritone Ukulele; A-Style Mandolin; F-Style Mandolin; Five-String Banjo; Open-Back Banjo; Tenor Banjo; Lap Steel; Cigar-Box Guitar) | 1040
+guitar-amp | Guitar Amp (1×12 Combo; Micro Amp; Practice Amp; 2×12 Combo; Amp Head; 4×12 Cabinet; Half Stack; Full Stack; Bass Combo; Bass Stack; Acoustic Amp) | 454
+effects-pedal | Effects Pedal (Compact Pedal; Three-Knob Drive; Twin-Switch Pedal; Wah Pedal; Volume Pedal; Round Fuzz; Multi-Effects Unit; Looper Pedal; Tuner Pedal; Power Supply) | 376
+pedalboard | Pedalboard | 952
+pedal-wall | Pedal Wall | 1752
+slatwall-run | Slatwall | 744
+guitar-rack | Guitar Rack | 376
+stand-hardware | Stand Hardware (A-Frame Guitar Stand; Tripod Guitar Stand; Neck-Rest Stand; Triple Guitar Stand; Ukulele Stand; Music Stand; Mic Stand; Boom Mic Stand; X Keyboard Stand) | 208
+glass-counter | Glass Counter | 1492
+accessory-display | Accessory Display (String Spinner; String Cabinet; Strap Rack; Cable Bin; Headphone Stand; Pick Jar; Capo and Tuner Rack; Room Humidifier; Care Products Shelf) | 1088
+guitar-accessory | Guitar Accessory (Capo; Clip-On Tuner; Pick Tin; String Pack; Coiled Cable; Rolled Strap; Metronome; Bottleneck Slide; Polish Bottle; String Winder; Headphones; Harmonica Case) | 276
+studio-headphones | Studio Headphones (Closed-Back Studio; Open-Back Studio; DJ Headphones; Wireless Headphones; Vintage Leather; Kids Headphones) | 500
+instrument-case | Instrument Case (Electric Hard Case; Acoustic Hard Case; Bass Hard Case; Electric Gig Bag; Acoustic Gig Bag; Ukulele Case; Flight Case; Pedalboard Case) | 576
+display-plinth | Display Plinth (Display Cube; Step Riser; Round Podium; Display Table) | 116
+acoustic-panel | Acoustic Panel (Fabric Panel; Foam Tile Group; Skyline Diffuser; Column Bass Trap) | 420
+player-stool | Player Stool (Guitar Stool; Drum Throne; Piano Bench; Low Stool) | 296
+stage-keyboard | Stage Keyboard (Stage Piano; Portable Keyboard; Synthesizer; Double-Tier Rig; Digital Piano) | 1052
+drum-kit | Drum Kit (Rock Drum Kit; Jazz Kit; Electronic Kit; Cajon; Djembe Pair; Bongos on Stand) | 1996
+pa-speaker | PA Speaker (Speaker on Pole; Floor Monitor; Subwoofer; Column Speaker; Mixing Desk) | 274
+luthier-bench | Luthier Bench | 1606
+luthier-rack | Luthier Rack | 1064
+amp-shelving | Amp Shelving | 408
+vintage-cabinet | Vintage Cabinet | 724
+stock-boxes | Stock Boxes (Guitar Box; Amp Box; Pedal Box Stack; Mixed Stock Pile) | 352
+demo-booth | Demo Booth | 1088
+music-shopfront | Music Shopfront | 1236
+track-light | Track Light (Spot Bar; Single Spot; Wall Washer; Pendant Arm) | 400
+character drummer | Drummer
+character jazz-elder | Jazz elder
+character luthier | Luthier
+character metalhead | Metalhead
+character metalhead-f | Metalhead (woman)
+character rock-musician | Rock musician
+character session-player-f | Session player
+character shop-clerk | Shop clerk
+character shop-clerk-f | Shop clerk (woman)
+character teen-learner | Teen learner
+character teen-learner-f | Teen learner (girl)
+
+## gym-sports | Gym & Sports Pack
+A toy fitness center and sports hall of today shown as a cutaway: weight machines, a power rack, free weights, cardio rows, a boxing corner, lockers and an entry turnstile, then a court with hoops, nets, bleachers, a scoreboard and gymnastics gear.
+sports-floor | Sports Floor | 690
+court-marking | Court Markings | 892
+hall-wall | Sports Hall Wall | 1064
+mirror-panel | Mirror Wall | 388
+wall-bars | Wall Bars | 424
+scoreboard | Scoreboard | 700
+chest-press | Chest Press | 1546
+lat-pulldown | Lat Pulldown | 1224
+leg-press | Leg Press (Seated Leg Press; Sled Leg Press) | 1048
+cable-crossover | Cable Crossover | 1752
+power-rack | Power Rack (Power Rack; Squat Stands) | 2212
+weight-bench | Weight Bench | 504
+dumbbell-rack | Dumbbell Rack | 1260
+kettlebell-rack | Kettlebell Rack | 1096
+plate-tree | Plate Tree | 880
+treadmill | Treadmill | 692
+exercise-bike | Exercise Bike (Upright Bike; Spin Bike; Recumbent Bike) | 828
+rowing-machine | Rowing Machine | 1004
+cross-trainer | Cross-Trainer | 1500
+fitness-gear | Fitness Gear (Yoga Mat; Foam Roller; Exercise Ball; Step Platform; Medicine Ball; Dumbbells; Kettlebell) | 1000
+punching-bag | Punching Bag | 736
+entry-turnstile | Entry Turnstile | 780
+towel-cart | Towel Cart | 796
+gym-bench | Gym Bench | 268
+basketball-hoop | Basketball Hoop | 1742
+net-posts | Net Posts | 872
+bleachers | Telescopic Bleachers | 1524
+ball-cart | Ball Cart | 2508
+crash-mat | Gym Mat | 452
+vaulting-box | Vaulting Box | 468
+character athlete | Athlete (man)
+character athlete-f | Athlete (woman)
+character boxer | Boxer
+character gym-member | Gym member (man)
+character gym-member-f | Gym member (woman)
+character trainer | Personal trainer (man)
+character trainer-f | Personal trainer (woman)
+character referee | Referee
+
+## harbor | Harbor Pack
+A busy toy port on the water: a container ship under two ship-to-shore cranes with a tug alongside, a fishing boat at its pontoon, straddle carriers, a reach stacker, a mobile harbor crane and yard tractors around container stacks, on modular quays with a lighthouse, and a fleet of ferries, cruise ship, tanker, bulk carrier, tall ship, yachts and small boats at the quay and at anchor.
+container-ship | Container Ship | 4196
+harbor-tug | Harbor Tug | 2736
+fishing-trawler | Fishing Boat | 2784
+sts-crane | Ship-to-Shore Crane | 4496
+yard-gantry | Yard Gantry Crane | 3820
+reach-stacker | Reach Stacker | 2972
+straddle-carrier | Straddle Carrier | 4480
+harbor-forklift | Forklift | 1700
+mobile-harbor-crane | Mobile Harbor Crane | 4098
+terminal-tractor | Terminal Tractor | 2874
+container-chassis | Container Chassis | 3092
+quay-wall | Quay Wall | 3446
+pontoon | Pontoon | 780
+gangway | Gangway | 632
+breakwater | Breakwater | 888
+harbor-light | Harbor Light (Round Harbor Light; Square Harbor Light; Lattice Beacon) | 1592
+port-gate | Port Gate | 2448
+port-fence | Port Fence | 772
+harbor-office | Harbor Office (Harbor Master's Office; Ferry Terminal; Customs Office) | 2710
+warehouse-shed | Warehouse Shed | 3388
+fish-market-stall | Fish Market Stall | 974
+quay-hopper | Quay Hopper | 1336
+shipping-container | Shipping Container | 1492
+container-stack | Container Stack | 2240
+mooring-line | Mooring Line | 320
+nav-buoy | Navigation Buoy (Can Buoy; Cone Buoy; Special Mark Buoy; Cardinal Buoy; Safe Water Buoy; Mooring Buoy) | 368
+life-ring-stand | Life Ring Stand | 342
+fishing-gear | Fishing Gear (Net Heap; Crab Pots; Fish Boxes; Float Strings; Rope Coils and Buoys; Net Drying Rack) | 708
+car-ferry | Car Ferry | 3508
+cruise-ship | Cruise Ship | 5680
+oil-tanker | Tanker (Oil Tanker; Chemical Tanker) | 5132
+bulk-carrier | Bulk Carrier | 4828
+tall-ship | Tall Ship (Brig; Full-rigged ship) | 5154
+pilot-boat | Pilot Boat (Pilot Boat; Patrol Boat) | 1772
+motor-yacht | Motor Yacht | 1902
+sailing-yacht | Sailing Yacht | 1542
+speedboat | Speedboat (Runabout; RIB; Skiff) | 1140
+rowing-boat | Rowing Boat (Rowing boat; Dinghy) | 636
+character crane-operator | Crane operator
+character customs-officer | Customs officer
+character deckhand | Deckhand
+character dock-worker | Dock worker
+character dock-worker-f | Dock worker (woman)
+character fisher | Fisher
+character fisher-f | Fisher (woman)
+character harbor-master | Harbor master
+
+## haunted-manor | Haunted Manor Pack
+A spooky Victorian manor and its graveyard as a toy set: the manor and a cut-away wing with its parlor and bedroom, iron fences and gates, gravestones, a crypt, dead and rotten trees, gloomy pines, jack-o'-lanterns, a cauldron, ghosts and two hearses.
+victorian-manor | Victorian Manor | 4228
+manor-wing | Manor Wing | 2798
+conservatory-ruin | Conservatory Ruin | 2126
+mausoleum | Mausoleum | 2112
+gardener-shed | Gardener's Shed | 1660
+garden-gazebo | Garden Gazebo | 1602
+iron-fence | Iron Fence | 2302
+cemetery-gate | Cemetery Gate | 1500
+manor-wall | Manor Interior Wall | 356
+gravestone | Gravestone | 100
+grave-plot | Grave Plot | 182
+tomb-chest | Tomb Chest | 416
+gargoyle | Gargoyle | 838
+crook-lantern | Crook Lantern | 376
+dead-tree | Dead Tree | 869
+crow | Crows | 128
+ghost | Ghost | 472
+jack-o-lantern | Jack-o'-Lantern | 218
+cauldron | Cauldron | 680
+coffin | Coffin | 632
+hearse-carriage | Hearse Carriage | 3864
+vintage-hearse | Vintage Hearse | 3016
+manor-fireplace | Manor Fireplace | 1080
+grandfather-clock | Grandfather Clock | 736
+cobweb-chandelier | Cobweb Chandelier | 856
+portrait-frame | Portrait Frame | 292
+grand-piano | Grand Piano | 1044
+four-poster-bed | Four-Poster Bed | 1228
+sheeted-furniture | Sheeted Furniture | 456
+seance-table | Séance Table | 672
+crooked-oak | Crooked Oak | 1068
+bare-willow | Bare Willow | 1126
+moss-snag | Moss Snag | 584
+broken-stump | Broken Stump | 526
+fallen-log | Fallen Log | 502
+dead-pine | Dead Pine | 665
+gloom-pine | Gloom Pine | 470
+autumn-tree | Autumn Tree | 1068
+character butler | Butler
+character count | Count
+character ghost-hunter | Ghost hunter
+character ghost-hunter-f | Ghost hunter (woman)
+character gravedigger | Gravedigger
+character groundskeeper | Groundskeeper
+character housemaid | Housemaid
+character medium | Medium
+character trick-or-treater | Trick-or-treat boy
+character trick-or-treater-f | Trick-or-treat girl
+character undertaker | Undertaker
+character widow | Widow
+character witch | Witch
+
+## hospital | Hospital Pack
+A busy toy hospital seen as a cutaway: an ambulance bay and emergency entrance, triage and resuscitation bays, an operating theater, intensive care, CT and X-ray rooms, a lab and pharmacy, corridors with bed lifts, and a ward wing with a rooftop helipad.
+hospital-wing | Hospital Wing | 3936
+ambulance-canopy | Ambulance Bay Canopy | 1926
+hospital-wall | Hospital Wall | 368
+bed-lift | Bed Lift | 1252
+helipad | Rooftop Helipad | 2196
+cubicle-track | Cubicle Curtain Track | 2756
+nurse-station | Nurse Station | 1600
+gurney | Emergency Trolley | 884
+defibrillator | Defibrillator | 384
+ceiling-gantry | Ceiling Service Gantry | 884
+surgical-light | Surgical Light | 900
+service-pendant | Ceiling Pendant | 682
+operating-table | Operating Table | 1192
+anaesthesia-machine | Anaesthesia Machine | 1504
+instrument-table | Instrument Table | 690
+scrub-sink | Scrub Sink | 696
+supply-rack | Supply Rack | 516
+imaging-scanner | Imaging Scanner | 1136
+xray-unit | X-ray Unit | 1008
+lead-screen | Lead Screen | 376
+icu-ventilator | Ventilator | 856
+pharmacy-counter | Pharmacy Counter | 2252
+lab-bench | Lab Bench | 1040
+vending-machine | Vending Machine | 710
+wayfinding-sign | Wayfinding Sign | 476
+laundry-cart | Laundry Cart | 1824
+supply-tug | Hospital Tug | 1500
+patient-transport-van | Patient Transport Van | 2164
+air-ambulance | Air Ambulance | 2302
+imaging-trailer | Mobile Imaging Trailer | 3736
+care-equipment | Care Equipment | 332
+character flight-medic | Flight medic
+character flight-pilot | Helicopter pilot (Hospital)
+character porter | Hospital porter
+character lab-tech | Lab technician
+character paramedic | Paramedic
+character paramedic-f | Paramedic (woman)
+character patient-gown | Patient in gown
+character patient-gown-f | Patient in gown (woman)
+character radiographer | Radiographer
+character surgeon | Surgeon
+character surgeon-f | Surgeon (woman)
+character visitor-flowers | Visitor with flowers
+
+## hotel-resort | Hotel & Resort Pack
+A modern mid-rise hotel with its resort pool: snap-together facade, floor and lift modules on the Modular Building grid, cut-away floors of lobby, rooms, restaurant, bar, spa and meeting room, a pool terrace, drop-off canopy and hotel vehicles.
+hotel-ground-slab | Hotel Ground Slab | 704
+hotel-floor-slab | Hotel Floor Slab | 852
+hotel-facade-glazed | Hotel Glazed Facade | 1168
+hotel-facade-panel | Hotel Panel Facade | 836
+hotel-facade-corner | Hotel Facade Corner | 836
+hotel-balcony | Hotel Balcony | 1598
+revolving-door-entrance | Revolving Door Entrance | 1788
+hotel-room-door-wall | Hotel Room Door Wall | 1164
+lift-landing-wall | Lift Landing Wall | 1336
+panoramic-lift | Panoramic Lift | 2478
+glass-balustrade | Glass Balustrade | 984
+hotel-parapet-crown | Hotel Parapet Crown | 896
+porte-cochere | Porte-Cochère | 3500
+hotel-front-desk | Hotel Front Desk | 2338
+concierge-desk | Concierge Desk | 1454
+lobby-chandelier | Lobby Chandelier | 2414
+lobby-water-wall | Lobby Water Wall | 1912
+lobby-planter-bench | Lobby Planter Bench | 2040
+lobby-fireplace | Lobby Fireplace | 1782
+corridor-sconce | Corridor Sconce | 528
+ice-machine | Ice Machine | 1576
+hotel-bed | Hotel Bed | 1448
+headboard-panel | Headboard Wall Panel | 1772
+room-desk-unit | Room Desk Unit | 1772
+entry-wardrobe | Entry Wardrobe | 1784
+luggage-rack | Luggage Rack | 892
+blackout-drapes | Blackout Drapes | 2068
+suite-room-divider | Suite Room Divider | 2404
+chaise-longue | Chaise Longue | 1476
+bathroom-pod | Bathroom Pod | 2000
+stone-vanity | Stone Vanity | 1298
+soaking-tub | Soaking Tub | 1756
+walk-in-shower | Walk-in Shower | 1772
+buffet-counter | Buffet Counter | 1724
+beverage-station | Beverage Station | 1772
+live-cooking-station | Live Cooking Station | 2960
+banquet-table | Banquet Table | 1448
+restaurant-chair | Restaurant Chair | 896
+wine-display-wall | Wine Display Wall | 1708
+lobby-bar-counter | Lobby Bar Counter | 2718
+bar-back-shelf | Bar Back Shelf | 2944
+massage-table | Massage Table | 1768
+spa-relax-lounger | Spa Relax Lounger | 1308
+operable-partition | Operable Partition | 1392
+presentation-wall | Presentation Wall | 1280
+banquet-chair-stack | Banquet Chair Stack | 1960
+resort-pool | Resort Pool | 4288
+pool-lounger | Pool Lounger | 1708
+cantilever-parasol | Cantilever Parasol | 2036
+pool-cabana | Pool Cabana | 1968
+swim-up-pool-bar | Swim-up Pool Bar | 2966
+palm-planter | Palm Planter | 1275
+towel-station | Towel Station | 2112
+hotel-pylon-sign | Hotel Pylon Sign | 1440
+valet-podium | Valet Podium | 1182
+fire-pit-table | Fire Pit Table | 1600
+hotel-shuttle-van | Hotel Shuttle Van | 4372
+airport-coach | Airport Coach | 4472
+executive-saloon | Executive Saloon | 3494
+golf-buggy | Resort Buggy | 2484
+laundry-van | Laundry Van | 4464
+bellhop-cart | Bellhop Luggage Cart | 2336
+room-service-trolley | Room Service Trolley | 1190
+housekeeping-cart | Housekeeping Cart | 2472
+character bellhop | Bellhop
+character business-traveller | Business traveler
+character business-traveller-f | Business traveler (woman)
+character concierge | Concierge
+character hotel-bartender | Hotel bartender
+character hotel-chef | Hotel chef
+character hotel-receptionist | Hotel receptionist
+character hotel-receptionist-f | Hotel receptionist (woman)
+character hotel-waiter | Hotel waiter
+character hotel-waitress-f | Hotel waitress
+character housekeeper-f | Housekeeper
+character pool-lifeguard | Pool lifeguard
+character pool-lifeguard-f | Pool lifeguard (woman)
+character resort-guest | Resort guest
+character resort-guest-f | Resort guest (woman)
+character spa-therapist-f | Spa therapist
+
+## japanese-back-street | Japanese Back Street Pack
+A present-day Japanese back street and izakaya alley: narrow shop-houses that join in rows, a railway viaduct overhead, utility poles with dense wires, vending machines, lanterns, kei vehicles and cut-away izakaya and ramen interiors.
+railway-viaduct | Railway Viaduct | 4472
+izakaya-house | Izakaya House | 3490
+corner-convenience-store | Corner Convenience Store | 3482
+ramen-shop | Ramen Shop | 2898
+kissaten-cafe | Kissaten Cafe | 3468
+snack-bar-house | Snack Bar House | 3192
+coin-laundry | Coin Laundry | 3470
+alley-apartment | Alley Apartment | 3488
+shuttered-shop-house | Shuttered Shop House | 3264
+lattice-townhouse | Lattice Townhouse | 2870
+tiny-bar-row | Tiny Bar Row | 3496
+police-box | Police Box | 1986
+arcade-canopy-span | Arcade Canopy Span | 2992
+alley-gate-arch | Alley Gate Arch | 2904
+block-wall-run | Block Wall Run | 1752
+gutter-grate-run | Gutter Grate Run | 880
+coin-parking-lot | Coin Parking Lot | 2644
+bicycle-parking-shelter | Bicycle Parking Shelter | 1784
+concrete-utility-pole | Concrete Utility Pole | 2328
+overhead-wire-span | Overhead Wire Span | 1800
+steel-outdoor-stair | Steel Outdoor Stair | 1784
+kei-truck | Kei Truck | 2474
+kei-van | Kei Van (Delivery; Passenger) | 2452
+tall-kei-car | Tall Kei Car | 2472
+compact-taxi | Compact Taxi | 3456
+mini-refuse-truck | Mini Refuse Truck | 4474
+step-through-moped | Step-Through Moped | 2472
+yatai-food-cart | Yatai Food Cart | 2496
+drink-vending-row | Drink Vending Row | 2412
+capsule-toy-rack | Capsule Toy Rack | 2472
+glass-phone-booth | Glass Phone Booth | 2228
+curve-mirror | Curve Mirror | 1168
+crossing-alarm | Crossing Alarm | 1964
+shopping-street-lamp | Shopping Street Lamp | 2494
+paper-lantern | Paper Lantern | 770
+lantern-string-span | Lantern String Span | 2240
+noren-curtain | Noren Curtain | 1108
+lit-sign-box | Lit Sign Box | 856
+vertical-lit-sign | Vertical Lit Sign | 1128
+doorstep-plant-shelf | Doorstep Plant Shelf | 1199
+beer-crate-stack | Beer Crate Stack (Beer Crate Stack; Beer Crate Stool; Beer Crate Table) | 1184
+drum-standing-table | Drum Standing Table | 928
+yakitori-grill-stand | Yakitori Grill Stand | 1192
+garbage-station | Garbage Station | 2476
+umbrella-stand | Umbrella Stand | 560
+gas-cylinder-rack | Gas Cylinder Rack | 1192
+utility-meter-wall | Utility Meter Wall | 1152
+flatbed-hand-trolley | Flatbed Hand Trolley | 1148
+reed-blind | Reed Blind | 932
+laundry-drying-rack | Laundry Drying Rack | 1200
+alley-bollard | Alley Bollard | 1152
+sake-barrel-stack | Sake Barrel Stack | 1152
+food-sample-window | Food Sample Window | 2444
+izakaya-counter | Izakaya Counter | 2980
+ramen-counter | Ramen Counter | 2784
+ramen-kitchen-line | Ramen Kitchen Line | 2972
+tatami-booth | Tatami Booth | 1618
+drinks-back-shelf | Drinks Back Shelf | 1788
+meal-ticket-machine | Meal Ticket Machine | 1188
+kissaten-booth | Kissaten Booth | 1794
+shoe-locker-cabinet | Shoe Locker Cabinet | 1780
+character shopkeeper-jp | Back-street shopkeeper
+character shopkeeper-jp-f | Back-street shopkeeper (woman)
+character konbini-clerk | Convenience store clerk
+character delivery-rider | Delivery rider
+character elderly-resident | Elderly resident
+character elderly-resident-f | Elderly resident (woman)
+character student-jp | High-school student
+character student-jp-f | High-school student (girl)
+character izakaya-owner | Izakaya owner
+character izakaya-server-f | Izakaya server
+character office-lady-f | Office worker (woman)
+character ramen-cook | Ramen cook
+character refuse-collector | Refuse collector
+character salaryman | Salaryman
+character taxi-driver | Taxi driver
+character tourist | Tourist
+character tourist-f | Tourist (woman)
+character yakitori-cook | Yakitori cook
+
+## medieval-village | Medieval Village Pack
+A walled castle and the village at its gate: curtain walls, towers, a gatehouse and a keep that join on one wall walk, timber houses, mills, a forge, a market and the carts and wagons that bring the harvest in.
+curtain-wall | Curtain Wall | 1548
+wall-tower | Wall Tower | 1522
+gatehouse | Gatehouse | 2942
+wall-stair | Wall Stair | 2704
+castle-keep | Castle Keep | 4698
+great-hall | Great Hall | 2512
+banner-pole | Banner Pole | 484
+timber-house | Timber House | 1588
+market-hall | Market Hall | 3544
+blacksmith-forge | Blacksmith Forge | 2960
+watermill | Watermill | 3422
+windmill | Windmill | 3640
+bread-oven | Bread Oven | 1008
+market-stall | Market Stall | 996
+pavilion-tent | Pavilion Tent | 896
+farm-wagon | Farm Wagon | 1696
+ox-cart | Ox Cart | 1096
+hand-cart | Hand Cart | 2380
+carriage | Carriage | 1988
+river-boat | River Boat | 754
+stone-bridge | Village Bridge | 1372
+archery-target | Archery Target | 576
+training-dummy | Training Dummy | 680
+anvil | Anvil | 356
+grindstone | Grindstone | 572
+treadwheel-crane | Treadwheel Crane | 1906
+market-goods | Market Goods | 310
+wattle-fence | Wattle Fence | 1440
+saw-trestle | Saw Trestle | 584
+hanging-sign | Hanging Sign | 292
+character archer | Archer
+character blacksmith | Blacksmith
+character carpenter | Carpenter
+character carter | Carter
+character merchant | Merchant
+character merchant-f | Merchant (woman)
+character miller | Miller
+character noble | Noble
+character noble-f | Noble (woman)
+character plate-knight | Plate knight
+character shepherd | Shepherd
+character squire | Squire
+character stable-hand | Stable hand
+character baker-medieval | Village baker
+character villager-kid | Village boy
+character villager-kid-f | Village girl
+character villager | Villager
+character villager-f | Villager (woman)
+
+## military-outpost | Military Outpost Pack
+A toy forward operating base: HESCO walls with a checkpoint gate and watchtowers, sandbag bunkers, frame tents and container offices, a motor pool of trucks, armored vehicles and a tank, a helipad with helicopters and a firing range.
+hesco-barrier | HESCO Barrier | 1196
+blast-wall | Blast Wall | 584
+checkpoint-gate | Checkpoint Gate | 1500
+checkpoint-booth | Checkpoint Booth | 1530
+guard-tower | Guard Tower | 2416
+sandbag-bunker | Sandbag Bunker | 1898
+gun-emplacement | Gun Emplacement (Gun Emplacement (Post Mount); Gun Emplacement (Tripod)) | 1292
+wire-obstacle | Wire Obstacle | 788
+tank-trap | Tank Trap (Steel Hedgehog; Concrete Tetrahedron) | 392
+camo-net-shelter | Camo Net Shelter | 1784
+command-tent | Command Tent | 2594
+barracks-tent | Barracks Tent | 1400
+field-hospital-tent | Field Hospital Tent | 1736
+mess-tent | Mess Tent | 1572
+container-office | Container Office (Container Office; Container Quarters; Container Ablution Unit; Stacked Container Office) | 1196
+repair-shelter | Repair Shelter | 3008
+water-tank-tower | Water Tank Tower | 1864
+fuel-bladder | Fuel Bladder (Fuel Bladder; Water Bladder) | 898
+radar-station | Radar Station (Radar Station (Flat Array); Radar Station (Radome)) | 2400
+field-helipad | Field Helipad | 812
+range-target | Range Target (Ring Target; Steel Plate Rack; Pop-up Board) | 342
+firing-line-shelter | Firing Line Shelter | 2116
+range-berm | Range Berm | 708
+utility-truck | Utility Truck | 3384
+patrol-jeep | Patrol Jeep (Open-Top Patrol Jeep; Hard-Top Patrol Jeep; Gun Jeep) | 2136
+armoured-patrol-vehicle | Armored Patrol Vehicle | 3786
+armoured-carrier | Armored Carrier | 3012
+battle-tank | Battle Tank | 3328
+tanker-truck | Fuel Tanker Truck | 3710
+recovery-truck | Recovery Truck | 4490
+tactical-helicopter | Tactical Helicopter | 2790
+heavy-lift-helicopter | Heavy-Lift Helicopter | 2522
+water-trailer | Water Trailer | 1358
+towed-howitzer | Towed Howitzer | 1588
+ammo-crates | Ammo Crates (Rifle Crates; Ammo Cans; Mixed Supply Stack) | 844
+supply-pallet | Supply Pallet (Ration Pallet; Water Pallet; Jerrycan Pallet) | 664
+field-cot | Field Cot (Camp Cot; Medical Litter) | 228
+field-radio-desk | Field Radio Desk (Compact Radio Desk; Stacked Radio Desk) | 726
+folding-chair | Folding Chair (Canvas Folding Chair; Slatted Folding Chair; Camp Stool) | 300
+rifle-rack | Rifle Rack | 644
+field-kitchen | Field Kitchen | 2236
+satcom-terminal | Satcom Terminal | 796
+inspection-ramp | Inspection Ramp | 1292
+searchlight | Searchlight | 596
+character army-mechanic | Army mechanic
+character heli-pilot | Helicopter pilot (Military outpost, man)
+character heli-pilot-f | Helicopter pilot (Military outpost, woman)
+character medic | Medic (man)
+character medic-f | Medic (woman)
+character officer | Officer (man)
+character officer-f | Officer (woman)
+character radio-operator | Radio operator
+character sentry | Sentry
+character soldier | Soldier (man)
+character soldier-f | Soldier (woman)
+character tank-crew | Tank crew
+
+## modular-building | Modular Building Pack
+A snap-together building system on a 2 m grid: foundations, floor slabs, walls with standard doors and windows, inserts, stairs, roofs, balconies and trims in six wall materials, to assemble any building storey by storey.
+foundation | Foundation Block | 980
+foundation-half | Half Foundation | 1276
+foundation-basement-window | Basement Window Foundation | 700
+foundation-steps | Entrance Steps | 496
+foundation-stoop | Stoop | 840
+foundation-ramp | Entrance Ramp | 528
+foundation-cellar-door | Cellar Door | 672
+floor-tile | Floor Slab | 1452
+floor-tile-half | Half Floor Slab | 220
+ceiling-tile | Ceiling Slab | 484
+floor-stair-hole | Stair Opening Slab | 384
+floor-hatch | Floor Hatch | 348
+roof-flat | Flat Roof Slab | 452
+wall-joint | Wall Joint | 168
+wall-corner-outer | Outer Corner | 264
+wall-corner-inner | Inner Corner | 220
+wall-t-junction | T-Junction | 228
+wall-cross | Wall Cross | 220
+wall-end-cap | Wall End Cap | 80
+wall-plain | Wall | 576
+wall-half | Half Wall | 220
+wall-window | Window Wall | 748
+wall-window-double | Double Window Wall | 464
+wall-window-tall | Tall Window Wall | 324
+wall-window-half | Half Window Wall | 324
+wall-window-arched | Arched Window Wall | 636
+wall-window-bay | Bay Window Wall | 720
+wall-oculus | Oculus Wall | 800
+wall-doorway | Door Wall | 352
+wall-doorway-double | Double Door Wall | 348
+wall-garage | Garage Wall | 568
+wall-arch | Archway Wall | 404
+wall-arcade | Arched Arcade Wall | 752
+wall-half-height | Low Wall | 100
+wall-parapet | Parapet | 420
+wall-gable | Gable Wall | 700
+wall-gable-half | Lean-to Gable Wall | 320
+wall-sloped | Attic Partition | 44
+wall-partition | Partition | 32
+wall-partition-door | Partition Door | 292
+wall-partition-glazed | Glazed Partition | 152
+wall-storefront | Storefront | 1252
+wall-shop-window | Shop Window Wall | 504
+wall-glazed | Glazed Wall | 168
+wall-cutaway | Cutaway Wall | 684
+wall-fireplace | Fireplace Wall | 392
+wall-loading-door | Loading Door Wall | 1228
+boundary-gate | Garden Gate | 528
+window-sash | Sash Window | 232
+window-casement | Casement Window | 376
+window-fixed | Picture Window | 108
+window-french | French Window | 336
+window-arched | Arched Window | 384
+window-round | Round Window | 244
+window-bars | Window Bars | 276
+window-surround | Window Surround | 96
+window-box | Window Box | 392
+shutters | Shutters | 516
+balconette | Balconette | 264
+door-panel | Panel Door | 356
+door-glazed | Glazed Door | 228
+door-double | Double Door | 568
+door-sidelights | Door with Sidelights | 444
+door-garage | Garage Door | 268
+door-arched | Arched Door | 348
+door-canopy | Door Canopy | 220
+awning | Awning | 400
+wall-ac-unit | Wall AC Unit | 414
+wall-vent | Wall Vent | 120
+pilaster | Pilaster | 328
+trim-string-course | String Course | 148
+trim-cornice | Cornice | 400
+trim-bracket | Bracket | 108
+trim-pediment | Pediment | 204
+balcony | Balcony | 484
+balcony-corner | Corner Balcony | 1199
+beam | Beam | 68
+downpipe | Downpipe | 252
+chimney-stack | Chimney Stack | 844
+ladder | Ladder | 252
+stair-straight | Straight Stair | 852
+stair-l | L Stair | 1194
+stair-u | U Stair | 1498
+stair-spiral | Spiral Stair | 952
+stair-external | External Stair | 1600
+fire-escape | Fire Escape | 1596
+stair-rail | Stair Rail | 496
+roof-slope | Roof Slope | 288
+roof-gable-end | Gable End Roof | 292
+roof-hip | Hip End Roof | 484
+roof-hip-outer | Hip Corner | 362
+roof-hip-inner | Inner Hip Corner | 380
+roof-valley | Cross Gable Roof | 464
+roof-crossing | Roof Crossing | 896
+roof-shed | Lean-to Roof | 284
+roof-mansard | Mansard Roof | 624
+roof-mansard-corner | Mansard Corner | 518
+roof-dormer | Dormer Roof | 780
+roof-chimney | Chimney Roof | 612
+roof-skylight | Skylight Roof | 432
+roof-pyramid | Pyramid Roof | 692
+roof-turret | Turret Roof | 784
+roof-truss | Roof Truss | 248
+roof-access-hut | Roof Access Hut | 516
+roof-water-tank | Rooftop Water Tank | 1018
+column-round | Round Column | 104
+column-square | Square Column | 380
+arcade-arch | Arcade Arch | 420
+railing | Railing | 484
+porch | Porch | 1460
+tower-storey | Tower Storey | 940
+
+## office-floor | Office Floor Pack
+A tidy toy open-plan office shown as a cutaway: desk pods with screens and monitors, swivel chairs, a glass meeting room, filing and a copier corner, a kitchenette with a coffee station, a server rack and a small lobby.
+office-desk | Office Desk | 1194
+office-chair | Office Chair | 578
+desk-partition | Desk Partition | 860
+meeting-table | Meeting Table | 896
+glass-partition | Glass Partition | 800
+filing-cabinet | Filing Cabinet | 700
+copier | Copier | 1076
+kitchenette | Kitchenette | 1584
+coffee-station | Coffee Station | 576
+server-rack | Server Rack | 944
+mobile-whiteboard | Mobile Whiteboard (Mobile Whiteboard; Flip Chart) | 588
+wall-display | Wall Display | 128
+task-lamp | Task Lamp | 358
+office-supplies | Office Supplies (Binders; Paper Reams; Letter Trays; Desk Phone; Archive Box; Folders; Laptop) | 340
+coat-stand | Coat Stand | 394
+framed-art | Framed Picture | 284
+lobby-sofa | Lobby Sofa | 320
+lobby-table | Lobby Table | 212
+character office-worker | Office worker
+
+## offshore-oil-rig-refinery | Offshore Oil Rig & Refinery Pack
+A toy oil field from sea to shore: a jacket platform built from stacking deck modules, a jack-up, a semi-submersible, a drillship and an FPSO with supply, anchor, crew and standby vessels, and an onshore refinery with columns, tanks, flares, a tanker jetty, loading racks and rail tank cars.
+jacket-platform | Jacket Platform | 3412
+drilling-derrick | Drilling Derrick | 2970
+process-module | Process Module | 2134
+wellhead-module | Wellhead Module | 2980
+living-quarters | Living Quarters | 3360
+stair-tower | Stair Tower | 1200
+helideck | Helideck | 2560
+flare-boom | Flare Boom | 1396
+pedestal-crane | Pedestal Crane | 2538
+lifeboat-davit | Lifeboat Davit | 1560
+riser-bundle | Riser Bundle | 1032
+jack-up-rig | Jack-Up Rig | 4272
+semi-submersible | Semi-Submersible Rig | 4774
+drillship | Drillship | 5978
+fpso | FPSO | 5036
+platform-supply-vessel | Platform Supply Vessel | 4236
+anchor-handling-tug | Anchor Handling Tug | 3792
+crew-boat | Crew Boat | 1718
+standby-vessel | Standby Vessel | 3076
+enclosed-lifeboat | Enclosed Lifeboat | 968
+fast-rescue-craft | Fast Rescue Craft | 722
+calm-buoy | Loading Buoy | 1024
+distillation-column | Distillation Column | 2176
+cracking-unit | Cracking Unit | 4838
+storage-tank | Storage Tank | 1448
+sphere-tank | Sphere Tank | 1950
+pipe-rack | Pipe Rack | 1704
+pipe-run | Pipe Run | 620
+pipe-fitting | Pipe Fitting | 246
+pump-skid | Pump Skid | 1344
+flare-stack | Flare Stack | 1622
+cooling-tower | Cooling Tower | 3118
+control-room | Control Room | 2558
+process-heater | Process Heater | 2622
+exchanger-bank | Exchanger Bank | 1392
+truck-loading-rack | Truck Loading Rack | 4324
+rail-loading-rack | Rail Loading Rack | 3020
+marine-loading-arm | Marine Loading Arm | 1528
+bund-wall | Bund Wall | 456
+pumpjack | Pumpjack | 1778
+loading-jetty | Loading Jetty | 1648
+jetty-approach | Jetty Approach | 1200
+vacuum-truck | Vacuum Truck | 3772
+foam-tender | Foam Tender | 2890
+boom-lift | Boom Lift | 1860
+rail-tank-car | Rail Tank Car | 2214
+rail-shunter | Rail Shunter | 2756
+offshore-container | Offshore Container | 1068
+drill-pipe-stack | Drill Pipe Stack (Drill Pipe Stack; Casing Stack; Riser Joint Stack) | 732
+safety-shower | Safety Shower | 372
+fire-monitor | Fire Monitor | 606
+character helideck-officer | Helideck officer
+character offshore-crew | Offshore crew
+character offshore-crew-f | Offshore crew (woman)
+character refinery-fire-crew | Refinery fire crew
+character refinery-fire-crew-f | Refinery fire crew (woman)
+character refinery-operator | Refinery operator
+character refinery-operator-f | Refinery operator (woman)
+character roughneck | Roughneck
+character roughneck-f | Roughneck (woman)
+character tanker-driver | Tanker driver
+character toolpusher | Toolpusher
+
+## pirate-cove | Pirate Cove Pack
+A toy pirate cove on a tropical bay: a galleon, a schooner and a sloop at a timber pier, longboats, a careened ship and a wreck on the beach, a stilt tavern and shacks, a palisade fort with a gun battery, a ruined lighthouse and a treasure cave.
+pirate-galleon | Pirate Galleon (Lion Galleon; Maiden Galleon; Serpent Galleon; Eagle Galleon) | 6332
+pirate-schooner | Pirate Schooner (Topsail Schooner; Schooner) | 4036
+pirate-sloop | Pirate Sloop | 3434
+longboat | Longboat | 998
+shipwreck-hulk | Shipwreck Hulk (Broken Wreck; Holed Wreck; Wreck Ribs) | 1885
+careened-ship | Careened Ship | 3148
+pirate-pier | Pirate Pier | 980
+pier-stairs | Pier Stairs | 1732
+gangplank | Gangplank | 422
+dock-crane | Dock Crane | 1524
+capstan | Capstan (Capstan; Windlass) | 802
+stilt-tavern | Stilt Tavern | 5204
+pirate-shack | Pirate Shack (Plank Shack; Wattle Hut; Patched Shack; Stilt Shack) | 2110
+beach-shelter | Beach Shelter | 980
+fort-blockhouse | Fort Blockhouse | 2508
+gun-battery | Gun Battery (Stone Gun Battery; Gabion Gun Battery; Log Gun Battery) | 2624
+lighthouse-ruin | Lighthouse Ruin (Lighthouse Ruin; Lighthouse Ruin with Lantern Hut; Bare Lighthouse Ruin) | 2412
+treasure-cave | Treasure Cave | 1796
+sea-cliff | Sea Cliff (Stepped Cliff; Sheer Cliff; Boulder Cliff) | 784
+rock-arch | Rock Arch | 823
+sand-dune | Sand Dune (Ridge Dune; Crescent Dune; Round Hummock) | 476
+ship-cannon | Ship Cannon (Long Gun; Carronade; Swivel Gun) | 1308
+cannonball-pile | Cannonball Pile (Cannonball Pyramid; Shot Box; Shot Rack) | 476
+arms-rack | Arms Rack (Arms Stand; Arms Crate; Musket Stand; Cutlass Rack) | 992
+barrel-stack | Barrel Stack (Cask Pyramid; Water Butts; Cradle Cask; Powder Kegs) | 976
+cargo-pile | Cargo Pile (Mixed Cargo; Crate Pile; Sack Heap; Bale Stack) | 1150
+ship-anchor | Ship Anchor (Leaning Anchor; Lying Anchor; Cradled Anchor) | 654
+net-rack | Net Rack (Net Rack; Sail Rack; Fish Rack; Trestle Net Rack) | 888
+rum-still | Rum Still | 1158
+map-table | Map Table (Chart Table; Chart Cask) | 878
+ship-bell | Ship Bell (Belfry frame; Bell post; Rock yoke) | 438
+ship-wheel | Ship Wheel (Helm Pedestal; Leaning Wheel; Post-Mounted Wheel) | 616
+figurehead | Figurehead (Lion Figurehead; Maiden Figurehead; Sea Serpent Figurehead; Eagle Figurehead) | 1126
+cove-stall | Cove Stall (Fruit Stall; Fish Stall; Cloth Stall; Pottery Stall; Trinket Stall) | 1584
+hammock | Hammock (Hammock; Net Hammock; Stand Hammock) | 608
+palm-tree | Palm Tree (Coconut Palm; Leaning Beach Palm; Twin Palm; Triple Palm; Young Palm; Fan Palm; Date Palm) | 492
+tropical-bush | Tropical Bush (Banana Plant; Tree Fern; Flowering Shrub; Sea-grape Bush; Agave) | 522
+crab | Crab (Red Shore Crab; Sand Crab; Hermit Crab) | 398
+seagull | Seagull | 378
+character cove-tavern-keeper | Cove tavern keeper
+character cove-tavern-keeper-f | Cove tavern keeper (woman)
+character gunner | Gunner
+character island-trader-f | Island trader (woman)
+character islander-kid | Islander kid
+character islander-kid-f | Islander kid (girl)
+character lookout | Lookout
+character pirate-captain | Pirate captain
+character pirate-captain-f | Pirate captain (woman)
+character pirate-sailor | Pirate sailor
+character pirate-sailor-f | Pirate sailor (woman)
+character quartermaster | Quartermaster
+character ship-cook | Ship cook
+
+## police-station | Police Station Pack
+A toy police station of today: a brick station on a raised floor with an entrance, cutaway rooms (front desk, cells, interview, dispatch, armory, evidence) and a secure lot with patrol cars, a van, motorcycles, tow and command trucks.
+station-entrance | Station Entrance | 2548
+station-wall | Station Wall | 828
+station-floor | Station Floor | 1500
+holding-cell | Holding Cell | 2580
+front-desk | Front Desk | 1500
+dispatch-console | Dispatch Console | 1552
+evidence-locker | Evidence Locker | 1300
+weapon-locker | Weapon Locker | 1584
+equipment-bench | Equipment Bench | 1286
+vest-rack | Vest Rack | 892
+booking-station | Booking Station | 916
+interview-table | Interview Table | 546
+briefing-board | Briefing Board | 576
+security-arch | Security Arch | 1068
+barrier-gate | Barrier Gate | 658
+gate-booth | Gate Booth | 1308
+security-bollard | Security Bollard | 260
+car-park-light | Car Park Light | 466
+lightbox-sign | Lightbox Sign | 500
+station-mast | Station Mast (Flagpole; Radio Mast) | 330
+bike-rack | Bike Rack | 1104
+crowd-barrier | Crowd Barrier | 448
+patrol-car | Patrol Car | 2544
+police-van | Police Van (Crew Van; Prisoner Van) | 2914
+police-motorcycle | Police Motorcycle | 2108
+tow-truck | Tow Truck (Wrecker; Flatbed Tow Truck) | 3262
+command-truck | Command Truck | 4486
+character detective | Detective
+character detective-f | Detective (woman)
+character police-officer | Police officer
+character police-officer-f | Police officer (woman)
+character prisoner | Prisoner
+character prisoner-f | Prisoner (woman)
+character suspect | Suspect
+
+## post-apocalyptic-wasteland | Post-Apocalyptic Wasteland Pack
+A toy wasteland outpost of rust and scrap: corrugated shacks, a bunker, a water tower and a watchtower, a workshop, a ruined fuel stop, car, van and bus wrecks, a buggy, an armored pickup, a sidecar bike and a tow rig, a plane-wreck shelter, a container house, a tanker wreck, a scrap wind turbine, a tarp market row, a tire garden and a water still, dead palms, a dry acacia and charred stumps, behind scrap fences.
+scrap-shack | Scrap Shack | 3086
+scrap-workshop | Scrap Workshop | 3686
+bunker-entrance | Bunker Entrance | 1766
+scrap-water-tower | Scrap Water Tower | 1918
+scrap-watchtower | Scrap Watchtower | 2060
+fuel-stop-ruin | Fuel Stop Ruin | 1582
+scrap-wall | Scrap Wall | 796
+scrap-roof | Scrap Roof | 692
+scrap-fence | Scrap Fence | 1342
+sandbag-wall | Sandbag Wall | 588
+tyre-barricade | Tire Barricade | 664
+dune-buggy | Dune Buggy | 2440
+armoured-pickup | Armored Pickup | 3116
+sidecar-motorbike | Sidecar Motorbike | 1736
+scrap-hauler | Scrap Hauler | 3772
+car-wreck | Car Wreck | 1320
+van-wreck | Van Wreck | 2384
+bus-wreck | Bus Wreck | 3400
+scrap-generator | Scrap Generator | 1318
+solar-rig | Solar Rig | 1052
+rain-catcher | Rain Catcher | 700
+radio-mast | Radio Mast | 1070
+fire-drum | Fire Drum | 529
+scrap-lamp | Scrap Lamp | 524
+scrap-stall | Scrap Stall | 1220
+trader-cart | Trader Cart | 1650
+signpost | Signpost | 444
+scrap-pile | Scrap Pile | 856
+scrap-outhouse | Scrap Outhouse | 810
+desert-scrub | Desert Scrub | 446
+dead-palm | Dead Palm | 1066
+charred-stumps | Charred Stumps | 507
+dry-acacia | Dry Acacia | 576
+plane-wreck | Plane Wreck Shelter | 1386
+container-house | Container House | 3408
+scrap-wind-turbine | Scrap Wind Turbine | 1152
+tanker-wreck | Tanker Wreck | 2098
+tarp-canopy-row | Tarp Canopy Row | 1532
+tyre-garden | Tire Garden | 1104
+water-still | Water Still | 1069
+character outpost-guard | Outpost guard
+character outpost-guard-f | Outpost guard (woman)
+character road-driver | Road driver
+character road-driver-f | Road driver (woman)
+character scavenger | Scavenger
+character scavenger-f | Scavenger (woman)
+character wasteland-kid | Wasteland kid
+character wasteland-mechanic | Wasteland mechanic
+character wasteland-mechanic-f | Wasteland mechanic (woman)
+character wasteland-trader | Wasteland trader
+character wasteland-trader-f | Wasteland trader (woman)
+character water-keeper | Water keeper
+
+## racing-circuit | Racing Circuit & Pit Lane Pack
+A motor racing circuit seen as a toy: track straights, curves and a chicane that join into a loop, a pit lane with garages, pit wall and start gantry, grandstands, barriers, marshal posts, race cars of six series, safety and recovery vehicles and a paddock.
+track-straight | Track Straight | 856
+track-curve | Track Curve | 1798
+track-chicane | Track Chicane | 1928
+pit-lane-split | Pit Lane Split | 1836
+pit-lane-straight | Pit Lane Straight | 832
+sausage-kerb | Sausage Curb | 1000
+runoff-area | Run-off Area | 1896
+armco-barrier | Armco Barrier | 1500
+catch-fence | Catch Fence | 1880
+tyre-wall | Tire Wall | 1692
+foam-barrier | Foam Block Barrier | 1792
+pit-wall | Pit Wall | 3334
+pit-garage | Pit Garage | 4936
+race-control-tower | Race Control Tower | 6476
+grandstand | Grandstand | 4420
+start-gantry | Start Gantry | 4390
+track-footbridge | Track Footbridge | 4492
+podium | Podium | 2980
+marshal-post | Marshal Post | 1840
+tv-camera-tower | TV Camera Tower | 3000
+track-floodlight | Track Floodlight | 2950
+sponsor-board | Sponsor Board | 2000
+timing-pylon | Timing Pylon | 2876
+medical-centre | Medical Center | 3500
+team-awning | Team Awning | 2424
+flag-light-panel | Flag Light Panel | 1446
+pit-exit-light | Pit Exit Light | 1470
+pit-box-gantry | Pit Box Gantry | 2476
+fuel-rig | Fuel Rig | 1992
+tyre-trolley | Tire Trolley | 1796
+tyre-warmer-set | Tire Warmer Set | 1194
+pit-jack | Pit Jack | 1408
+wheel-gun | Wheel Gun | 598
+garage-tyre-rack | Garage Tire Rack | 2376
+pit-data-station | Pit Data Station | 1800
+wing-rack | Wing Rack | 1916
+starter-unit | Starter Unit | 1192
+extinguisher-cart | Extinguisher Cart | 1180
+flag-stand | Marshal Flag Stand | 1476
+pit-board | Pit Board | 1000
+trophy-set | Trophy Set | 598
+corner-scales | Corner Scales | 1278
+formula-car | Formula Car | 3368
+gt-car | GT Race Car | 3496
+rally-car | Rally Car | 3486
+touring-car | Touring Car | 3492
+race-kart | Race Kart | 1992
+prototype-car | Prototype Racer | 3488
+classic-racer | Classic Racer | 2436
+superbike | Superbike | 2480
+sidecar-racer | Sidecar Racer | 2448
+race-truck | Race Truck | 4318
+safety-car | Safety Car | 3492
+medical-car | Medical Car | 3476
+intervention-truck | Intervention Truck | 4000
+recovery-crane | Recovery Crane | 5136
+race-transporter | Race Transporter Trailer | 5194
+team-van | Team Van | 3956
+paddock-motorhome | Paddock Motorhome | 5898
+paddock-scooter | Paddock Scooter | 1800
+paddock-buggy | Paddock Buggy | 2494
+track-sweeper | Track Sweeper | 3480
+character grid-official-f | Grid official
+character pit-crew | Pit crew
+character pit-crew-f | Pit crew (woman)
+character race-engineer | Race engineer
+character race-engineer-f | Race engineer (woman)
+character race-fan | Race fan
+character race-fan-f | Race fan (woman)
+character racing-driver | Racing driver
+character racing-driver-f | Racing driver (woman)
+character team-principal | Team principal
+character track-marshal | Track marshal
+character track-marshal-f | Track marshal (woman)
+character tv-camera-operator | TV camera operator
+
+## railway-station | Railway Station Pack
+A small country railway station from the steam era: track that snaps together, a platform, a ticket office, a water tower, a semaphore signal and the platform furniture around them.
+rail-straight | Straight Track | 340
+rail-curve | Curved Track | 858
+rail-switch | Track Switch | 1984
+platform | Platform | 1588
+ticket-office | Ticket Office | 2596
+water-tower | Water Tower | 1480
+semaphore-signal | Semaphore Signal | 900
+luggage-cart | Luggage Cart | 996
+bench | Platform Bench | 520
+lamp-post | Platform Lamp | 544
+station-clock | Station Clock | 674
+station-sign | Station Sign | 240
+
+## repair-garage | Repair Garage Pack
+A clean toy car repair workshop shown as a cutaway: a two-post lift with a car raised on it, a car on axle stands, a roll-up garage door, tool chests, a workbench with a vice, tires and a tire changer, oil drums, a compressor and an engine on a stand.
+car-body | Workshop Car (Hatchback; Saloon; Estate Car; Panel Van) | 2140
+car-lift | Two-Post Lift | 1490
+garage-door | Roll-up Door Wall | 884
+tool-board | Tool Board | 798
+tool-chest | Tool Chest | 800
+garage-workbench | Garage Workbench | 946
+tyre-stack | Tire Stack (Tire Stack; Tire Rack) | 720
+tyre-changer | Tire Changer | 980
+oil-drum | Oil Drum | 388
+oil-drainer | Oil Drainer | 598
+air-compressor | Air Compressor | 1008
+engine-stand | Engine Stand | 1184
+trolley-jack | Trolley Jack | 602
+axle-stand | Axle Stand | 272
+creeper | Mechanic's Creeper | 432
+parts-shelf | Parts Shelf | 1026
+work-lamp | Work Lamp | 412
+garage-bits | Garage Bits (Toolbox; Car Battery; Oil Can; Jerry Can; Fire Extinguisher; Traffic Cone; Spanner Set; Brake Discs; Nut Tray) | 400
+character mechanic | Mechanic
+character mechanic-f | Mechanic (woman)
+
+## retro-arcade-80s | Retro Arcade & 80s Pack
+A neon 1980s amusement arcade seen as a toy: cabinets, pinball, claw cranes, air hockey and prize counter, a roller rink, a snack bar, a den of CRT TVs, consoles, boomboxes and retro furniture, and custom cars outside.
+arcade-storefront | Arcade Storefront | 1960
+arcade-wall | Arcade Wall | 932
+arcade-floor | Arcade Floor | 332
+neon-sign | Neon Sign (Neon Star; Lightning Bolt; Curved Arrow; Joystick; Ringed Planet; Palm Tree; Cassette; Striped Sunset; Double Triangle) | 412
+neon-pylon | Neon Pylon (Star; Planet; None) | 1260
+upright-cabinet | Upright Arcade Cabinet (Classic Upright; Slim Upright; Angled Cockpit Upright; Two-Player Upright; Four-Player Upright) | 920
+cocktail-cabinet | Cocktail Table Cabinet | 876
+driving-cabinet | Sit-Down Racing Cabinet (Sit-Down Racer; Twin Racer; Motorbike Racer) | 1070
+lightgun-cabinet | Light-Gun Cabinet (Light-Gun Upright; Light-Gun Theater) | 1050
+dance-cabinet | Dance Machine | 1652
+pinball-machine | Pinball Machine | 1016
+claw-crane | Claw Crane (Single Claw Crane; Double Claw Crane; Mini Claw Crane) | 1406
+coin-pusher | Coin Pusher (Single Coin Pusher; Twin Coin Pusher; Carousel Coin Pusher) | 916
+ball-roll-lane | Ball Roll Lane | 1150
+hoop-game | Hoop Shot Game | 1272
+mallet-game | Mallet Game (Pop-Up Mallet Game; Drum Mallet Game) | 1224
+air-hockey-table | Air Hockey Table | 1008
+foosball-table | Foosball Table | 1440
+pool-table | Pool Table | 1216
+prize-counter | Prize Counter | 2120
+token-machine | Token Machine (Change Machine; Ticket Eater; Token Dispenser) | 412
+gumball-machine | Gumball Machine (Gumball Globe; Triple Gumball Rack; Capsule Toy Tower) | 676
+photo-booth | Photo Booth | 836
+snack-machines | Snack Bar Machines (Slush Machine; Popcorn Machine; Hot dog roller Machine; Soda fountain Machine; Nacho warmer Machine) | 448
+crt-television | CRT Television (Console TV; Tabletop TV; Portable TV; Mini TV) | 416
+game-console | Home Game Console (Cartridge Console; Top-Loader Console; Home Computer; Handheld Game) | 376
+boombox | Boombox (Double Deck; Compact; Giant) | 752
+hifi-stack | Hi-Fi Stack | 1234
+loudspeaker | Loudspeaker | 324
+video-recorder | Video Recorder (Front Loader; Top Loader; Camcorder) | 252
+retro-media | Tapes & Cartridges (Cassette rack; Cassette; Cassette stack; Video tapes; Cartridges; Record crate; Floppy box; Personal player) | 600
+retro-telephone | Retro Telephone (Rotary; Push Button; Slimline; Brick Mobile) | 400
+payphone | Payphone | 594
+retro-sofa | Retro Sofa (Conical Sofa; Conversation Sectional; Modular Blocks) | 724
+retro-chair | Retro Lounge Chair (Egg Chair; Papasan Chair; Ball Chair) | 612
+shag-rug | Shag Rug | 416
+mood-lamp | Mood Lamp (Lava Lamp; Mini Lava Lamp; Fibre-Optic Fountain; Plasma Globe; Floor Tube Lamp) | 228
+waterbed | Waterbed | 864
+entertainment-center | Entertainment Center | 1568
+light-truss | Light Truss | 1192
+retro-mural | Retro Wall Mural (Sunset Grid; Mountains; Palms; Confetti Shapes; Starfield) | 664
+rink-barrier | Rink Barrier | 588
+skate-rental-counter | Skate Rental Counter | 1624
+vhs-shelf | Video Rental Shelf (Wall Shelf; Island Shelf; New Release Display; Returns Box) | 996
+roller-skates | Roller Skates (Pair; Single Skate; Skate Rack) | 624
+conversion-van | Conversion Van | 2578
+wedge-coupe | Wedge Sports Coupe | 2388
+bmx-bike | BMX Bike (Mag Wheels; Spoke Wheels) | 814
+character arcade-attendant | Arcade attendant
+character arcade-attendant-f | Arcade attendant (woman)
+character arcade-dad | Arcade dad
+character arcade-kid | Arcade kid
+character arcade-kid-f | Arcade kid (girl)
+character arcade-mom | Arcade mom
+character arcade-teen | Arcade teen
+character arcade-teen-f | Arcade teen (girl)
+character rink-attendant-f | Rink attendant
+character roller-skater | Roller skater
+character roller-skater-f | Roller skater (girl)
+character snack-bar-cook | Snack bar cook
+character van-cruiser | Van cruiser
+character van-cruiser-f | Van cruiser (woman)
+character video-store-clerk | Video store clerk
+character video-store-clerk-f | Video store clerk (woman)
+
+## school-classroom | School Classroom Pack
+A cheerful toy classroom shown as a cutaway room: wall modules with windows and a door on a 1 m grid, a chalkboard and wall pieces that hang flush, desks and chairs in kid and teen sizes, storage, and many small desk props.
+classroom-wall | Classroom Wall | 704
+chalkboard | Chalkboard | 584
+teacher-desk | Teacher's Desk | 768
+wall-chart | Roll-down Chart | 494
+wall-clock | Wall Clock | 270
+pin-board | Pin Board | 450
+student-desk | Student Desk | 628
+school-chair | School Chair (School Chair; Stool) | 336
+computer-desk | Computer Desk | 868
+bookshelf | Bookshelf | 1165
+cubby-shelf | Cubby Shelf | 272
+locker-bank | Locker Bank | 512
+supply-cabinet | Supply Cabinet | 680
+book-stack | Book Stack | 280
+school-bag | School Bag (Backpack; Satchel; Gym Bag) | 288
+globe | Globe | 476
+desk-items | Desk Items (Pencil Cup; Apple; Notebook; Ruler; Calculator; Pencil Case; Paint Set; Mug) | 236
+waste-bin | Waste Bin | 278
+potted-plant | Potted Plant (Leafy Plant; Cactus; Spider Plant; Flowering Plant; Potted Sapling) | 500
+radiator | Radiator | 410
+art-easel | Art Easel | 532
+science-model | Science Model (Volcano Model; Microscope; Seedling Tray; Solar System Model) | 476
+classroom-rug | Classroom Rug | 1000
+beanbag | Beanbag (Beanbag; Floor Cushion; Pouf) | 238
+character schoolboy | Schoolboy
+character schoolgirl | Schoolgirl
+character student | Student (School)
+
+## seaside-boardwalk-beach | Seaside Boardwalk & Beach Pack
+A toy seaside resort front: a raised boardwalk with stairs to the sand, a pleasure pier with an arcade pavilion and rides, beach huts, lifeguard towers, kiosks and shops, a grand hotel and guesthouses, a land train, buggies, jet skis, pedalos and boats.
+pier-pavilion | Pier Pavilion | 4228
+pier-entrance | Pier Entrance | 2918
+seafront-hotel | Seafront Hotel | 5666
+guesthouse | Guesthouse | 3358
+amusement-arcade | Amusement Arcade | 3732
+seafront-shop | Seafront Shop (Ice Cream Parlor; Fish and Chip Shop; Souvenir Shop; Surf Shop; Seafront Cafe) | 2386
+bandstand | Bandstand | 2480
+beach-bar | Beach Bar | 2356
+lifeguard-tower | Lifeguard Tower | 2100
+lifeboat-station | Lifeboat Station | 3408
+ice-cream-kiosk | Ice Cream Kiosk | 1922
+cafe-kiosk | Promenade Cafe Kiosk | 2276
+surf-shack | Surf Shack | 2116
+beach-hut | Beach Hut | 960
+promenade-shelter | Promenade Shelter | 1658
+changing-cabin | Changing Cabin | 772
+beach-cabana | Beach Cabana | 904
+pier-kiosk | Pier Kiosk (Rock Kiosk; Candy Floss Kiosk; Ticket Kiosk) | 1778
+pier-deck | Pier Deck | 1376
+pier-head | Pier Head | 2780
+beach-boardwalk | Beach Boardwalk | 1484
+boardwalk-stairs | Boardwalk Stairs | 860
+pier-landing-stairs | Pier Landing Stairs | 1084
+seafront-railing | Seafront Railing | 700
+groyne | Groyne | 1552
+lifeguard-chair | Lifeguard Chair | 724
+beach-umbrella | Beach Umbrella | 494
+windbreak | Windbreak | 372
+beach-towel-set | Beach Towel Set | 612
+deckchair-stack | Deck Chair Hire Stack | 796
+sandcastle | Sandcastle (Sand Castle; Sand Mound; Sand Turtle) | 658
+rock-pool | Rock Pool | 1056
+driftwood | Driftwood (Driftwood log; Driftwood root ball; Driftwood pile) | 252
+beach-volleyball-net | Beach Volleyball Court | 980
+bucket-spade-stand | Bucket and Spade Stand | 1036
+inflatable-toys | Inflatable Toys (Toy Set; Swim Ring; Inflatable Crocodile; Flamingo Ring; Lilo; Beach Ball) | 536
+surfboard-rack | Surfboard Rack | 900
+beach-shower | Beach Shower | 424
+coin-telescope | Coin Telescope | 648
+pier-lamp | Pier Lamp Standard | 578
+arcade-cabinet | Arcade Machine (Claw Crane; Coin Pusher; Video Cabinet) | 824
+mini-golf-hole | Crazy Golf Hole (Windmill Golf Hole; Lighthouse Golf Hole; Loop Golf Hole; Tunnel Golf Hole; Bridge Golf Hole) | 982
+bungee-trampoline | Bungee Trampoline | 1352
+paddling-pool | Paddling Pool | 560
+rescue-gear-stand | Lifeguard Rescue Stand | 732
+seafood-stall | Seafood Stall | 1426
+ice-cream-trike | Ice Cream Trike | 1140
+pedal-surrey | Pedal Surrey | 1312
+jet-ski | Jet Ski | 800
+pedalo | Pedalo | 600
+banana-boat | Banana Boat (Banana; Sofa ring) | 856
+sailing-dinghy | Sailing Dinghy | 656
+rescue-rib | Rescue RIB | 1430
+paddle-craft | Kayak and Paddleboard (Kayak; Paddleboard; Canoe) | 394
+pleasure-cruiser | Pleasure Cruiser | 2664
+beach-coble | Beach Fishing Boat | 1212
+beach-buggy | Beach Buggy | 2088
+camper-van | Camper Van | 2308
+ice-cream-van | Ice Cream Van | 2680
+open-top-bus | Open-Top Bus | 3614
+land-train-engine | Land Train Engine (Steam engine; Steam tram) | 1984
+land-train-carriage | Land Train Carriage | 2236
+beach-cleaner | Beach Cleaner | 2896
+lifeguard-utv | Lifeguard UTV | 2200
+boat-launch-tractor | Boat Launch Tractor | 3492
+character beach-dad | Beach dad
+character beach-kid | Beach kid
+character beach-kid-f | Beach kid (girl)
+character beach-mom | Beach mom
+character boat-skipper | Boat skipper
+character ice-cream-seller-f | Ice cream seller (woman)
+character kiosk-seller | Kiosk seller
+character lifeboat-crew | Lifeboat crew
+character lifeboat-crew-f | Lifeboat crew (woman)
+character lifeguard | Lifeguard
+character lifeguard-f | Lifeguard (woman)
+character pier-attendant | Pier attendant
+character pier-attendant-f | Pier attendant (woman)
+character sunbather | Sunbather
+character sunbather-f | Sunbather (woman)
+character surfer | Surfer
+character surfer-f | Surfer (woman)
+
+## sewers-subway-tunnels | Sewers & Subway Tunnels Pack
+The city underground as a toy set: brick sewer tunnels that join bore to bore with chambers, sluices, shafts and pump rooms, and a metro line with slab track, running tunnels, a vaulted station, platforms, gates, a depot and work trains.
+sewer-tunnel | Sewer Tunnel | 1748
+sewer-bend | Sewer Bend | 1742
+sewer-junction | Sewer Junction | 1770
+sewer-step | Sewer Step | 2964
+sewer-outfall | Sewer Outfall | 2932
+sewer-inlet | Sewer Inlet | 1788
+junction-chamber | Junction Chamber | 2820
+sluice-chamber | Sluice Chamber | 1724
+manhole-shaft | Manhole Shaft | 2970
+sewer-alcove | Maintenance Alcove | 1795
+pump-room | Pump Room | 3496
+channel-footbridge | Channel Footbridge | 880
+bar-screen | Bar Screen | 1024
+wall-pipes | Wall Pipe Run | 2386
+valve-stand | Valve Stand | 1194
+sewage-pump | Sewage Pump | 2492
+control-cabinet | Control Cabinet | 2466
+storm-inlet | Storm Inlet | 1112
+sump-pit | Sump Pit | 858
+tunnel-gate | Tunnel Gate | 1792
+safety-tripod | Rescue Tripod | 2454
+sewer-rat | Sewer Rat | 800
+sewer-boat | Sewer Punt | 2460
+sewer-crawler | Inspection Crawler | 1192
+bulkhead-lamp | Bulkhead Lamp | 568
+mobile-pump | Mobile Pump | 1194
+flood-barrier | Flood Barrier | 1402
+rail-slab-straight | Slab Track | 1132
+rail-slab-curve | Slab Track Curve | 1988
+metro-tunnel | Metro Tunnel | 2268
+tunnel-portal | Tunnel Portal | 2962
+station-vault | Station Vault | 6440
+metro-platform | Metro Platform | 1754
+platform-wall | Tiled Station Wall | 1684
+station-column | Station Column | 984
+station-stairs | Station Stairs | 2996
+station-lift | Station Lift | 1704
+fare-gates | Fare Gates | 2436
+ticket-machine | Ticket Machine | 1644
+platform-bench | Metro Bench | 1782
+platform-kiosk | Platform Kiosk | 1924
+help-point | Help Point | 590
+metro-signal | Tunnel Signal | 2210
+signal-cabinet | Trackside Cabinet | 1182
+service-door | Service Door | 1694
+vent-fan-shaft | Ventilation Shaft | 2986
+vent-duct | Ventilation Duct | 2224
+platform-screen-doors | Platform Screen Doors | 1764
+maintenance-depot | Maintenance Depot | 4992
+track-materials | Track Materials (Rail Length Stack; Concrete Sleeper Stack; Lining Segment Stack; Ballast Bag Pallets) | 2276
+tool-cart | Track Tool Cart | 1196
+subway-car | Subway Car | 4500
+track-inspection-car | Track Inspection Car | 2970
+rail-grinder | Rail Grinder | 4414
+battery-locomotive | Battery Locomotive | 2992
+spoil-wagon | Spoil Wagon | 2992
+rail-crane | Rail Crane | 4484
+track-trolley | Track Trolley | 2196
+utility-cart | Utility Cart | 2488
+road-rail-van | Road-Rail Van | 3490
+floor-scrubber | Floor Scrubber | 2352
+character metro-commuter | Metro commuter
+character metro-commuter-f | Metro commuter (woman)
+character night-cleaner-f | Night cleaner (woman)
+character night-owl | Night owl
+character night-owl-f | Night owl (woman)
+character sewer-worker | Sewer worker
+character sewer-worker-f | Sewer worker (woman)
+character station-attendant | Station attendant
+character station-attendant-f | Station attendant (woman)
+character track-worker | Track worker
+character track-worker-f | Track worker (woman)
+character train-driver | Train driver
+
+## silk-road-bazaar | Silk Road Bazaar Pack
+A toy Silk Road trading town: a caravanserai, a covered bazaar of domed bays, market stalls by trade, domed and courtyard houses, a walled gate, a bathhouse and a tea house, with camel caravans, carts and a nomad camp across the bridge.
+caravanserai | Caravanserai (Caravanserai with Well; Caravanserai with Court Platform) | 5196
+city-gate | City Gate | 3214
+bastion-tower | Bastion Tower | 2156
+city-wall | City Wall | 2120
+rampart-stair | Rampart Stair | 2324
+bazaar-bay | Bazaar Bay (Mixed Bazaar Bay; Textile Bazaar Bay; Spice Bazaar Bay; Copper Bazaar Bay; Pottery Bazaar Bay; Empty Bazaar Bay) | 2452
+bazaar-crossing | Bazaar Crossing | 3078
+bazaar-portal | Bazaar Portal | 2080
+domed-house | Domed House | 2052
+courtyard-house | Courtyard House (Courtyard House, Four Wings; Courtyard House, Three Wings; Courtyard House, Corner Wings) | 3520
+wind-tower | Wind Tower (Four-Way Wind Tower; Two-Way Wind Tower; One-Way Wind Tower) | 1988
+hammam | Bathhouse | 3018
+tea-house | Tea House | 3124
+signal-tower | Signal Tower | 2096
+brick-bridge | Brick Bridge | 1628
+ice-house | Ice House | 948
+dovecote-tower | Dovecote Tower | 1370
+pottery-kiln | Pottery Kiln | 1020
+yurt | Yurt | 1110
+nomad-tent | Nomad Tent | 1164
+town-well | Town Well | 1052
+fountain-basin | Fountain Basin | 824
+camel | Camel (Bactrian Camel; Dromedary; Riding Camel; Pack Camel; Water Camel) | 1070
+arba-cart | Arba Cart (Arba Cart with Sacks; Arba Cart with Bales; Arba Cart with Melons; Arba Cart with Jars; Empty Arba Cart) | 1564
+donkey-cart | Donkey Cart (Water Barrel Cart; Sack Cart; Fodder Cart; Empty Donkey Cart) | 1052
+spice-stall | Spice Stall | 1384
+carpet-stall | Carpet Stall | 1234
+pottery-stall | Pottery Stall | 1332
+copper-stall | Copper and Lamp Stall | 1498
+fruit-stall | Fruit Stall (Mixed Fruit Stall; Melon Stall; Pomegranate Stall; Apricot Stall; Grape Stall) | 1222
+bread-stall | Bread Stall | 1302
+jewellery-stall | Jewelry Stall | 1082
+carpet | Carpet (Laid Carpet; Rolled Carpet; Folded Carpet Stack; Hung Carpet) | 480
+spice-sacks | Spice Sacks | 312
+clay-jars | Clay Jars (Storage Jars; Pointed Jars; Water Jars) | 348
+caravan-packs | Caravan Packs (Small Pile; Medium Pile; Big Pile) | 724
+bazaar-lantern | Bazaar Lantern | 352
+tea-set | Tea Set (Samovar Tea Set; Brazier Teapot Set) | 456
+tea-platform | Tea Platform | 872
+street-awning | Street Awning | 600
+carpet-loom | Carpet Loom | 718
+garden-wall | Garden Wall | 464
+balance-scale | Balance Scale | 424
+vine-pergola | Vine Pergola | 766
+character bazaar-baker | Bazaar baker
+character bazaar-kid | Bazaar kid (boy)
+character bazaar-kid-f | Bazaar kid (girl)
+character bazaar-shopper-f | Bazaar shopper
+character camel-driver | Camel driver
+character caravan-guard | Caravan guard
+character caravan-leader | Caravan leader
+character carpet-seller | Carpet seller
+character innkeeper | Innkeeper
+character silk-merchant | Silk merchant
+character silk-traveller | Silk traveler
+character spice-seller | Spice seller
+character teahouse-keeper | Teahouse keeper
+character water-carrier | Water carrier
+character weaver-f | Weaver
+
+## ski-resort | Ski Resort Pack
+A snowy alpine ski resort as a toy set: a modular chairlift with stations, towers, ropes, chairs and gondolas, a T-bar and a magic carpet, slope pieces, a chalet lodge, a mountain restaurant with a sun terrace, snowcat, snowmobile, shuttle and piste gear.
+chairlift-base-station | Chairlift Base Station | 3012
+chairlift-top-station | Chairlift Top Station | 2574
+lift-tower | Lift Tower | 1148
+lift-rope | Lift Rope | 136
+lift-chair | Chairlift Chair | 678
+gondola-cabin | Gondola Cabin | 1090
+drag-lift | T-Bar Lift | 1936
+magic-carpet | Magic Carpet | 1192
+snow-slope | Ski Slope | 784
+alpine-lodge | Alpine Lodge | 4264
+mountain-restaurant | Mountain Restaurant | 3312
+ski-rental | Ski Rental Shop | 2418
+lift-pass-booth | Lift Pass Booth | 1216
+ski-school-hut | Ski School Hut | 1754
+patrol-hut | Ski Patrol Hut | 2594
+stilt-hut | Mountain Hut | 2600
+chalet | Holiday Chalet | 2296
+ice-rink | Ice Rink | 2716
+igloo | Igloo | 432
+sauna-cabin | Sauna Cabin | 984
+hot-tub | Hot Tub | 976
+snowcat | Snowcat | 2566
+snowmobile | Snowmobile | 976
+resort-shuttle | Resort Shuttle | 1884
+snow-cannon | Snow Cannon | 1352
+ski-rack | Ski Rack | 676
+ski-set | Skis and Board | 428
+piste-marker | Piste Marker | 206
+slalom-gate | Slalom Gate | 340
+ski-jump | Ski Jump | 144
+safety-net | Safety Net Fence | 628
+trail-sign | Trail Sign | 288
+deck-chair | Deck Chair | 524
+fire-bowl | Fire Bowl | 384
+chalet-lamp | Chalet Lamp | 396
+sledge | Sledge | 432
+snowman | Snowman | 592
+snowy-pine | Snowy Pine | 578
+snow-crag | Snowy Crag | 980
+snow-drift | Snow Drift | 400
+character apres-guest | Apres-ski guest
+character apres-guest-f | Apres-ski guest (woman)
+character lift-operator | Lift operator
+character lift-operator-f | Lift operator (woman)
+character ski-instructor | Ski instructor
+character ski-instructor-f | Ski instructor (woman)
+character ski-kid | Ski kid
+character ski-kid-f | Ski kid (girl)
+character ski-patrol | Ski patroller
+character ski-patrol-f | Ski patroller (woman)
+character skier | Skier
+character skier-f | Skier (woman)
+character snowboarder | Snowboarder
+character snowboarder-f | Snowboarder (woman)
+character snowcat-driver | Snowcat driver
+
+## space-colony | Space Colony Pack
+A sci-fi outpost on a dusty planet as a toy set: habitat modules that join port to port, domes, a greenhouse, a launch pad with a rocket, a lander and a cargo shuttle, rovers, a mining rig, solar arrays, comms dishes and helper robots.
+hab-corridor | Habitat Corridor | 1212
+hab-junction | Habitat Junction | 1496
+hab-dome | Habitat Dome | 2968
+hab-module | Habitat Module | 2368
+airlock | Airlock | 1096
+greenhouse-dome | Greenhouse Dome | 2494
+observatory | Observatory | 2294
+landing-pad | Landing Pad | 3684
+rocket | Rocket | 2348
+launch-tower | Launch Tower | 2248
+lander | Lander | 2610
+cargo-shuttle | Cargo Shuttle | 3034
+solar-array | Solar Array | 876
+radiator-fins | Radiator Fins | 980
+power-reactor | Power Reactor | 1756
+comms-dish | Comms Dish | 1460
+antenna-mast | Antenna Mast | 823
+tank-farm | Tank Farm | 992
+drill-rig | Drill Rig | 1992
+ore-processor | Ore Processor | 2166
+pressurised-rover | Pressurised Rover | 2668
+moon-buggy | Moon Buggy | 2100
+mining-truck | Mining Truck | 2886
+cargo-pod | Cargo Pod | 456
+service-robot | Service Robot | 1002
+beacon-light | Beacon Light | 176
+perimeter-fence | Perimeter Fence | 1564
+charging-station | Charging Station | 2292
+rover-garage | Rover Garage | 2280
+regolith-printer | Regolith Printer | 2070
+character astronaut | Astronaut
+character astronaut-f | Astronaut (woman)
+character botanist-f | Colony botanist
+character colony-engineer | Colony engineer
+character colony-engineer-f | Colony engineer (woman)
+character colony-kid | Colony kid
+character colony-kid-f | Colony kid (girl)
+character colony-medic-f | Colony medic
+character colony-scientist | Colony scientist
+character colony-scientist-f | Colony scientist (woman)
+character shuttle-pilot | Shuttle pilot
+
+## steam-train | Steam Train Pack
+Steam-era rolling stock for the Railway Station pack: a tender locomotive, a tank engine, coaches and goods wagons that couple buffer to buffer and stand on the same 1.435 m track.
+steam-locomotive | Steam Locomotive | 3436
+tender | Tender | 1542
+tank-engine | Tank Engine | 2536
+passenger-coach | Passenger Coach | 3156
+brake-van | Brake Van | 2040
+box-van | Covered Goods Van | 2060
+open-wagon | Open Wagon | 1260
+tank-wagon | Tank Wagon | 1290
+flat-wagon | Flat Wagon | 1132
+handcar | Handcar | 1044
+
+## suburban-neighborhood | Suburban Neighborhood Pack
+A toy suburban street on a sunny Saturday: colonial, ranch, craftsman, Cape Cod, split-level and cutaway houses, a townhouse row, lawns with picket fences, backyards with pools, decks, a treehouse and a trampoline, a park with a playground, and a school bus, a garbage truck, an ice cream truck, a mail truck, a moving truck and family cars.
+colonial-house | Colonial House | 5300
+garage-house | House with Garage | 3990
+cutaway-house | Cutaway House | 2832
+craftsman-house | Craftsman House | 4400
+cape-cod-house | Cape Cod House | 2584
+ranch-home | Ranch Home | 2590
+split-level-house | Split-Level House | 2796
+townhouse | Townhouse | 3132
+detached-garage | Detached Garage | 1300
+carport | Carport | 640
+garden-shed | Garden Shed | 912
+treehouse | Treehouse | 2202
+picnic-pavilion | Picnic Pavilion | 1376
+backyard-deck | Backyard Deck | 1276
+swing-set | Swing Set | 752
+trampoline | Trampoline | 964
+backyard-pool | Backyard Pool | 1344
+bbq-grill | BBQ Grill | 728
+patio-table | Patio Table | 532
+patio-chair | Patio Chair | 352
+fire-pit | Fire Pit | 764
+sandbox | Sandbox | 408
+doghouse | Doghouse | 584
+kids-toys | Kids' Ride-on Toy | 468
+push-mower | Push Mower | 732
+garden-hose-reel | Garden Hose Reel | 444
+lemonade-stand | Lemonade Stand | 728
+yard-sale | Yard Sale | 2072
+garden-decor | Garden Ornament | 292
+porch-swing | Porch Glider | 596
+soccer-goal | Backyard Goal | 408
+skate-ramp | Skate Ramp | 132
+picket-fence | Picket Fence | 800
+privacy-fence | Privacy Fence (Board Fence; Shadowbox Fence; Lattice-Top Fence) | 3236
+garden-hedge | Garden Hedge | 288
+flower-bed | Flower Bed | 800
+garden-shrub | Garden Shrub (Boxwood Ball; Hydrangea; Conifer; Azalea) | 320
+curbside-mailbox | Curbside Mailbox (Post Mailbox; Brick Pillar Mailbox) | 208
+wheelie-bin | Wheelie Bin | 352
+utility-pole | Utility Pole | 304
+neighborhood-sign | Neighborhood Sign | 174
+lawn-sign | Lawn Sign (Realtor Sign; Stake Sign) | 312
+community-mailbox | Community Mailbox | 552
+outdoor-ac-unit | Outdoor AC Unit | 582
+playground-set | Playground Set | 1736
+playground-ride | Playground Ride | 568
+drinking-fountain | Drinking Fountain | 224
+school-bus | School Bus (Conventional School Bus; Transit School Bus) | 2312
+garbage-truck | Garbage Truck (Rear-Loader Garbage Truck; Side-Loader Garbage Truck) | 3416
+ice-cream-truck | Ice Cream Truck | 3092
+minivan | Minivan | 2400
+mail-truck | Mail Truck | 2232
+moving-truck | Moving Truck | 2888
+ride-on-mower | Ride-on Mower | 1196
+travel-trailer | Travel Trailer | 1888
+character crossing-guard | Crossing guard
+character jogger | Jogger
+character mail-carrier | Mail carrier
+character mover | Mover
+character neighborhood-kid | Neighborhood kid
+character neighborhood-kid-f | Neighborhood kid (girl)
+character sanitation-worker | Sanitation worker
+character suburban-dad | Suburban dad
+character suburban-mom | Suburban mom
+
+## supermarket | Supermarket Pack
+A toy supermarket of today: a cutaway store on a raised floor with a sliding-door entrance, aisle gondolas with end caps, freezers, produce, deli and bakery, checkout lanes, a stockroom and a car park with trolley bays.
+store-entrance | Store Entrance | 1168
+store-wall | Store Wall | 800
+store-floor | Store Floor | 1682
+stockroom-door | Stockroom Door | 1196
+gondola-run | Aisle Gondola | 2400
+gondola-end-cap | Gondola End Cap | 1224
+glass-door-freezer | Glass Door Freezer | 1852
+chest-freezer | Chest Freezer | 1574
+produce-island | Produce Island | 2078
+bread-bins | Bread Bins | 1480
+deli-counter | Deli Counter | 2338
+checkout-lane | Checkout Lane | 1920
+self-checkout | Self Checkout | 1024
+service-desk | Service Desk | 2104
+trolley-bay | Trolley Bay | 2096
+basket-stack | Basket Stack | 980
+pallet-jack | Pallet Jack | 1060
+roll-cage | Roll Cage | 756
+promo-display | Promo Display | 916
+aisle-sign | Aisle Sign | 168
+floor-sign | Floor Sign (Wet Floor Sign; A-Board; Pole Card) | 204
+entrance-gate | Entrance Gate | 952
+cleaning-cart | Cleaning Cart | 1032
+flower-stand | Flower Stand | 1408
+produce-scale | Produce Scale | 448
+queue-barrier | Queue Barrier | 664
+cardboard-baler | Cardboard Baler | 836
+bulk-bins | Bulk Bins | 1576
+character butcher | Butcher
+character cashier | Cashier (man)
+character cashier-f | Cashier (woman)
+character cleaner-f | Cleaner
+character stocker | Shelf stocker (man)
+character stocker-f | Shelf stocker (woman)
+
+## survival-camp | Survival Camp Pack
+A wilderness survival camp as a toy: tents and a campfire, harvestable trees, rocks, bushes and garden crops with stages, base-building pieces that snap on a 3 m grid, a palisade, and the crafting, smelting and storage props around them.
+camp-tent | Camp Tent (Camp Tent; Lean-to Shelter) | 884
+campfire | Campfire | 516
+harvest-tree | Harvestable Tree (Pine Tree; Birch Tree; Oak Tree) | 302
+rock-node | Rock Node | 340
+berry-bush | Berry Bush | 514
+build-foundation | Foundation | 668
+build-wall | Wall Piece | 308
+build-roof | Roof Piece | 816
+workbench | Workbench | 920
+drying-rack | Drying Rack | 852
+resource-pile | Resource Pile (Log Pile; Plank Stack; Stone Blocks; Ore Pile) | 588
+water-collector | Water Collector | 910
+smelter | Smelter | 1078
+garden-plot | Garden Plot (Carrot Bed; Cabbage Bed; Wheat Bed) | 800
+palisade | Palisade | 864
+torch-post | Torch Post (Pole Torch; Lantern Post; Fire Basket) | 262
+raft | Raft (Log Raft; Dug-Out Canoe) | 884
+tool-rack | Tool Rack | 764
+chopping-block | Chopping Block | 300
+build-stairs | Steps | 308
+undergrowth | Undergrowth (Fern; Grass Tuft; Reeds; Mushrooms; Wild Flowers) | 253
+jetty | Jetty | 712
+log-seat | Log Seat | 300
+lookout-tower | Lookout Tower | 1990
+character camper | Camper
+character camper-f | Camper (woman)
+
+## viking-village | Viking Village Pack
+A toy Norse village on a fjord shore: turf- and shingle-roofed longhouses, a chieftain's hall, pit houses and a smithy inside a stake stockade, a timber quay with a longship, a karve, a knarr and small boats, carts, sledges, fish racks and a beach market.
+longhouse | Longhouse (Turf Roof; Shingle Roof; Thatch Roof) | 4944
+longhouse-cutaway | Longhouse Cutaway | 4980
+mead-hall | Chieftain's Hall (Shingle Roof; Turf Roof) | 6500
+pit-house | Pit House | 3480
+stilt-storehouse | Stilt Storehouse | 3466
+viking-smithy | Smithy (Turf Roof; Shingle Roof) | 3496
+boat-shed | Boat Shed (Turf Roof; Shingle Roof) | 4452
+turf-byre | Turf Byre | 3500
+bath-house | Bath House | 3440
+woodwork-shelter | Woodwork Shelter | 3490
+stockade-wall | Stockade Wall | 1308
+stockade-gate | Stockade Gate | 2984
+stockade-tower | Stockade Tower | 2998
+turf-wall | Turf Wall | 888
+timber-quay | Timber Quay | 1376
+log-slipway | Log Slipway | 2624
+plank-bridge | Plank Bridge | 2556
+longship | Longship | 5844
+karve | Karve | 3710
+knarr | Knarr (Mixed Cargo; Cask Cargo; Bale Cargo; Timber Cargo; Empty Hold) | 3988
+faering | Faering | 2408
+dugout-boat | Dugout Boat | 1500
+ship-on-stocks | Ship on Stocks | 3804
+cradle-cart | Cradle Cart (Hay Cradle Cart; Firewood Cart; Sack Cart) | 3488
+horse-cart | Horse Cart | 3024
+runner-sledge | Runner Sledge (Box Body; Flat Bed; Furs; Firewood; Logs) | 2052
+hand-sled | Hand Sled (Firewood; Basket; Cask; Empty) | 1084
+hand-barrow | Hand Barrow (Stones; Turf Blocks; Fish; Cask; Empty) | 1372
+long-hearth | Long Hearth (Tripod Cauldron; Crane Cauldron; Open Fire) | 1978
+bench-bed | Bench Bed | 1980
+box-bed | Box Bed | 1796
+high-seat | High Seat (Double; Single) | 1704
+sea-chest | Sea Chest | 956
+warp-weighted-loom | Warp-Weighted Loom | 1668
+feast-ware | Feast Ware (Meal Set; Drink Set; Mixed Set) | 598
+wall-hanging | Wall Hanging | 1164
+tafl-board | Tafl Board (Mid-Game Tafl; Start Position Tafl) | 596
+iron-lamp-stand | Iron Lamp Stand | 1024
+plank-shelf | Plank Shelf | 1790
+tripod-cauldron | Tripod Cauldron (Stew; Water; Empty) | 2240
+bloomery-furnace | Bloomery Furnace | 2496
+shaving-horse | Shaving Horse (Stave; Oar Blank; Empty Horse) | 1720
+hide-frame | Hide Frame | 1924
+stockfish-rack | Stockfish Rack | 3952
+pole-haystack | Pole Haystack | 1982
+firewood-stack | Firewood Stack | 2172
+hooped-casks | Hooped Casks | 1068
+wicker-baskets | Wicker Baskets | 592
+rotary-quern | Rotary Quern | 1200
+plunge-churn | Plunge Churn (Churn; Churn With Buckets) | 486
+shield-rack | Shield Rack | 2432
+spear-rack | Spear Rack | 2410
+oar-rack | Oar Rack | 2768
+ship-timber-stack | Ship Timber Stack | 2348
+wicker-fish-traps | Wicker Fish Traps | 1190
+well-sweep | Well Sweep | 2752
+standing-stones | Standing Stones | 992
+signal-beacon | Signal Beacon | 1768
+trade-booth | Trade Booth | 2372
+trader-tent | Trader Tent | 2992
+dye-vats | Dye Vats | 2460
+trade-goods | Trade Goods | 1092
+character jarl | Jarl
+character jarl-f | Jarl (woman)
+character karl | Karl
+character karl-f | Karl (woman)
+character shipwright | Shipwright
+character viking-kid | Viking boy
+character viking-fisher | Viking fisher
+character viking-kid-f | Viking girl
+character trader | Viking trader
+character trader-f | Viking trader (woman)
+character warrior | Viking warrior
+character warrior-f | Viking warrior (woman)
+
+## wild-west-town | Wild West Town Pack
+A toy frontier town on a dusty main street: false-front saloon, hotel, store, bank and sheriff's office on plank boardwalks, a livery and a smithy, a railway depot for the steam train, a stagecoach and wagons, a mine in the mesas and a ranch.
+saloon | Saloon (Gabled Saloon; Square Saloon; Stepped Saloon) | 3398
+frontier-hotel | Frontier Hotel (Frontier Hotel; Boarding House) | 3760
+general-store | General Store | 2496
+frontier-bank | Frontier Bank | 2372
+sheriff-office | Sheriff's Office | 2698
+false-front-shop | False-Front Shop (Dry Goods Shop; Barber Shop; Telegraph Office; Assay Office; Undertaker) | 2372
+livery-stable | Livery Stable | 3282
+frontier-smithy | Frontier Smithy | 2368
+frontier-depot | Frontier Depot | 4010
+ranch-house | Ranch House | 2852
+mine-entrance | Mine Entrance | 1792
+mine-headframe | Mine Headframe | 2472
+ore-bin | Ore Bin | 1568
+outhouse | Outhouse | 600
+stagecoach | Stagecoach | 2800
+covered-wagon | Covered Wagon | 2590
+buckboard | Buckboard | 1598
+chuck-wagon | Chuck Wagon | 2798
+ore-wagon | Ore Wagon | 4446
+mine-cart | Mine Cart | 1020
+mine-track | Mine Track | 284
+mine-track-curve | Mine Track Curve | 670
+boardwalk | Boardwalk | 908
+corral-fence | Corral Fence | 428
+telegraph-pole | Telegraph Pole | 448
+mesa-butte | Mesa and Butte (Mesa; Butte; Spire) | 1350
+saguaro-cactus | Saguaro Cactus | 360
+desert-cactus | Desert Cactus (Prickly Pear; Barrel; Cholla; Agave) | 382
+desert-rock | Desert Rock (Sandstone Boulder; Slab Stack; Hoodoo; Rock Outcrop) | 360
+saloon-bar | Saloon Bar | 1912
+upright-piano | Upright Piano | 996
+card-table | Card Table | 688
+bentwood-chair | Bentwood Chair (Bentwood Chair; Slat-Back Chair; Captain Chair) | 390
+store-counter | Store Counter | 1684
+goods-shelf | Goods Shelf | 883
+teller-cage | Teller Cage | 1108
+rolltop-desk | Roll-Top Desk | 1216
+hitching-rail | Hitching Rail | 404
+wanted-board | Notice Board | 296
+wagon-wheel | Wagon Wheel | 304
+street-oil-lamp | Street Oil Lamp | 368
+rocking-chair | Rocking Chair | 444
+sluice-box | Sluice Box | 988
+gun-rack | Gun Rack (Rifle Rack; Shotgun Rack) | 668
+saddle-rack | Saddle Rack | 1032
+character banker | Banker
+character bartender | Bartender
+character cowboy | Cowboy
+character cowgirl | Cowgirl
+character shopkeeper-west | General store keeper
+character homesteader | Homesteader
+character miner | Miner
+character prospector | Prospector
+character saloon-hostess | Saloon hostess
+character saloon-pianist | Saloon pianist
+character sheriff | Sheriff
+character stagecoach-driver | Stagecoach driver
+character station-agent | Station agent
+character townswoman | Townswoman
+character trail-cook | Trail cook
+character train-conductor | Train conductor
+
+## world-war-ii-front | World War II Front Pack
+A 1940s European front line: a ruined village, a modular trench system with dugouts and nests, bunkers and wire, field guns, tanks, half-tracks, trucks, jeeps, a field hospital, HQ tents, supply dumps and bridges over a river.
+ruined-townhouse | Ruined Townhouse | 4992
+ruined-farmhouse | Ruined Farmhouse | 4990
+ruined-church | Ruined Village Church | 6494
+ruined-corner-shop | Ruined Corner Shop | 3500
+ruined-barn | Ruined Barn | 4984
+ruined-wall | Ruined Wall | 1684
+street-barricade | Street Barricade | 2440
+shell-crater | Shell Crater | 1186
+trench-straight | Trench Straight | 1784
+trench-junction | Trench Junction | 1754
+trench-firing-bay | Trench Firing Bay | 2946
+trench-dugout | Trench Dugout | 2998
+trench-mg-nest | Trench MG Nest | 2988
+trench-observation-post | Trench Observation Post | 2978
+concrete-bunker | Concrete Bunker | 3500
+pillbox | Pillbox | 3236
+log-bunker | Log Bunker | 3476
+wire-entanglement | Barbed Wire Entanglement | 1792
+observation-tower | Observation Tower | 2984
+road-checkpoint | Road Checkpoint | 3988
+hq-tent | HQ Tent | 2926
+field-hospital-ward | Field Hospital Ward | 3500
+shelter-tent | Shelter Tent | 2374
+radio-station | Field Radio Station | 2484
+supply-stack | Supply Stack | 2490
+field-workshop-gantry | Field Workshop Gantry | 1786
+searchlight-trailer | Field Searchlight | 2480
+field-map-table | Field Map Table | 1782
+water-bag-tripod | Water Bag Tripod | 2492
+direction-signpost | Direction Signpost | 1684
+gun-pit | Gun Pit | 2684
+foxhole | Foxhole | 1586
+cable-reel-cart | Cable Reel Cart | 2364
+field-gun | Field Gun | 3446
+anti-tank-gun | Anti-Tank Gun | 3640
+anti-aircraft-gun | Anti-Aircraft Gun | 3670
+heavy-howitzer | Heavy Howitzer | 3960
+mortar-pit | Mortar Pit | 1790
+heavy-machine-gun | Heavy Machine Gun | 1180
+rocket-launcher-trailer | Rocket Launcher | 3776
+medium-tank | Medium Tank | 5198
+heavy-tank | Heavy Tank | 4488
+tank-destroyer | Tank Destroyer | 4456
+self-propelled-gun | Self-Propelled Gun | 4494
+half-track | Half-Track | 5167
+tracked-prime-mover | Tracked Prime Mover | 4484
+light-tank | Light Tank | 3452
+tracked-carrier | Tracked Carrier | 2492
+utility-jeep | Utility Jeep | 2496
+cargo-truck | Cargo Truck | 5196
+field-ambulance | Field Ambulance | 3500
+staff-car | Staff Car | 3494
+armoured-car | Armored Car | 5194
+scout-car | Scout Car | 3496
+military-motorcycle | Military Motorcycle | 2488
+fuel-tanker-truck | Army Fuel Tanker | 5160
+signals-truck | Signals Truck | 4488
+amphibious-truck | Amphibious Truck | 5172
+field-kitchen-trailer | Field Kitchen Trailer | 2498
+ammo-trailer | Ammunition Trailer | 2340
+supply-wagon | Horse-Drawn Supply Wagon | 3492
+bailey-bridge | Bailey Bridge | 4176
+pontoon-bridge | Pontoon Bridge | 2944
+assault-boat | Assault Boat | 2424
+character ww2-combat-engineer | Combat engineer
+character ww2-dispatch-rider | Dispatch rider
+character ww2-field-cook | Field cook
+character ww2-mechanic | Field mechanic
+character ww2-medic | Field medic (man)
+character ww2-medic-f | Field medic (woman)
+character ww2-field-nurse | Field nurse
+character ww2-officer | Field officer
+character ww2-rifleman | Rifleman (man)
+character ww2-rifleman-f | Rifleman (woman)
+character ww2-signaller | Signaller
+character ww2-tank-commander | Tank commander
+character ww2-tank-crewman | Tank crewman
+character ww2-villager | Wartime villager (man)
+character ww2-villager-f | Wartime villager (woman)
+
+## Models outside a pack
+cat | Cat | 706
+cottage | Cottage | 3428
+crate | Crates & Barrels (Crate; Barrel; Chest) | 1408
+dog | Dog | 918
+fence | Fence | 1960
+parrot | Molly the Parrot | 768
+pig | Pig | 646
+rock | Rock | 360
+watchtower | Stone Watchtower | 1756
+tree | Tree (Round Tree; Pine Tree; Birch Tree; Palm Tree; Maple Tree) | 356
+human | Villager | 776
