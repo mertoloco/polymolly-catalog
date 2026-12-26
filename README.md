@@ -1,6 +1,6 @@
 # Poly Molly: free low-poly 3D models for games
 
-**3,387 free low-poly 3D models, 57 packs and 518 rigged characters**, made at real-world scale for Godot, Unity, Blender and three.js. Commercial use included, no credit required.
+**3,392 free low-poly 3D models, 57 packs and 518 rigged characters**, made at real-world scale for Godot, Unity, Blender and three.js. Commercial use included, no credit required.
 
 [Browse the library](https://polymolly.dev/library?ref=github-catalog) · [Packs](#packs) · [Models by type](#models-by-type) · [Characters](characters.md) · [Use it with AI](#use-it-with-your-ai-assistant) · [License](#license-in-short)
 
@@ -27,7 +27,7 @@ codex mcp add polymolly --url https://polymolly.dev/mcp
 
 Then ask, for example: *"Find a low-poly market stall under 2,000 triangles in Poly Molly and add it to my Godot project."* Cursor and other clients: [setup](https://polymolly.dev/agents?ref=github-catalog).
 
-**In a chat**, attach [`catalog.txt`](catalog.txt) and say what you are making: *"I'm making a cozy farm game. From this list, pick 20 models and 2 packs that fit, with their pages."* It has one line for every model page (3,387 models on 2,428 pages) and every character, grouped by pack.
+**In a chat**, attach [`catalog.txt`](catalog.txt) and say what you are making: *"I'm making a cozy farm game. From this list, pick 20 models and 2 packs that fit, with their pages."* It has one line for every model page (3,392 models on 2,435 pages) and every character, grouped by pack.
 
 **In a script**, read [`catalog.json`](catalog.json): every model, pack and character with its description, page and picture; models also have their tags and triangle count. It is too long for a chat.
 
@@ -68,7 +68,7 @@ A picture or a name opens the pack on polymolly.dev. The line below it opens the
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://polymolly.dev/pack/fantasy-tavern?ref=github-catalog"><img src="covers/fantasy-tavern.jpg" width="250" alt="Fantasy Tavern Pack, low-poly 3D models"></a><br><a href="https://polymolly.dev/pack/fantasy-tavern?ref=github-catalog"><b>Fantasy Tavern Pack</b></a><br><sub><a href="packs/fantasy-tavern.md">16 parts · 2 characters</a></sub></td>
-<td width="33%" valign="top"><a href="https://polymolly.dev/pack/farmstead?ref=github-catalog"><img src="covers/farmstead.jpg" width="250" alt="Farmstead Pack, low-poly 3D models"></a><br><a href="https://polymolly.dev/pack/farmstead?ref=github-catalog"><b>Farmstead Pack</b></a><br><sub><a href="packs/farmstead.md">29 parts · 2 characters</a></sub></td>
+<td width="33%" valign="top"><a href="https://polymolly.dev/pack/farmstead?ref=github-catalog"><img src="covers/farmstead.jpg" width="250" alt="Farmstead Pack, low-poly 3D models"></a><br><a href="https://polymolly.dev/pack/farmstead?ref=github-catalog"><b>Farmstead Pack</b></a><br><sub><a href="packs/farmstead.md">35 parts · 2 characters</a></sub></td>
 <td width="33%" valign="top"><a href="https://polymolly.dev/pack/fire-station?ref=github-catalog"><img src="covers/fire-station.jpg" width="250" alt="Fire Station Pack, low-poly 3D models"></a><br><a href="https://polymolly.dev/pack/fire-station?ref=github-catalog"><b>Fire Station Pack</b></a><br><sub><a href="packs/fire-station.md">27 parts · 2 characters</a></sub></td>
 </tr>
 <tr>
@@ -114,7 +114,7 @@ A picture or a name opens the pack on polymolly.dev. The line below it opens the
 <tr>
 <td width="33%" valign="top"><a href="https://polymolly.dev/pack/seaside-boardwalk-beach?ref=github-catalog"><img src="covers/seaside-boardwalk-beach.jpg" width="250" alt="Seaside Boardwalk &amp; Beach Pack, low-poly 3D models"></a><br><a href="https://polymolly.dev/pack/seaside-boardwalk-beach?ref=github-catalog"><b>Seaside Boardwalk &amp; Beach Pack</b></a><br><sub><a href="packs/seaside-boardwalk-beach.md">65 parts · 17 characters</a></sub></td>
 <td width="33%" valign="top"><a href="https://polymolly.dev/pack/sewers-subway-tunnels?ref=github-catalog"><img src="covers/sewers-subway-tunnels.jpg" width="250" alt="Sewers &amp; Subway Tunnels Pack, low-poly 3D models"></a><br><a href="https://polymolly.dev/pack/sewers-subway-tunnels?ref=github-catalog"><b>Sewers &amp; Subway Tunnels Pack</b></a><br><sub><a href="packs/sewers-subway-tunnels.md">61 parts · 12 characters</a></sub></td>
-<td width="33%" valign="top"><a href="https://polymolly.dev/pack/silk-road-bazaar?ref=github-catalog"><img src="covers/silk-road-bazaar.jpg" width="250" alt="Silk Road Bazaar Pack, low-poly 3D models"></a><br><a href="https://polymolly.dev/pack/silk-road-bazaar?ref=github-catalog"><b>Silk Road Bazaar Pack</b></a><br><sub><a href="packs/silk-road-bazaar.md">44 parts · 15 characters</a></sub></td>
+<td width="33%" valign="top"><a href="https://polymolly.dev/pack/silk-road-bazaar?ref=github-catalog"><img src="covers/silk-road-bazaar.jpg" width="250" alt="Silk Road Bazaar Pack, low-poly 3D models"></a><br><a href="https://polymolly.dev/pack/silk-road-bazaar?ref=github-catalog"><b>Silk Road Bazaar Pack</b></a><br><sub><a href="packs/silk-road-bazaar.md">45 parts · 15 characters</a></sub></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://polymolly.dev/pack/ski-resort?ref=github-catalog"><img src="covers/ski-resort.jpg" width="250" alt="Ski Resort Pack, low-poly 3D models"></a><br><a href="https://polymolly.dev/pack/ski-resort?ref=github-catalog"><b>Ski Resort Pack</b></a><br><sub><a href="packs/ski-resort.md">40 parts · 15 characters</a></sub></td>
@@ -140,7 +140,7 @@ A picture or a name opens the pack on polymolly.dev. The line below it opens the
 - [Fences & paths](types/fences-paths.md) (262)
 - [Props](types/props.md) (2,406)
 - [Figures](types/figures.md) (2)
-- [Animals](types/animals.md) (24)
+- [Animals](types/animals.md) (29)
 - [Mascot](types/mascot.md) (1)
 
 [All 518 characters](characters.md) have their own list. Outside a pack: [Cat](https://polymolly.dev/model/cat?ref=github-catalog), [Cottage](https://polymolly.dev/model/cottage?ref=github-catalog), [Crates & Barrels](https://polymolly.dev/model/crate?ref=github-catalog), [Dog](https://polymolly.dev/model/dog?ref=github-catalog), [Fence](https://polymolly.dev/model/fence?ref=github-catalog), [Molly the Parrot](https://polymolly.dev/model/parrot?ref=github-catalog), [Pig](https://polymolly.dev/model/pig?ref=github-catalog), [Rock](https://polymolly.dev/model/rock?ref=github-catalog), [Stone Watchtower](https://polymolly.dev/model/watchtower?ref=github-catalog), [Tree](https://polymolly.dev/model/tree?ref=github-catalog), [Villager](https://polymolly.dev/model/human?ref=github-catalog).
@@ -156,4 +156,4 @@ A picture or a name opens the pack on polymolly.dev. The line below it opens the
 
 Is a link wrong, or is a model missing? [Open an issue](https://github.com/mertoloco/polymolly-catalog/issues/new/choose) or write to support@polymolly.dev. These files are generated from the site's catalog, so an edit made here would be overwritten.
 
-Last update: 2026-12-25
+Last update: 2026-12-26

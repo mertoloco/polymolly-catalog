@@ -1,5 +1,5 @@
-Poly Molly catalog, short list. Last update: 2026-12-25
-3,387 free low-poly 3D models on 2,428 pages, 57 packs, 518 rigged characters. Commercial use included, no credit required.
+Poly Molly catalog, short list. Last update: 2026-12-26
+3,392 free low-poly 3D models on 2,435 pages, 57 packs, 518 rigged characters. Commercial use included, no credit required.
 License: https://polymolly.dev/license
 
 One heading per pack: ## <pack id> | name, then what the pack holds
@@ -381,7 +381,7 @@ arched-harp | Arched Harp | 1136
 jar-stand | Jar Stand | 1160
 pipe-beehives | Pipe Beehives | 1188
 reed-awning | Reed Shade | 2108
-crocodile | Nile Crocodile (Basking Crocodile; Crocodile, Jaws Open; Swimming Crocodile) | 2112
+crocodile | Nile Crocodile (Basking Crocodile; Crocodile, Jaws Open; Swimming Crocodile) | 3624
 character egyptian-boatman | Egyptian boatman
 character egyptian-kid | Egyptian boy
 character egyptian-farmer-f | Egyptian farm woman
@@ -1183,8 +1183,8 @@ windpump | Windpump | 1452
 tractor | Tractor | 2636
 farm-trailer | Farm Trailer | 1498
 wheelbarrow | Wheelbarrow | 684
-chicken | Chicken (Hen; Rooster) | 344
-cow | Cow | 822
+chicken | Chicken (Hen; Rooster) | 2378
+cow | Cow | 3954
 combine-harvester | Combine Harvester | 3046
 field-implement | Field Implement (Plow; Disc Harrow; Seed Drill; Field Roller; Hay Rake) | 1106
 baler | Hay Baler | 1294
@@ -1199,9 +1199,15 @@ beehive | Beehive (Bee Hive; Straw Skep) | 450
 scarecrow | Scarecrow | 662
 farm-goods | Farm Goods (Milk churns; Churn stand; Feed bin; Pails and stool; Hay feeder) | 600
 orchard-tree | Orchard Tree (Orchard Tree; Espalier Tree) | 608
-sheep | Sheep | 592
-horse | Horse | 3500
-waterfowl | Waterfowl (Duck; Goose) | 332
+sheep | Sheep | 2956
+ram | Ram | 3194
+lamb | Lamb | 2872
+horse | Horse | 3956
+pony | Pony | 3838
+draught-horse | Draught Horse | 3918
+mule | Mule | 3752
+donkey | Donkey | 3588
+waterfowl | Waterfowl (Duck; Goose) | 2112
 character farmer | Farmer
 character farmer-f | Farmer (woman)
 
@@ -1502,7 +1508,7 @@ tomb-chest | Tomb Chest | 416
 gargoyle | Gargoyle | 838
 crook-lantern | Crook Lantern | 376
 dead-tree | Dead Tree | 869
-crow | Crows | 128
+crow | Crows | 2000
 ghost | Ghost | 472
 jack-o-lantern | Jack-o'-Lantern | 218
 cauldron | Cauldron | 680
@@ -2100,8 +2106,8 @@ cove-stall | Cove Stall (Fruit Stall; Fish Stall; Cloth Stall; Pottery Stall; Tr
 hammock | Hammock (Hammock; Net Hammock; Stand Hammock) | 608
 palm-tree | Palm Tree (Coconut Palm; Leaning Beach Palm; Twin Palm; Triple Palm; Young Palm; Fan Palm; Date Palm) | 492
 tropical-bush | Tropical Bush (Banana Plant; Tree Fern; Flowering Shrub; Sea-grape Bush; Agave) | 522
-crab | Crab (Red Shore Crab; Sand Crab; Hermit Crab) | 398
-seagull | Seagull | 378
+crab | Crab (Red Shore Crab; Sand Crab; Hermit Crab) | 4762
+seagull | Seagull | 2004
 character cove-tavern-keeper | Cove tavern keeper
 character cove-tavern-keeper-f | Cove tavern keeper (woman)
 character gunner | Gunner
@@ -2529,7 +2535,7 @@ storm-inlet | Storm Inlet | 1112
 sump-pit | Sump Pit | 858
 tunnel-gate | Tunnel Gate | 1792
 safety-tripod | Rescue Tripod | 2454
-sewer-rat | Sewer Rat | 800
+sewer-rat | Sewer Rat | 2298
 sewer-boat | Sewer Punt | 2460
 sewer-crawler | Inspection Crawler | 1192
 bulkhead-lamp | Bulkhead Lamp | 568
@@ -2606,7 +2612,8 @@ yurt | Yurt | 1110
 nomad-tent | Nomad Tent | 1164
 town-well | Town Well | 1052
 fountain-basin | Fountain Basin | 824
-camel | Camel (Bactrian Camel; Dromedary; Riding Camel; Pack Camel; Water Camel) | 1070
+camel | Bactrian Camel (Riding Camel; Pack Camel; Water Camel) | 4626
+dromedary | Dromedary | 4584
 arba-cart | Arba Cart (Arba Cart with Sacks; Arba Cart with Bales; Arba Cart with Melons; Arba Cart with Jars; Empty Arba Cart) | 1564
 donkey-cart | Donkey Cart (Water Barrel Cart; Sack Cart; Fodder Cart; Empty Donkey Cart) | 1052
 spice-stall | Spice Stall | 1384
@@ -3116,13 +3123,13 @@ character ww2-villager | Wartime villager (man)
 character ww2-villager-f | Wartime villager (woman)
 
 ## Models outside a pack
-cat | Cat | 706
+cat | Cat | 2026
 cottage | Cottage | 3428
 crate | Crates & Barrels (Crate; Barrel; Chest) | 1408
-dog | Dog | 918
+dog | Dog | 2728
 fence | Fence | 1960
 parrot | Molly the Parrot | 768
-pig | Pig | 646
+pig | Pig | 2860
 rock | Rock | 360
 watchtower | Stone Watchtower | 1756
 tree | Tree (Round Tree; Pine Tree; Birch Tree; Palm Tree; Maple Tree) | 356
