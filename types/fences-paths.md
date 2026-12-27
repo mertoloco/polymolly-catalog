@@ -71,7 +71,7 @@
 | Model | Pack | Triangles |
 |---|---|---:|
 | [Club Floor](https://polymolly.dev/model/club-floor?ref=github-catalog)<br><sub>Comes as Swirl Carpet · Herringbone Parquet · Vinyl Checker · Terrazzo</sub> | [70s Disco Club Pack](../packs/disco-club-70s.md) | 584 |
-| [Glass Block Partition](https://polymolly.dev/model/glass-block-partition?ref=github-catalog) | [70s Disco Club Pack](../packs/disco-club-70s.md) | 1,688 |
+| [Glass Block Partition](https://polymolly.dev/model/glass-block-partition?ref=github-catalog) | [70s Disco Club Pack](../packs/disco-club-70s.md) | 1,640 |
 | [Lit Dance Floor](https://polymolly.dev/model/dance-floor?ref=github-catalog) | [70s Disco Club Pack](../packs/disco-club-70s.md) | 1,440 |
 | [Rope Stanchions](https://polymolly.dev/model/rope-stanchions?ref=github-catalog)<br><sub>Comes as Brass · Chrome</sub> | [70s Disco Club Pack](../packs/disco-club-70s.md) | 2,412 |
 
@@ -224,7 +224,7 @@
 | Model | Pack | Triangles |
 |---|---|---:|
 | [Garden Gate](https://polymolly.dev/model/boundary-gate?ref=github-catalog) | [Modular Building Pack](../packs/modular-building.md) | 528 |
-| [Railing](https://polymolly.dev/model/railing?ref=github-catalog) | [Modular Building Pack](../packs/modular-building.md) | 484 |
+| [Railing](https://polymolly.dev/model/railing?ref=github-catalog) | [Modular Building Pack](../packs/modular-building.md) | 452 |
 | [Stair Rail](https://polymolly.dev/model/stair-rail?ref=github-catalog) | [Modular Building Pack](../packs/modular-building.md) | 496 |
 
 ## Office
@@ -421,7 +421,7 @@
 | [Station Column](https://polymolly.dev/model/station-column?ref=github-catalog) | [Sewers & Subway Tunnels Pack](../packs/sewers-subway-tunnels.md) | 984 |
 | [Station Lift](https://polymolly.dev/model/station-lift?ref=github-catalog) | [Sewers & Subway Tunnels Pack](../packs/sewers-subway-tunnels.md) | 1,704 |
 | [Station Stairs](https://polymolly.dev/model/station-stairs?ref=github-catalog) | [Sewers & Subway Tunnels Pack](../packs/sewers-subway-tunnels.md) | 2,996 |
-| [Sump Pit](https://polymolly.dev/model/sump-pit?ref=github-catalog) | [Sewers & Subway Tunnels Pack](../packs/sewers-subway-tunnels.md) | 858 |
+| [Sump Pit](https://polymolly.dev/model/sump-pit?ref=github-catalog) | [Sewers & Subway Tunnels Pack](../packs/sewers-subway-tunnels.md) | 882 |
 | [Tiled Station Wall](https://polymolly.dev/model/platform-wall?ref=github-catalog) | [Sewers & Subway Tunnels Pack](../packs/sewers-subway-tunnels.md) | 1,684 |
 | [Tunnel Gate](https://polymolly.dev/model/tunnel-gate?ref=github-catalog) | [Sewers & Subway Tunnels Pack](../packs/sewers-subway-tunnels.md) | 1,792 |
 | [Tunnel Portal](https://polymolly.dev/model/tunnel-portal?ref=github-catalog) | [Sewers & Subway Tunnels Pack](../packs/sewers-subway-tunnels.md) | 2,962 |

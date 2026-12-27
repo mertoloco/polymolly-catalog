@@ -1,4 +1,4 @@
-Poly Molly catalog, short list. Last update: 2026-12-26
+Poly Molly catalog, short list. Last update: 2026-12-27
 3,392 free low-poly 3D models on 2,435 pages, 57 packs, 518 rigged characters. Commercial use included, no credit required.
 License: https://polymolly.dev/license
 
@@ -11,7 +11,7 @@ Character page: https://polymolly.dev/characters/<id>?ref=github-catalog
 
 ## internet-cafe-2000s | 2000s Internet Cafe Pack
 A 2000s internet cafe and LAN party seen as a toy: silver and black PCs, early LCDs and flat CRTs, booths, a LAN room with gaming chairs, a console lounge, a cashier desk and snack bar, and a street front with a bus stop and period cars.
-gaming-tower | Gaming Tower (Silver; Black; Beige) | 2184
+gaming-tower | Gaming Tower (Silver; Black; Beige) | 2200
 tower-pc | Tower PC (Silver; Black; Late Beige) | 1192
 lcd-monitor | Early LCD Monitor | 952
 flat-crt-monitor | Flat-Face CRT Monitor | 1100
@@ -38,7 +38,7 @@ lan-table | LAN Party Table | 1764
 pc-booth | Internet Cafe Booth | 2964
 gaming-chair | Gaming Chair (Racing Chair; Mesh Task Chair; Cube Stool) | 1192
 cashier-desk | Cashier Desk (Straight; L-Shaped) | 2980
-snack-bar-counter | Snack Bar Counter | 2476
+snack-bar-counter | Snack Bar Counter | 2478
 lan-stage | LAN Stage | 1744
 spinner-rack | Spinner Rack | 2392
 phone-display-stand | Phone Display Stand | 1784
@@ -84,18 +84,18 @@ character y2k-teen-f | Y2K teen (girl)
 
 ## disco-club-70s | 70s Disco Club Pack
 A 1970s disco club seen as a toy: a lit dance floor under a truss of par cans and mirror balls, a DJ booth with turntables, a stage, velvet booths and a bar, a coat check, restrooms and a street entrance with a canopy, a velvet rope queue and period cars.
-club-wall | Club Wall (Shag Pile Wall; Mirror Tile Wall; Wood Slat Wall; Padded Vinyl Wall; Painted Brick Wall) | 876
+club-wall | Club Wall (Shag Pile Wall; Mirror Tile Wall; Wood Slat Wall; Padded Vinyl Wall; Painted Brick Wall) | 780
 club-floor | Club Floor (Swirl Carpet; Herringbone Parquet; Vinyl Checker; Terrazzo) | 584
 dance-floor | Lit Dance Floor | 1440
 club-entrance | Club Entrance | 1944
 mirror-column | Mirror Column | 1456
-glass-block-partition | Glass Block Partition | 1688
+glass-block-partition | Glass Block Partition | 1640
 room-divider | Room Divider | 1560
 entrance-canopy | Entrance Canopy (Barrel Entrance Canopy; Flat Entrance Canopy) | 1730
 rope-stanchions | Rope Stanchions (Brass; Chrome) | 2412
 roof-marquee | Roof Marquee | 2440
 host-podium | Host Podium (Host Stand; Valet Cabinet) | 1168
-club-pavement-sign | Club Pavement Sign (A-Frame; Lightbox) | 1156
+club-pavement-sign | Club Pavement Sign (A-Frame; Lightbox) | 1108
 dance-floor-truss | Dance Floor Truss | 2910
 mirror-ball | Mirror Ball | 1186
 light-tree | Light Tree | 2478
@@ -106,7 +106,7 @@ record-crates | Record Crates | 1184
 reel-to-reel | Reel-to-Reel Deck (Deck; Console) | 1174
 speaker-stack | Speaker Stack (Bin and Horn Stack; Column Stack; Walnut Cabinet) | 2012
 amp-rack | Amp Rack | 1200
-fog-machine | Fog Machine | 590
+fog-machine | Fog Machine | 594
 light-pillar | Light Pillar | 2492
 dance-podium | Dance Podium (Round Dance Podium; Square Dance Podium; Tiered Dance Podium; Mirror Dance Podium) | 1656
 go-go-cage | Go-Go Cage (Round Go-Go Cage; Square Go-Go Cage) | 1776
@@ -165,16 +165,16 @@ character valet-f | Valet (woman)
 
 ## nineties-office | 90s Office Pack
 A 1990s office floor seen as a toy: beige PCs and CRT monitors, printers, fax and photocopier, fabric cubicles, swivel chairs, a reception lobby, meeting and server rooms under a drop ceiling, and a little street front with an entrance, a courier van and a company car.
-retro-pc-tower | Retro PC Tower | 3168
-desktop-pc | Desktop PC | 1154
+retro-pc-tower | Retro PC Tower | 3024
+desktop-pc | Desktop PC | 1138
 crt-monitor | CRT Monitor | 904
 computer-keyboard | Computer Keyboard (Full Keyboard; Ergonomic Keyboard; Compact Keyboard) | 999
 computer-mouse | Mouse and Pad (Two Button; Three Button; Trackball) | 384
-desk-speakers | Desk Speakers | 698
+desk-speakers | Desk Speakers | 682
 dot-matrix-printer | Dot Matrix Printer | 1184
 inkjet-printer | Inkjet Printer | 900
 laser-printer | Laser Printer | 972
-flatbed-scanner | Flatbed Scanner | 700
+flatbed-scanner | Flatbed Scanner | 684
 dialup-modem | Dial-up Modem (External Modem; Modem with Phone; Network Hub) | 496
 fax-machine | Fax Machine | 880
 sorter-photocopier | Sorter Photocopier | 1972
@@ -183,11 +183,11 @@ cordless-phone | Cordless Phone (Cordless Phone; Answering Machine Phone) | 492
 desk-gadgets | Desk Gadgets (Pocket Organizer; Pager in Holder; Brick Phone in Charger; Adding Machine; Dictaphone; Desk Calculator) | 412
 disc-storage | Disc Storage | 628
 retro-laptop | Retro Laptop | 994
-ups-unit | UPS Unit (UPS Tower; Floor UPS Cabinet; UPS Slab) | 752
+ups-unit | UPS Unit (UPS Tower; Floor UPS Cabinet; UPS Slab) | 716
 server-shelf | Server Shelf | 1800
 overhead-projector | Overhead Projector | 952
 projection-screen | Projection Screen | 1000
-av-trolley | AV Trolley | 992
+av-trolley | AV Trolley | 920
 electric-typewriter | Electric Typewriter | 992
 desk-fan | Office Fan (Desk Fan; Pedestal Fan; Box Fan) | 888
 microwave-oven | Microwave Oven (Dials; Keypad) | 758
@@ -200,30 +200,30 @@ reception-counter | Reception Counter (Curved Reception Counter; Straight Recept
 swivel-chair | Swivel Chair | 1000
 guest-chair | Guest Chair | 544
 cubicle-panel | Cubicle Panel | 800
-cubicle-overhead | Cubicle Overhead Bin | 876
+cubicle-overhead | Cubicle Overhead Bin | 880
 binder-shelving | Binder Shelving | 1780
-tambour-cabinet | Tambour Cabinet (Low Tambour Cabinet; Tall Tambour Cabinet) | 1188
+tambour-cabinet | Tambour Cabinet (Low Tambour Cabinet; Tall Tambour Cabinet) | 1124
 office-safe | Office Safe | 886
 mail-cart | Mail Cart (Mail Cart; Wall Mail Sorter) | 1192
 archive-boxes | Archive Boxes | 736
 desk-lamp | Desk Lamp (Banker Lamp; Halogen Lamp; Anglepoise Lamp) | 682
 torchiere-lamp | Torchiere Floor Lamp (Torchiere Lamp; Fluted Torchiere; Tree Lamp) | 1000
 desk-organiser | Desk Organizer (Rotary Card File; Stacked Letter Trays; Pen Cup with Scissors; Stapler, Tape and Punch Set; Desk Blotter with Pen Stand; Business Card Holder) | 588
-wall-planner | Wall Planner (Year Planner; Flip Calendar; In-Out Board; Dry-Wipe Month) | 580
+wall-planner | Wall Planner (Year Planner; Flip Calendar; In-Out Board; Dry-Wipe Month) | 564
 fire-extinguisher | Fire Extinguisher | 492
 floor-planter | Office Floor Plant (Yucca; Braided Ficus; Rubber Plant; Dracaena) | 732
 office-aquarium | Office Aquarium | 1580
 water-jug-rack | Water Jug Rack | 980
-office-wall | Office Wall | 772
+office-wall | Office Wall | 604
 office-flooring | Office Flooring (Carpet Tiles; Speckle Carpet; Lino Checker; Terrazzo) | 288
 drop-ceiling | Drop Ceiling | 844
-office-column | Office Column | 716
-lift-doors | Lift Doors (Lift Doors; Lift Doors Open) | 1158
-directory-board | Directory Board | 600
-office-entrance | Office Entrance | 1436
+office-column | Office Column | 636
+lift-doors | Lift Doors (Lift Doors; Lift Doors Open) | 1142
+directory-board | Directory Board | 584
+office-entrance | Office Entrance | 1196
 office-facade | Office Block | 3500
 flag-poles | Flag Poles | 2000
-newspaper-box | Newspaper Box (Coin Box; Free Paper; Double) | 880
+newspaper-box | Newspaper Box (Coin Box; Free Paper; Double) | 736
 ash-urn | Ash Urn | 534
 phone-kiosk | Phone Kiosk (Pedestal Pay Phone; Half Booth; Twin Pay Phone) | 1280
 parcel-van | Parcel Van | 4440
@@ -631,7 +631,7 @@ reindeer-statue | Reindeer Statue | 2416
 santa-throne | Santa Throne | 1780
 wish-postbox | Wish Postbox | 886
 elf-workbench | Elf Workbench | 1800
-gift-pile | Gift Pile | 1200
+gift-pile | Gift Pile | 1104
 candy-cane-post | Candy Cane Lamp Post | 2398
 skating-aid | Skating Aid | 1028
 light-tunnel | Light Tunnel | 1772
@@ -755,14 +755,14 @@ changing-bench | Changing Bench | 444
 multi-gym | Multi-Station Gym | 2024
 computer-row | Computer Row | 920
 video-court-booth | Video Court Booth | 872
-interlock-vestibule | Interlock Vestibule | 1284
+interlock-vestibule | Interlock Vestibule | 1296
 walk-in-cooler | Walk-in Cooler | 1540
 kitchen-range | Kitchen Range | 940
 tumble-dryer-bank | Industrial Dryer Bank | 1124
 washer-extractor | Washer Extractor | 838
 press-brake | Press Brake | 1340
 woodshop-machine | Woodshop Machine | 716
-lumber-rack | Lumber Rack | 1000
+lumber-rack | Lumber Rack | 988
 mail-sorting-rack | Mail Sorting Rack | 1772
 play-corner | Visiting Play Corner | 1504
 industries-hall | Industries Hall | 3656
@@ -890,7 +890,7 @@ toilet-cabin | Portable Toilet | 312
 site-fence | Site Fence | 836
 road-barrier | Road Barrier (Water-Filled Barrier; Concrete Barrier; Trestle Barrier; Mesh Panels) | 736
 traffic-cones | Traffic Cones (Traffic Cone; Traffic Drum; Delineator Post) | 558
-material-stack | Material Stack (Brick Pack; Concrete Blocks; Cement Bags; Sawn Timber; Concrete Pipes; Plastic Ducts; Rebar Bundles; Steel Beams; Empty Pallets) | 900
+material-stack | Material Stack (Brick Pack; Concrete Blocks; Cement Bags; Sawn Timber; Concrete Pipes; Plastic Ducts; Rebar Bundles; Steel Beams; Empty Pallets) | 788
 sand-heap | Sand & Gravel Heap | 328
 cable-drum | Cable Drum | 676
 site-generator | Site Generator | 1185
@@ -921,7 +921,7 @@ packer | Packer | 1244
 output-bin | Output Bin (Steel Skip; Mesh Cage; Timber Crate) | 1028
 robot-arm | Robot Arm | 834
 catwalk | Catwalk | 608
-belt-item | Belt Item (Carton; Ore Lump; Coal Lump; Iron Bars; Gear; Canister; Wire Coil; Steel Plates) | 192
+belt-item | Belt Item (Carton; Ore Lump; Coal Lump; Iron Bars; Gear; Canister; Wire Coil; Steel Plates) | 80
 pallet-rack | Pallet Rack | 1586
 character factory-worker | Factory worker
 character factory-worker-f | Factory worker (woman)
@@ -936,7 +936,7 @@ checkout-counter | Checkout Counter | 900
 shopping-trolley | Shopping Trolley | 896
 shopping-basket | Shopping Basket | 484
 product-bottle | Bottles & Cans (Bottle; Jar; Can; Tub) | 294
-product-box | Boxes & Cartons (Cereal Box; Drinks Carton; Flat Box; Cube Box) | 224
+product-box | Boxes & Cartons (Cereal Box; Drinks Carton; Flat Box; Cube Box) | 112
 product-bag | Bags & Pouches (Stand-Up Pouch; Paper Bag; Small Sack) | 132
 produce-stand | Produce Stand | 932
 delivery-pallet | Delivery Pallet | 796
@@ -967,24 +967,24 @@ toilet | Toilet | 562
 bathroom-vanity | Bathroom Vanity | 686
 home-foundation | House Foundation | 734
 home-floor | Upper Floor | 796
-home-floor-half | Half House Floor | 700
+home-floor-half | Half House Floor | 628
 home-stair-floor | Stair Opening Floor | 780
 home-wall | House Wall | 760
-home-wall-short | Short House Wall | 700
-home-wall-window | House Window Wall | 1172
-home-wall-window-wide | Wide Window Wall | 988
-home-wall-window-arched | House Arched Window | 1376
+home-wall-short | Short House Wall | 668
+home-wall-window | House Window Wall | 1164
+home-wall-window-wide | Wide Window Wall | 836
+home-wall-window-arched | House Arched Window | 1388
 home-wall-door | House Door Wall | 1320
-home-wall-door-arched | Arched Door Wall | 1590
-home-wall-garden-door | Garden Door Wall | 1594
-home-wall-half | House Half Wall | 504
+home-wall-door-arched | Arched Door Wall | 1494
+home-wall-garden-door | Garden Door Wall | 1430
+home-wall-half | House Half Wall | 488
 home-wall-cutaway | House Cutaway Wall | 728
 home-wall-gable | House Gable | 1168
-home-wall-corner | House Corner | 696
+home-wall-corner | House Corner | 504
 home-partition | Interior Wall | 776
-home-partition-door | Interior Door Wall | 1176
+home-partition-door | Interior Door Wall | 1064
 home-partition-arch | Interior Archway | 984
-home-partition-half | Half Interior Wall | 392
+home-partition-half | Half Interior Wall | 376
 home-stairs | House Stairs | 1758
 home-balustrade | Landing Balustrade | 1156
 home-porch-canopy | Porch Canopy | 1780
@@ -1596,12 +1596,12 @@ A modern mid-rise hotel with its resort pool: snap-together facade, floor and li
 hotel-ground-slab | Hotel Ground Slab | 704
 hotel-floor-slab | Hotel Floor Slab | 852
 hotel-facade-glazed | Hotel Glazed Facade | 1168
-hotel-facade-panel | Hotel Panel Facade | 836
-hotel-facade-corner | Hotel Facade Corner | 836
+hotel-facade-panel | Hotel Panel Facade | 692
+hotel-facade-corner | Hotel Facade Corner | 708
 hotel-balcony | Hotel Balcony | 1598
 revolving-door-entrance | Revolving Door Entrance | 1788
-hotel-room-door-wall | Hotel Room Door Wall | 1164
-lift-landing-wall | Lift Landing Wall | 1336
+hotel-room-door-wall | Hotel Room Door Wall | 1116
+lift-landing-wall | Lift Landing Wall | 1272
 panoramic-lift | Panoramic Lift | 2478
 glass-balustrade | Glass Balustrade | 984
 hotel-parapet-crown | Hotel Parapet Crown | 896
@@ -1609,7 +1609,7 @@ porte-cochere | Porte-Cochère | 3500
 hotel-front-desk | Hotel Front Desk | 2338
 concierge-desk | Concierge Desk | 1454
 lobby-chandelier | Lobby Chandelier | 2414
-lobby-water-wall | Lobby Water Wall | 1912
+lobby-water-wall | Lobby Water Wall | 1924
 lobby-planter-bench | Lobby Planter Bench | 2040
 lobby-fireplace | Lobby Fireplace | 1782
 corridor-sconce | Corridor Sconce | 528
@@ -1636,7 +1636,7 @@ lobby-bar-counter | Lobby Bar Counter | 2718
 bar-back-shelf | Bar Back Shelf | 2944
 massage-table | Massage Table | 1768
 spa-relax-lounger | Spa Relax Lounger | 1308
-operable-partition | Operable Partition | 1392
+operable-partition | Operable Partition | 1344
 presentation-wall | Presentation Wall | 1280
 banquet-chair-stack | Banquet Chair Stack | 1960
 resort-pool | Resort Pool | 4288
@@ -1648,7 +1648,7 @@ palm-planter | Palm Planter | 1275
 towel-station | Towel Station | 2112
 hotel-pylon-sign | Hotel Pylon Sign | 1440
 valet-podium | Valet Podium | 1182
-fire-pit-table | Fire Pit Table | 1600
+fire-pit-table | Fire Pit Table | 1612
 hotel-shuttle-van | Hotel Shuttle Van | 4372
 airport-coach | Airport Coach | 4472
 executive-saloon | Executive Saloon | 3494
@@ -1704,7 +1704,7 @@ compact-taxi | Compact Taxi | 3456
 mini-refuse-truck | Mini Refuse Truck | 4474
 step-through-moped | Step-Through Moped | 2472
 yatai-food-cart | Yatai Food Cart | 2496
-drink-vending-row | Drink Vending Row | 2412
+drink-vending-row | Drink Vending Row | 2424
 capsule-toy-rack | Capsule Toy Rack | 2472
 glass-phone-booth | Glass Phone Booth | 2228
 curve-mirror | Curve Mirror | 1168
@@ -1713,16 +1713,16 @@ shopping-street-lamp | Shopping Street Lamp | 2494
 paper-lantern | Paper Lantern | 770
 lantern-string-span | Lantern String Span | 2240
 noren-curtain | Noren Curtain | 1108
-lit-sign-box | Lit Sign Box | 856
-vertical-lit-sign | Vertical Lit Sign | 1128
+lit-sign-box | Lit Sign Box | 616
+vertical-lit-sign | Vertical Lit Sign | 936
 doorstep-plant-shelf | Doorstep Plant Shelf | 1199
 beer-crate-stack | Beer Crate Stack (Beer Crate Stack; Beer Crate Stool; Beer Crate Table) | 1184
 drum-standing-table | Drum Standing Table | 928
 yakitori-grill-stand | Yakitori Grill Stand | 1192
-garbage-station | Garbage Station | 2476
+garbage-station | Garbage Station | 2444
 umbrella-stand | Umbrella Stand | 560
 gas-cylinder-rack | Gas Cylinder Rack | 1192
-utility-meter-wall | Utility Meter Wall | 1152
+utility-meter-wall | Utility Meter Wall | 1164
 flatbed-hand-trolley | Flatbed Hand Trolley | 1148
 reed-blind | Reed Blind | 932
 laundry-drying-rack | Laundry Drying Rack | 1200
@@ -1869,27 +1869,27 @@ character tank-crew | Tank crew
 ## modular-building | Modular Building Pack
 A snap-together building system on a 2 m grid: foundations, floor slabs, walls with standard doors and windows, inserts, stairs, roofs, balconies and trims in six wall materials, to assemble any building storey by storey.
 foundation | Foundation Block | 980
-foundation-half | Half Foundation | 1276
+foundation-half | Half Foundation | 760
 foundation-basement-window | Basement Window Foundation | 700
 foundation-steps | Entrance Steps | 496
-foundation-stoop | Stoop | 840
+foundation-stoop | Stoop | 776
 foundation-ramp | Entrance Ramp | 528
-foundation-cellar-door | Cellar Door | 672
-floor-tile | Floor Slab | 1452
-floor-tile-half | Half Floor Slab | 220
+foundation-cellar-door | Cellar Door | 528
+floor-tile | Floor Slab | 1372
+floor-tile-half | Half Floor Slab | 188
 ceiling-tile | Ceiling Slab | 484
 floor-stair-hole | Stair Opening Slab | 384
 floor-hatch | Floor Hatch | 348
 roof-flat | Flat Roof Slab | 452
-wall-joint | Wall Joint | 168
-wall-corner-outer | Outer Corner | 264
-wall-corner-inner | Inner Corner | 220
-wall-t-junction | T-Junction | 228
-wall-cross | Wall Cross | 220
-wall-end-cap | Wall End Cap | 80
-wall-plain | Wall | 576
-wall-half | Half Wall | 220
-wall-window | Window Wall | 748
+wall-joint | Wall Joint | 104
+wall-corner-outer | Outer Corner | 252
+wall-corner-inner | Inner Corner | 180
+wall-t-junction | T-Junction | 132
+wall-cross | Wall Cross | 140
+wall-end-cap | Wall End Cap | 64
+wall-plain | Wall | 432
+wall-half | Half Wall | 172
+wall-window | Window Wall | 620
 wall-window-double | Double Window Wall | 464
 wall-window-tall | Tall Window Wall | 324
 wall-window-half | Half Window Wall | 324
@@ -1902,7 +1902,7 @@ wall-garage | Garage Wall | 568
 wall-arch | Archway Wall | 404
 wall-arcade | Arched Arcade Wall | 752
 wall-half-height | Low Wall | 100
-wall-parapet | Parapet | 420
+wall-parapet | Parapet | 320
 wall-gable | Gable Wall | 700
 wall-gable-half | Lean-to Gable Wall | 320
 wall-sloped | Attic Partition | 44
@@ -1912,7 +1912,7 @@ wall-partition-glazed | Glazed Partition | 152
 wall-storefront | Storefront | 1252
 wall-shop-window | Shop Window Wall | 504
 wall-glazed | Glazed Wall | 168
-wall-cutaway | Cutaway Wall | 684
+wall-cutaway | Cutaway Wall | 540
 wall-fireplace | Fireplace Wall | 392
 wall-loading-door | Loading Door Wall | 1228
 boundary-gate | Garden Gate | 528
@@ -1929,7 +1929,7 @@ shutters | Shutters | 516
 balconette | Balconette | 264
 door-panel | Panel Door | 356
 door-glazed | Glazed Door | 228
-door-double | Double Door | 568
+door-double | Double Door | 592
 door-sidelights | Door with Sidelights | 444
 door-garage | Garage Door | 268
 door-arched | Arched Door | 348
@@ -1976,7 +1976,7 @@ roof-water-tank | Rooftop Water Tank | 1018
 column-round | Round Column | 104
 column-square | Square Column | 380
 arcade-arch | Arcade Arch | 420
-railing | Railing | 484
+railing | Railing | 452
 porch | Porch | 1460
 tower-storey | Tower Storey | 940
 
@@ -1987,7 +1987,7 @@ office-chair | Office Chair | 578
 desk-partition | Desk Partition | 860
 meeting-table | Meeting Table | 896
 glass-partition | Glass Partition | 800
-filing-cabinet | Filing Cabinet | 700
+filing-cabinet | Filing Cabinet | 644
 copier | Copier | 1076
 kitchenette | Kitchenette | 1584
 coffee-station | Coffee Station | 576
@@ -2234,14 +2234,14 @@ grandstand | Grandstand | 4420
 start-gantry | Start Gantry | 4390
 track-footbridge | Track Footbridge | 4492
 podium | Podium | 2980
-marshal-post | Marshal Post | 1840
+marshal-post | Marshal Post | 1776
 tv-camera-tower | TV Camera Tower | 3000
 track-floodlight | Track Floodlight | 2950
 sponsor-board | Sponsor Board | 2000
 timing-pylon | Timing Pylon | 2876
 medical-centre | Medical Center | 3500
 team-awning | Team Awning | 2424
-flag-light-panel | Flag Light Panel | 1446
+flag-light-panel | Flag Light Panel | 1326
 pit-exit-light | Pit Exit Light | 1470
 pit-box-gantry | Pit Box Gantry | 2476
 fuel-rig | Fuel Rig | 1992
@@ -2250,12 +2250,12 @@ tyre-warmer-set | Tire Warmer Set | 1194
 pit-jack | Pit Jack | 1408
 wheel-gun | Wheel Gun | 598
 garage-tyre-rack | Garage Tire Rack | 2376
-pit-data-station | Pit Data Station | 1800
+pit-data-station | Pit Data Station | 1748
 wing-rack | Wing Rack | 1916
 starter-unit | Starter Unit | 1192
 extinguisher-cart | Extinguisher Cart | 1180
 flag-stand | Marshal Flag Stand | 1476
-pit-board | Pit Board | 1000
+pit-board | Pit Board | 984
 trophy-set | Trophy Set | 598
 corner-scales | Corner Scales | 1278
 formula-car | Formula Car | 3368
@@ -2313,7 +2313,7 @@ car-body | Workshop Car (Hatchback; Saloon; Estate Car; Panel Van) | 2140
 car-lift | Two-Post Lift | 1490
 garage-door | Roll-up Door Wall | 884
 tool-board | Tool Board | 798
-tool-chest | Tool Chest | 800
+tool-chest | Tool Chest | 780
 garage-workbench | Garage Workbench | 946
 tyre-stack | Tire Stack (Tire Stack; Tire Rack) | 720
 tyre-changer | Tire Changer | 980
@@ -2529,10 +2529,10 @@ channel-footbridge | Channel Footbridge | 880
 bar-screen | Bar Screen | 1024
 wall-pipes | Wall Pipe Run | 2386
 valve-stand | Valve Stand | 1194
-sewage-pump | Sewage Pump | 2492
+sewage-pump | Sewage Pump | 2464
 control-cabinet | Control Cabinet | 2466
 storm-inlet | Storm Inlet | 1112
-sump-pit | Sump Pit | 858
+sump-pit | Sump Pit | 882
 tunnel-gate | Tunnel Gate | 1792
 safety-tripod | Rescue Tripod | 2454
 sewer-rat | Sewer Rat | 2298
@@ -2552,15 +2552,15 @@ station-column | Station Column | 984
 station-stairs | Station Stairs | 2996
 station-lift | Station Lift | 1704
 fare-gates | Fare Gates | 2436
-ticket-machine | Ticket Machine | 1644
+ticket-machine | Ticket Machine | 1668
 platform-bench | Metro Bench | 1782
 platform-kiosk | Platform Kiosk | 1924
 help-point | Help Point | 590
 metro-signal | Tunnel Signal | 2210
 signal-cabinet | Trackside Cabinet | 1182
-service-door | Service Door | 1694
+service-door | Service Door | 1586
 vent-fan-shaft | Ventilation Shaft | 2986
-vent-duct | Ventilation Duct | 2224
+vent-duct | Ventilation Duct | 1840
 platform-screen-doors | Platform Screen Doors | 1764
 maintenance-depot | Maintenance Depot | 4992
 track-materials | Track Materials (Rail Length Stack; Concrete Sleeper Stack; Lining Segment Stack; Ballast Bag Pallets) | 2276

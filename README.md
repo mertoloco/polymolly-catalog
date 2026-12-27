@@ -156,4 +156,4 @@ A picture or a name opens the pack on polymolly.dev. The line below it opens the
 
 Is a link wrong, or is a model missing? [Open an issue](https://github.com/mertoloco/polymolly-catalog/issues/new/choose) or write to support@polymolly.dev. These files are generated from the site's catalog, so an edit made here would be overwritten.
 
-Last update: 2026-12-26
+Last update: 2026-12-27
